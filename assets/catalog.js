@@ -1,7 +1,7 @@
 const siteRoot = new URL("../", import.meta.url);
 const status = document.querySelector("#catalog-status");
 const groups = document.querySelectorAll("[data-catalog]");
-const allowedPath = /^content\/(quiet-archive|materials\/(?:world-history|japanese-history|geography|politics-economics|ethics))\/[a-z0-9]+(?:-[a-z0-9]+)*\/index\.html$/;
+const allowedPath = /^content\/(essays|quiet-archive|materials\/(?:world-history|japanese-history|geography|politics-economics|ethics)|ai-fiction)\/[a-z0-9]+(?:-[a-z0-9]+)*\/index\.html$/;
 
 function renderList(container, entries) {
   if (entries.length === 0) {

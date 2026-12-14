@@ -106,8 +106,7 @@ main {
 }
 
 .hero h1,
-.page-heading h1,
-.archive-card h2 {
+.page-heading h1 {
   font-family: var(--serif);
   font-weight: 400;
   letter-spacing: -0.055em;
@@ -115,53 +114,51 @@ main {
 }
 
 .hero h1 {
-  font-size: clamp(3.85rem, 12vw, 10rem);
+  font-size: clamp(3.25rem, 10vw, 8rem);
+}
+
+.hero p {
+  margin-top: 1.25rem;
+  color: var(--muted);
+  font-size: clamp(0.9375rem, 2vw, 1.125rem);
 }
 
 .collection-grid {
   display: grid;
-  grid-template-columns: 1.18fr 1fr;
-  border-top: 1px solid var(--strong-line);
-  border-bottom: 1px solid var(--strong-line);
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1px;
+  margin: 0;
+  padding: 1px 0;
+  background: var(--line);
+  list-style: none;
 }
 
-.collection {
-  min-width: 0;
-  padding: clamp(1.375rem, 3.5vw, 2.75rem);
-}
-
-.archive-card {
+.collection-link {
   display: flex;
-  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  height: 100%;
+  min-height: clamp(4.25rem, 10vw, 8rem);
+  padding: 1rem clamp(0.75rem, 3vw, 2rem);
+  background: var(--paper);
+  font-size: clamp(1.125rem, 3.25vw, 2.25rem);
+  font-weight: 550;
+  text-decoration: none;
+}
+
+.collection-link:hover,
+.collection-link:focus-visible {
   background: var(--panel);
 }
 
-.collection-label {
+.collection-link:focus-visible {
+  outline-offset: -4px;
+}
+
+.collection-link span[aria-hidden] {
   color: var(--muted);
-  font-size: 0.8125rem;
-  font-weight: 550;
-  letter-spacing: 0.08em;
-}
-
-.archive-card h2 {
-  margin-block: 0.75rem 2.5rem;
-  font-size: clamp(2.625rem, 5.5vw, 5.125rem);
-}
-
-.archive-card > .row-link {
-  margin-top: auto;
-  border-top: 1px solid var(--line);
-}
-
-.materials-card {
-  border-left: 1px solid var(--strong-line);
-}
-
-.materials-card h2 {
-  margin-bottom: 1.125rem;
-  font-size: clamp(1.5rem, 3vw, 2.25rem);
-  letter-spacing: 0.02em;
-  line-height: 1.25;
+  font-weight: 400;
 }
 
 .link-list {
@@ -189,11 +186,6 @@ main {
   text-decoration: underline;
 }
 
-.row-link span[aria-hidden] {
-  color: var(--muted);
-  font-weight: 400;
-}
-
 .page-heading {
   padding-block: clamp(2.75rem, 8vw, 5rem) 1.75rem;
   border-bottom: 1px solid var(--strong-line);
@@ -201,10 +193,6 @@ main {
 
 .page-heading h1 {
   font-size: clamp(2.875rem, 8vw, 6rem);
-}
-
-.page-heading p + h1 {
-  margin-top: 0.625rem;
 }
 
 .subject-nav {
@@ -257,10 +245,5 @@ main {
 @media (max-width: 43rem) {
   .collection-grid {
     grid-template-columns: 1fr;
-  }
-
-  .materials-card {
-    border-top: 1px solid var(--strong-line);
-    border-left: 0;
   }
 }

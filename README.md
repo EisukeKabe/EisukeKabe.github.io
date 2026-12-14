@@ -3,28 +3,32 @@
 GitHub Pages のポートフォリオです。公開元は `main` ブランチのルートです。
 
 - `index.html` はトップページです。
+- `essays/index.html` は考察記事の一覧です。
 - `quiet-archive/index.html` は Quiet Archive の記事一覧です。
 - `materials/index.html` は HTML教材の科目別一覧です。
+- `ai-fiction/index.html` は AI小説の一覧です。
 - `data/catalog.json` は一覧に載せる公開項目の台帳です。
 
 ## 公開項目を1件追加する
 
 1. 作業前に最新の `main` を取り込みます。公開の指示がある項目のHTMLと公開用の関連ファイルを、下表の場所に置きます。各項目のフォルダ名 `slug` は小文字の半角英数字と単語間のハイフンで作り、同じ分類内で重複させないでください。画像などへの参照は項目フォルダからの相対パスにします。
 
-   | 一覧 | HTMLの配置先 |
+   | カテゴリ・科目 | HTMLの配置先 |
    | --- | --- |
+   | 考察記事 | `content/essays/slug/index.html` |
    | Quiet Archive | `content/quiet-archive/slug/index.html` |
-   | 世界史 | `content/materials/world-history/slug/index.html` |
-   | 日本史 | `content/materials/japanese-history/slug/index.html` |
-   | 地理 | `content/materials/geography/slug/index.html` |
-   | 政治経済 | `content/materials/politics-economics/slug/index.html` |
-   | 倫理 | `content/materials/ethics/slug/index.html` |
+   | HTML教材・世界史 | `content/materials/world-history/slug/index.html` |
+   | HTML教材・日本史 | `content/materials/japanese-history/slug/index.html` |
+   | HTML教材・地理 | `content/materials/geography/slug/index.html` |
+   | HTML教材・政治経済 | `content/materials/politics-economics/slug/index.html` |
+   | HTML教材・倫理 | `content/materials/ethics/slug/index.html` |
+   | AI小説 | `content/ai-fiction/slug/index.html` |
 
 2. `data/catalog.json` の配列に、以下の形式でオブジェクトを1件追加します。既存項目との間にはカンマを入れ、末尾にカンマは付けません。`path` はリポジトリのルートを基準としたHTMLのパスで、先頭にスラッシュを付けません。`title` は公開用の題名、`date` は公開日（`YYYY-MM-DD`）です。分類は `path` から判定され、各一覧に公開日の新しい順で表示されます。一覧ページのHTML編集は不要です。
 
    ```json
    {
-     "path": "content/quiet-archive/example-entry/index.html",
+     "path": "content/essays/example-entry/index.html",
      "title": "公開用の題名",
      "date": "2026-01-01"
    }
