@@ -1,0 +1,12 @@
+.novel { max-width: 46rem; }
+.novel-heading { padding-block: clamp(2rem, 6vw, 4rem) 2rem; border-bottom: 1px solid var(--strong-line); }
+.novel-heading h1 { font-size: clamp(1.5rem, 4vw, 2.25rem); line-height: 1.6; font-weight: 550; overflow-wrap: anywhere; }
+.novel-heading p { margin-top: 0.75rem; color: var(--muted); }
+.novel-heading > a { display: inline-block; margin-bottom: 0.75rem; }
+.chapter { padding-top: 2rem; }
+.chapter h2 { font-size: 1.25rem; margin-bottom: 0.75rem; }
+.novel-text { padding-block: 2rem; font-family: "Yu Mincho", "Hiragino Mincho ProN", serif; font-size: 1.0625rem; line-height: 2.1; overflow-wrap: anywhere; }
+.novel-text p + p { margin-top: 1.4em; }
+.novel-text rt { font-size: 0.6em; }
+.episode-nav { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.5rem 2rem; padding-block: 1.25rem; border-top: 1px solid var(--line); }
+.episode-nav a { display: inline-flex; align-items: center; min-height: 2.75rem; }

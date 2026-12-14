@@ -33,5 +33,10 @@
     "date": "2026-12-14",
     "description": "アレクサンドロス大王とヘレニズム世界を扱う教材。",
     "worksheet": "content/materials/world-history/05-alexander-hellenism/worksheet.pdf"
+  },
+  {
+    "path": "content/ai-fiction/hokkai-tenseiki/index.html",
+    "title": "北海転生記",
+    "date": "2026-12-14"
   }
 ]
