@@ -3,7 +3,7 @@
 GitHub Pages のポートフォリオです。公開元は `main` ブランチのルートです。
 
 - `index.html` はトップページです。
-- `essays/index.html` は考察記事の一覧です。
+- `note/index.html` はNoteの一覧です。
 - `quiet-archive/index.html` は Quiet Archive の記事一覧です。
 - `materials/index.html` は HTML教材の科目別一覧です。
 - `ai-fiction/index.html` は AI小説の一覧です。
@@ -15,7 +15,7 @@ GitHub Pages のポートフォリオです。公開元は `main` ブランチ�
 
    | カテゴリ・科目 | HTMLの配置先 |
    | --- | --- |
-   | 考察記事 | `content/essays/slug/index.html` |
+   | Note | `content/note/slug/index.html` |
    | Quiet Archive | `content/quiet-archive/slug/index.html` |
    | HTML教材・世界史 | `content/materials/world-history/slug/index.html` |
    | HTML教材・日本史 | `content/materials/japanese-history/slug/index.html` |
@@ -28,7 +28,7 @@ GitHub Pages のポートフォリオです。公開元は `main` ブランチ�
 
    ```json
    {
-     "path": "content/essays/example-entry/index.html",
+     "path": "content/note/example-entry/index.html",
      "title": "公開用の題名",
      "date": "2026-01-01"
    }
