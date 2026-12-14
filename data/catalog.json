@@ -38,5 +38,12 @@
     "path": "content/ai-fiction/hokkai-tenseiki/index.html",
     "title": "北海転生記",
     "date": "2026-12-14"
+  },
+  {
+    "path": "content/materials/world-history/06-roman-republic/index.html",
+    "title": "No.6「ローマ共和政と地中海世界の統一」",
+    "date": "2026-12-14",
+    "description": "ローマ共和政と地中海世界の統一を扱う教材。",
+    "worksheet": "content/materials/world-history/06-roman-republic/worksheet.pdf"
   }
 ]
