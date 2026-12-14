@@ -186,6 +186,18 @@ main {
   text-decoration: underline;
 }
 
+.material-details {
+  padding-bottom: 0.8rem;
+  color: var(--muted);
+  font-size: 0.875rem;
+}
+
+.material-details a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 2.75rem;
+}
+
 .page-heading {
   padding-block: clamp(2.75rem, 8vw, 5rem) 1.75rem;
   border-bottom: 1px solid var(--strong-line);

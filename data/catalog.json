@@ -1,1 +1,37 @@
-[]
+[
+  {
+    "path": "content/materials/world-history/01-human-origins/index.html",
+    "title": "No.1「人類の誕生と農耕・牧畜の始まり」",
+    "date": "2026-12-14",
+    "description": "人類の誕生と農耕・牧畜の始まりを扱う教材。",
+    "worksheet": "content/materials/world-history/01-human-origins/worksheet.pdf"
+  },
+  {
+    "path": "content/materials/world-history/02-orient-civilizations/index.html",
+    "title": "No.2「オリエントの文明（メソポタミア・エジプト）」",
+    "date": "2026-12-14",
+    "description": "メソポタミアとエジプトの文明を扱う教材。",
+    "worksheet": "content/materials/world-history/02-orient-civilizations/worksheet.pdf"
+  },
+  {
+    "path": "content/materials/world-history/03-orient-unification/index.html",
+    "title": "No.3「古代オリエントの統一（アッシリア・アケメネス朝ペルシア）」",
+    "date": "2026-12-14",
+    "description": "アッシリアとアケメネス朝ペルシアの統一を扱う教材。",
+    "worksheet": "content/materials/world-history/03-orient-unification/worksheet.pdf"
+  },
+  {
+    "path": "content/materials/world-history/04-greek-polis/index.html",
+    "title": "No.4「ギリシア世界とポリス（アテネ・スパルタ・ペルシア戦争）」",
+    "date": "2026-12-14",
+    "description": "アテネ・スパルタとペルシア戦争を扱う教材。",
+    "worksheet": "content/materials/world-history/04-greek-polis/worksheet.pdf"
+  },
+  {
+    "path": "content/materials/world-history/05-alexander-hellenism/index.html",
+    "title": "No.5「アレクサンドロス大王とヘレニズム世界」",
+    "date": "2026-12-14",
+    "description": "アレクサンドロス大王とヘレニズム世界を扱う教材。",
+    "worksheet": "content/materials/world-history/05-alexander-hellenism/worksheet.pdf"
+  }
+]

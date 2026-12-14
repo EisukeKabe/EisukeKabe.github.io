@@ -29,6 +29,23 @@ function renderList(container, entries) {
     link.append(title, date);
 
     item.append(link);
+    if (entry.path.startsWith("content/materials/")) {
+      const details = document.createElement("div");
+      details.className = "material-details";
+      if (typeof entry.description === "string" && entry.description.trim()) {
+        const description = document.createElement("p");
+        description.textContent = entry.description;
+        details.append(description);
+      }
+      if (entry.worksheet === entry.path.replace(/index\.html$/, "worksheet.pdf")) {
+        const worksheet = document.createElement("a");
+        worksheet.href = new URL(entry.worksheet, siteRoot).href;
+        worksheet.textContent = "対応プリント（PDF）";
+        worksheet.setAttribute("aria-label", `${entry.title}：対応プリント（PDF）`);
+        details.append(worksheet);
+      }
+      if (details.childElementCount) item.append(details);
+    }
     list.append(item);
   }
 
