@@ -67,5 +67,12 @@
     "path": "content/quiet-archive/03-shop-window/index.html",
     "title": "第3号「割れたショーウインドーの198マルク」",
     "date": "2026-12-15"
+  },
+  {
+    "path": "content/materials/world-history/08-ancient-india/index.html",
+    "title": "No.8「古代インドの文明と宗教（インダス・仏教・マウリヤ朝・グプタ朝）」",
+    "date": "2026-12-15",
+    "description": "古代インドの文明と宗教を扱う教材。",
+    "worksheet": "content/materials/world-history/08-ancient-india/worksheet.pdf"
   }
 ]
