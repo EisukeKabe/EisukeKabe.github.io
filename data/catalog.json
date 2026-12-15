@@ -55,5 +55,12 @@
     "path": "content/quiet-archive/02-cotton-acreage/index.html",
     "title": "第2号「綿花を減らす契約、農園に残る権利」",
     "date": "2026-12-15"
+  },
+  {
+    "path": "content/materials/world-history/07-roman-empire-christianity/index.html",
+    "title": "No.7「ローマ帝政とキリスト教の広がり」",
+    "date": "2026-12-15",
+    "description": "ローマ帝政とキリスト教の広がりを扱う教材。",
+    "worksheet": "content/materials/world-history/07-roman-empire-christianity/worksheet.pdf"
   }
 ]
