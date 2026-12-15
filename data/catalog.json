@@ -79,5 +79,12 @@
     "path": "content/quiet-archive/04-rural-relief/index.html",
     "title": "救農土木事業の帳簿——「一町村一工事」の賃金と3か年計画の打ち切り",
     "date": "2026-12-16"
+  },
+  {
+    "path": "content/materials/world-history/09-ancient-china/index.html",
+    "title": "No.9「古代中国の王朝交代（殷・周・春秋戦国・秦・漢）」",
+    "date": "2026-12-16",
+    "description": "殷・周から春秋戦国、秦・漢までの王朝交代を扱う教材。",
+    "worksheet": "content/materials/world-history/09-ancient-china/worksheet.pdf"
   }
 ]
