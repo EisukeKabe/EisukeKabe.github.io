@@ -146,9 +146,16 @@ h1{font:700 29px/1.5 var(--serif);margin:0 0 10px}
 #snd button[aria-pressed="true"]{background:var(--accent);border-color:var(--glow);color:#fff}
 #snd button[hidden]{display:none}
 /* 読み上げ：タップできるボックスと、読んでいるボックスの控えめな表示 */
-body.tts-ok .step .card{cursor:pointer}
-body.tts-ok .step .card :is(a,button,summary,figure){cursor:auto}
-.step.rd-now .card{outline:2px solid var(--glow);outline-offset:-4px}
+.rd-btn{appearance:none;cursor:pointer;float:right;display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;margin:0 0 6px 10px;padding:0;border:1px solid #8b7350;border-radius:50%;background:rgba(12,9,7,.55);color:#e9dbc0}
+.rd-btn svg{width:14px;height:14px;fill:currentColor;display:block}
+.rd-btn .ic-stop{display:none}
+.rd-btn:hover{border-color:var(--glow)}
+.rd-btn:focus-visible{outline:2px solid var(--glow);outline-offset:2px}
+.rd-btn[aria-pressed="true"]{background:var(--accent);border-color:var(--glow);color:#fff}
+.rd-btn[aria-pressed="true"] .ic-play{display:none}
+.rd-btn[aria-pressed="true"] .ic-stop{display:block}
+.act .rd-btn{border-color:#c9b48a}
+[data-beat].rd-now .card{outline:2px solid var(--glow);outline-offset:-4px}
 #snd .s{display:none}
 @media (max-width:899px){
  #snd{position:absolute;right:8px;top:5px;margin:0;gap:4px}
@@ -321,16 +328,14 @@ if(!steps.length||!hud)return;
 var reduce=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
 var curStep=steps.filter(function(s){return s.dataset.beat===document.body.dataset.beat})[0]||steps[0];
 var reading=false,tok=0,soundOn=false,keepU=null;
-var Q=[],qi=0,gapT=0,readEl=null,ttsOn=true;
+var Q=[],qi=0,gapT=0,readEl=null;
 
 /* ---------- ボタン ---------- */
-var box=document.createElement('div');box.id='snd';box.setAttribute('role','group');box.setAttribute('aria-label','読み上げと効果音');
+var box=document.createElement('div');box.id='snd';box.setAttribute('role','group');box.setAttribute('aria-label','効果音');
 function mk(full,short,label){var b=document.createElement('button');b.type='button';b.setAttribute('aria-pressed','false');b.title=label;b.setAttribute('aria-label',label);
  var t=document.createElement('span'),s=document.createElement('span');t.className='t';s.className='s';t.textContent=full;s.textContent=short;b.appendChild(t);b.appendChild(s);return b}
 function setLab(b,full,short,label){b.firstChild.textContent=full;b.lastChild.textContent=short;b.title=label;b.setAttribute('aria-label',label)}
-var bRead=null,bFx=null;
-/* 読み上げの小さなボタンは「ボックスをタップして読む機能」の入・切だけ。押しても全体は読み始めない */
-if(SS){bRead=mk('読み上げ','読','タップで読み上げ：入（押すと切）');bRead.setAttribute('aria-pressed','true');box.appendChild(bRead)}
+var bFx=null;
 if(AC){bFx=mk('効果音','音','効果音を入れる');box.appendChild(bFx)}
 hud.insertBefore(box,document.getElementById('steps'));
 
@@ -357,7 +362,7 @@ function chunk(t,out,gapEnd){
  var parts=t.split('、'),cur='',pieces=[];
  parts.forEach(function(p,i){var q=p+(i<parts.length-1?'、':'');if(cur&&(cur+q).length>46){pieces.push(cur);cur=q}else cur+=q});
  if(cur)pieces.push(cur);
- pieces.forEach(function(p,i){out.push({t:p,gap:i<pieces.length-1?160:gapEnd})})}
+ pieces.forEach(function(p,i){out.push({t:p,gap:i<pieces.length-1?200:gapEnd})})}
 /* 読むのは場面の本文だけ（見出し・本文・名札のリスト）。年号・場所・バッジ・図・キャプションは読まない */
 function lines(step){
  var out=[];
@@ -368,54 +373,68 @@ function lines(step){
   var t=c.textContent.replace(/\s+/g,'');if(!t)return;
   if(!/[。！？]$/.test(t))t+='。';
   var head=/^H[12]$/.test(n.tagName),ss=t.match(/[^。！？]+[。！？]?/g)||[];
-  ss.forEach(function(s,i){chunk(s,out,head?700:(i<ss.length-1?260:480))})});
+  ss.forEach(function(s,i){chunk(s,out,head?900:(i<ss.length-1?500:800))})});
  return out}
 /* ボックス（場面のカード）をタップ → そのボックスだけ読む。同じボックスをもう一度タップ → 即停止。別のボックス → 読み直し */
-function mark(el){if(readEl&&readEl!==el)readEl.classList.remove('rd-now');readEl=el;if(el)el.classList.add('rd-now')}
+function setBtn(st,on){var b=st.querySelector('.rd-btn');if(!b)return;
+ b.setAttribute('aria-pressed',on?'true':'false');
+ var l=on?'読み上げを止める':'このカードを読み上げる';b.title=l;b.setAttribute('aria-label',l)}
+function mark(el){if(readEl&&readEl!==el){readEl.classList.remove('rd-now');setBtn(readEl,false)}readEl=el;if(el){el.classList.add('rd-now');setBtn(el,true)}}
 function hardCancel(){try{SS.cancel()}catch(e){}}
-function stopRead(){reading=false;tok++;clearTimeout(gapT);Q=[];hardCancel();mark(null);applyMaster()}
+function isBusy(){try{return !!(SS.speaking||SS.pending||SS.paused)}catch(e){return false}}
+var keepT=0;
+function stopKeep(){clearInterval(keepT);keepT=0}
+function startKeep(){stopKeep();keepT=setInterval(function(){try{if(reading&&SS.speaking&&!SS.paused)SS.resume()}catch(e){}},5000)}
+/* 何も読んでいないときは cancel() を呼ばない（iOS Safari は cancel 直後の speak を取りこぼすことがある） */
+function stopRead(){var was=reading;reading=false;tok++;clearTimeout(gapT);stopKeep();Q=[];if(was||isBusy())hardCancel();mark(null);applyMaster()}
 function speakQ(my){
  clearTimeout(gapT);
- (function next(){
+ var errs=0,retried=false;
+ (function next(plain){
   if(my!==tok)return;
-  if(qi>=Q.length){stopRead();return}
+  if(qi>=Q.length){reading=false;stopKeep();Q=[];mark(null);applyMaster();return}
   var item=Q[qi],u=new SpeechSynthesisUtterance(item.t);u.lang='ja-JP';u.rate=.95;u.pitch=1;
-  var v=voice();if(v){u.voice=v;u.lang=v.lang}
-  var done=false;
-  var fin=function(){if(done||my!==tok)return;done=true;qi++;gapT=setTimeout(next,item.gap)};
+  /* 声のリストが空でも lang だけで読める。最初の文で失敗したら声の指定を外して一度だけやり直す */
+  var v=plain?null:voice();if(v){u.voice=v;u.lang=v.lang}
+  var done=false,wd=0;
+  var fin=function(){if(done||my!==tok)return;done=true;clearTimeout(wd);qi++;gapT=setTimeout(next,item.gap)};
+  u.onstart=function(){errs=0};
   u.onend=fin;
-  u.onerror=function(e){if(e&&(e.error==='interrupted'||e.error==='canceled'))return;fin()};
-  keepU=u;SS.speak(u)})()}
+  u.onerror=function(e){
+   if(e&&(e.error==='interrupted'||e.error==='canceled'))return;
+   if(done||my!==tok)return;
+   if(qi===0&&!retried){retried=true;done=true;clearTimeout(wd);hardCancel();gapT=setTimeout(function(){next(true)},150);return}
+   errs++;if(errs>=3){stopRead();return}
+   fin()};
+  /* 終了イベントが来ない環境向けの保険 */
+  wd=setTimeout(function(){if(!done&&my===tok){hardCancel();fin()}},6000+item.t.length*450);
+  keepU=u;
+  try{SS.speak(u)}catch(e){u.onerror({error:'speak-failed'})}
+ })(false)}
 function readBox(step){
  var my=++tok;clearTimeout(gapT);
- var busy=false;try{busy=SS.speaking||SS.pending}catch(e){}
- hardCancel();
+ var busy=reading||isBusy();
  Q=lines(step);qi=0;
  if(!Q.length){stopRead();return}
- reading=true;mark(step);applyMaster();
- /* 直前の読み上げを止めた直後は少し待つ（ブラウザが新しい読み上げを取りこぼすため）。最初のタップは待たずに始める（iOSの制約） */
- if(busy)setTimeout(function(){if(my===tok)speakQ(my)},90);else speakQ(my)}
-function tapOK(e,card){
- if(!ttsOn||e.defaultPrevented||e.button>0)return false;
- var t=e.target;if(!t||!t.closest)return false;
- if(t.closest('a,button,input,select,textarea,summary,label,figure,[contenteditable]'))return false;
- try{var sel=window.getSelection();if(sel&&!sel.isCollapsed&&String(sel).length>0)return false}catch(x){}   /* テキスト選択中は読み上げない */
- return card.contains(t)}
+ reading=true;mark(step);applyMaster();startKeep();
+ /* 何も読んでいなければ、クリックの中で同期的にそのまま始める。読み途中の切り替えのときだけ cancel して短く待つ */
+ if(busy){hardCancel();setTimeout(function(){if(my===tok){try{if(SS.paused)SS.resume()}catch(e){}speakQ(my)}},180)}
+ else speakQ(my)}
+var ICON_PLAY='<svg class="ic-play" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 6h2.5L9 3v10L5.5 10H3z"/><path d="M11 5.5a3.5 3.5 0 0 1 0 5l-.9-.9a2.2 2.2 0 0 0 0-3.2z"/></svg>',
+ ICON_STOP='<svg class="ic-stop" viewBox="0 0 16 16" aria-hidden="true"><rect x="3.5" y="3.5" width="9" height="9" rx="1.5"/></svg>';
 if(SS){
  loadVoices();
  try{SS.addEventListener('voiceschanged',loadVoices)}catch(e){SS.onvoiceschanged=loadVoices}
  steps.forEach(function(st){
-  var card=st.firstElementChild||st;
-  card.addEventListener('click',function(e){
-   if(!tapOK(e,card))return;
+  var card=st.firstElementChild;
+  if(!card||!lines(st).length)return;
+  var b=document.createElement('button');b.type='button';b.className='rd-btn';b.setAttribute('aria-pressed','false');
+  b.title='このカードを読み上げる';b.setAttribute('aria-label','このカードを読み上げる');b.innerHTML=ICON_PLAY+ICON_STOP;
+  card.insertBefore(b,card.firstChild);
+  b.addEventListener('click',function(e){
+   e.preventDefault();e.stopPropagation();
    if(reading&&readEl===st){stopRead();return}
    readBox(st)})});
- document.body.classList.add('tts-ok');
- bRead.addEventListener('click',function(){
-  ttsOn=!ttsOn;if(!ttsOn&&reading)stopRead();
-  document.body.classList.toggle('tts-ok',ttsOn);
-  bRead.setAttribute('aria-pressed',ttsOn?'true':'false');
-  setLab(bRead,'読み上げ','読',ttsOn?'タップで読み上げ：入（押すと切）':'タップで読み上げ：切（押すと入）')});
  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&reading)stopRead()});
  addEventListener('pagehide',function(){try{SS.cancel()}catch(e){}});
 }
