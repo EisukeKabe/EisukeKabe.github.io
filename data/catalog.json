@@ -91,5 +91,12 @@
     "date": "2026-12-16",
     "description": "殷・周から春秋戦国、秦・漢までの王朝交代を扱う教材。",
     "worksheet": "content/materials/world-history/09-ancient-china/worksheet.pdf"
+  },
+  {
+    "path": "content/materials/world-history/10-northern-southern-dynasties/index.html",
+    "title": "No.10「魏晋南北朝と東アジア文化圏の形成」",
+    "date": "2026-12-16",
+    "description": "魏晋南北朝と東アジア文化圏の形成を扱う教材。",
+    "worksheet": "content/materials/world-history/10-northern-southern-dynasties/worksheet.pdf"
   }
 ]
