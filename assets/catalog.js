@@ -83,7 +83,10 @@ async function loadCatalog() {
 
     for (const container of groups) {
       const entries = byGroup.get(container.dataset.catalog) ?? [];
-      entries.sort((a, b) => b.date.localeCompare(a.date) || a.path.localeCompare(b.path, "en"));
+      entries.sort((a, b) => b.date.localeCompare(a.date) ||
+        (container.dataset.catalog === "quiet-archive"
+          ? b.path.localeCompare(a.path, "en", { numeric: true })
+          : a.path.localeCompare(b.path, "en")));
       renderList(container, entries);
     }
 
