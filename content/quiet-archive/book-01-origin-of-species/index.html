@@ -37,6 +37,22 @@
   .title-page { max-width: 17rem; }
   img { display: block; width: 100%; height: auto; }
   figcaption { margin-top: .65rem; color: #524b43; }
+  .timeline {
+    padding: .8rem 1rem;
+    border-block: 1px solid #c7bdac;
+    background: #f1ece1;
+  }
+  .timeline figcaption { margin-top: 0; font-weight: 700; }
+  .timeline dl { margin: .5rem 0 0; font: .875rem/1.65 system-ui, sans-serif; }
+  .timeline dl > div {
+    display: grid;
+    grid-template-columns: minmax(7.15rem, 25%) 1fr;
+    gap: .65rem;
+    padding: .35rem 0;
+    border-top: 1px solid #d8cebf;
+  }
+  .timeline dt { color: #6f3728; font-weight: 650; }
+  .timeline dd { margin: 0; }
   footer { margin: 2.5rem 0; padding-top: .25rem; border-top: 1px solid #a39b8c; }
   footer h2 { margin-top: 1.2em; }
   footer ol { padding-inline-start: 1.5em; }
@@ -71,6 +87,22 @@
 
 <p>1858年6月、イングランド南東部のダウンにいたダーウィンに、マレー諸島で採集していたアルフレッド・ラッセル・ウォレスから原稿が届く。ウォレスも独立に、環境のもとで有利な違いを持つ個体が生き残り、その性質が広がっていくと考えていた。ダーウィンは受け取ったその日に、ライエルへ手紙を書いた。ライエルと植物学者のジョセフ・ダルトン・フッカーが手配して、7月1日、ロンドン・リンネ協会でウォレスの原稿とダーウィンの旧稿・書簡の抜粋が一緒に発表された。ダーウィンは執筆中だった大著を中断して、自分ではその要約と呼ぶ本を出す。それが、翌年の『種の起源』だった。ウォレスから原稿が届く十日ほど前の手紙には、自然選択と、もう一つ「分岐の原理」が本の中心だと、すでに書いてある。<a class="ref" href="#letters" aria-label="出典4">[4]</a></p>
 
+<figure class="timeline">
+  <figcaption>年表　ビーグル号の航海から『種の起源』の受容まで</figcaption>
+  <dl>
+    <div><dt>1831–36年</dt><dd>ビーグル号で航海。1835年にガラパゴス諸島を訪れる。<a class="ref" href="https://darwin-online.org.uk/converted/manuscripts/Darwin_C_R_BeagleDiary_EHBeagleDiary.html">航海日記</a></dd></div>
+    <div><dt>1837年</dt><dd>種が変化する過程を考えるノート（ノートB）を書き始める。<a class="ref" href="#background" aria-label="出典2">[2]</a></dd></div>
+    <div><dt>1838年</dt><dd>マルサスの『人口論』を読み、自然選択の着想を得る。<a class="ref" href="#background" aria-label="出典2">[2]</a></dd></div>
+    <div><dt>1842・44年</dt><dd>1842年に短い草稿を書き、1844年に長い草稿に書き直す。<a class="ref" href="#publication" aria-label="出典3">[3]</a></dd></div>
+    <div><dt>1858年7月1日</dt><dd>リンネ協会でダーウィンとウォレスの論考が一緒に発表される。<a class="ref" href="#letters" aria-label="出典4">[4]</a></dd></div>
+    <div><dt>1859年11月24日</dt><dd>ジョン・マレー社から『種の起源』初版が刊行される。<a class="ref" href="#origin" aria-label="出典1">[1]</a></dd></div>
+    <div><dt>1866年</dt><dd>メンデルがエンドウの交配実験の論文を刊行する。<a class="ref" href="#inheritance" aria-label="出典5">[5]</a></dd></div>
+    <div><dt>1867年</dt><dd>ジェンキンが、交配を重ねると有利な違いは薄まると批判する。<a class="ref" href="#inheritance" aria-label="出典5">[5]</a></dd></div>
+    <div><dt>1872年</dt><dd>第6版刊行。自然選択説への異論に答える章を加える。<a class="ref" href="https://darwin-online.org.uk/converted/pdf/1872_Origin_F391.pdf">第6版</a></dd></div>
+    <div><dt>1930～40年代</dt><dd>遺伝学と自然選択の統合が進む。マイヤーらは、種の区別で交配の隔たりを重く見る。<a class="ref" href="#species" aria-label="出典6">[6]</a></dd></div>
+  </dl>
+</figure>
+
 <h2>選ばれるたびに、どうして違いが増えるのか</h2>
 
 <p>本の第1章に出てくるのは、飼われているハトなんだ。尾羽を扇状に開く品種がいる。食べ物を一時ためる喉元の袋が、目につくほど膨らむ品種もいる。これだけ体つきが違うハトを外で見つけたら、別々の種だと分類してしまうかもしれない。ダーウィンは、羽色や交配した子の特徴、飼育の記録を照らし合わせて、これらの品種がカワラバトに由来すると考えた。親から伝わる小さな違いがあって、人が毎世代、繁殖させる個体を選べば、同じ祖先からかなり違う姿が出てくる。<a class="ref" href="#origin" aria-label="出典1">[1]</a></p>
@@ -101,6 +133,11 @@
 <h2>同じ島で、二度の干ばつを見た</h2>
 
 <p>今度は、実際に鳥の違いがどう残ったかを見てみよう。ガラパゴス諸島のダフネ・メジャー島で、ピーターとローズマリー・グラントは、フィンチのくちばしや、何を食べているかを何年も記録した。1977年の干ばつでは、小さな種子が乏しくなり、大きく硬い実を割れるガラパゴスフィンチ（<i lang="la">Geospiza fortis</i>）のうち、くちばしが大きめの個体が比較的よく生き残った。<a class="ref" href="#grant" aria-label="出典7">[7]</a></p>
+
+<figure class="galapagos">
+  <img src="galapagos.png" width="1440" height="1010" alt="ガラパゴス諸島主部の地図。西にイサベラ島、中央にサンティアゴ島、東にサン・クリストバル島、南にフロレアナ島。ダフネ・メジャー島はサンティアゴ島の南東にある。" loading="lazy">
+  <figcaption>ガラパゴス諸島主部。茶色の丸はダーウィンが1835年に上陸した4島のおおよその位置。青いひし形はグラント夫妻がフィンチを調べたダフネ・メジャー島。<a href="https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-land/">海岸線（Natural Earth、1:1,000万）</a> · <a href="https://darwin-online.org.uk/EditorialIntroductions/Chancellor_fieldNotebooks1.17.html">上陸した島（Darwin Online）</a> · <a href="https://doi.org/10.1002/ece3.9399">ダフネ・メジャー島の座標（Carriónほか）</a></figcaption>
+</figure>
 
 <p>2003年と2004年にも雨が少なかった。そのころには、硬い実をもっと効率よく割れるオオガラパゴスフィンチ（<i lang="la">Geospiza magnirostris</i>）が島に定着していた。1977年にはたまに飛んでくる程度だった鳥が、今度は同じ食べ物を利用して、その硬い実が乏しくなった。2004年から2005年にかけては、<i lang="la">G. fortis</i> のうち、くちばしの小さめな個体のほうが生き残りやすかった。繁殖が再開した2005年に生まれた世代を調べると、干ばつ前の親世代より、くちばしの平均が小さくなっていた。<a class="ref" href="#grant" aria-label="出典7">[7]</a></p>
 
