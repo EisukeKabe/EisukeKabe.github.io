@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>アダム・スミス『国富論』で読む、分業と市場の広さ | Quiet Archive</title>
+<style>
+  :root { color-scheme: light; background: #f8f5ed; color: #242822; }
+  body {
+    margin: 0;
+    font: 18px/1.95 "Hiragino Mincho ProN", "Yu Mincho", "Noto Serif CJK JP", serif;
+    overflow-wrap: break-word;
+  }
+  article { width: min(100% - 2.5rem, 45rem); margin: 0 auto; }
+  header {
+    margin: clamp(2rem, 6vw, 4rem) 0 1.65rem;
+    padding-bottom: 1.45rem;
+    border-bottom: 1px solid #a39b8c;
+  }
+  h1 { margin: .45rem 0 0; font-size: clamp(1.7rem, 5vw, 2.65rem); line-height: 1.4; }
+  h2 { margin: 2.25em 0 .7em; font-size: 1.3em; line-height: 1.55; }
+  p { margin: 0 0 1.2em; }
+  a, h2, time { color: #6f3728; }
+  a { text-underline-offset: .2em; }
+  time, figcaption, footer, .ref, .timeline dl, .steps, .production {
+    font-family: system-ui, sans-serif;
+  }
+  time, figcaption, footer, .timeline dl, .steps, .production { font-size: .875rem; line-height: 1.7; }
+  .ref { font-size: .69em; white-space: nowrap; vertical-align: .12em; }
+  figure { margin: 1.85rem auto 2.6rem; }
+  .title-page { max-width: 17rem; }
+  .engraving { max-width: 32rem; }
+  .map { max-width: 33rem; }
+  img { display: block; width: 100%; height: auto; }
+  figcaption { margin-top: .65rem; color: #524b43; }
+  .timeline, .diagram { padding: .8rem 1rem; border-block: 1px solid #c7bdac; background: #f1ece1; }
+  .timeline figcaption, .diagram figcaption { margin-top: 0; font-weight: 700; }
+  .timeline dl { margin: .5rem 0 0; }
+  .timeline dl > div {
+    display: grid;
+    grid-template-columns: minmax(6.25rem, 25%) 1fr;
+    gap: .65rem;
+    padding: .35rem 0;
+    border-top: 1px solid #d8cebf;
+  }
+  .timeline dt, .production strong { color: #6f3728; }
+  .timeline dt { font-weight: 650; }
+  .timeline dd { margin: 0; }
+  .steps {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 11rem), 1fr));
+    gap: .5rem;
+    padding: 0;
+    counter-reset: stage;
+    list-style: none;
+  }
+  .steps li { padding: .5rem .55rem; border: 1px solid #d8cebf; background: #f8f5ed; }
+  .steps li::before { counter-increment: stage; content: counter(stage) ". "; font-weight: 700; }
+  .production { margin: .45rem 0 0; }
+  footer { margin: 2.5rem 0; padding-top: .25rem; border-top: 1px solid #a39b8c; }
+  footer h2 { margin-top: 1.2em; }
+  footer ol { padding-inline-start: 1.5em; }
+  footer li { margin-bottom: .65em; }
+  footer nav { border-top: 1px solid #a39b8c; margin-top: 1.5rem; padding-top: 1rem; }
+  @media (max-width: 35rem) { body { font-size: 1rem; } }
+</style>
+</head>
+<body>
+<main>
+<article>
+<header>
+  <time datetime="2026-12-21">2026年12月21日</time>
+  <h1>アダム・スミス『国富論』で読む、分業と市場の広さ</h1>
+</header>
+
+<p>1776年3月9日、ロンドンでアダム・スミスの『国富論』が出た。国の人たちが一年に使う食べ物や衣服や道具を、どうすればもっと手に入れられるのか、というところから始まる本だ。それで、最初の章に出てくるのが、十人でピンを作る小さな作業場。服地なんかを留める、頭のついた細いピンね。十人で手順を分けたら、一日に四万八千本を超えた、とスミスは書く。そこまで作れるようになったら、次に気になるのは、そんなにたくさん、誰が買うんだろう、ということだ。本の最初の三章を順番に読むと、スミスはまさにそこまで考えてる。<a class="ref" href="#wealth" aria-label="出典1">[1]</a></p>
+
+<figure class="title-page">
+  <img src="title-page.jpg" width="376" height="450" alt="1776年のロンドン初版の扉。英語の書名、アダム・スミスの名、刊行者の名が印刷されている">
+  <figcaption>『国富論』初版第1巻の扉。W・ストラハン、T・カデル刊、ロンドン、1776年。<a href="https://commons.wikimedia.org/wiki/File:Wealth_of_Nations.jpg">Wikimedia Commons</a> · <a href="https://creativecommons.org/publicdomain/mark/1.0/">パブリックドメイン</a></figcaption>
+</figure>
+
+<h2>十人でピンを作る</h2>
+
+<p>スミスが描いたのは、針金を引き伸ばす人がいて、まっすぐにする人がいて、それから切って、先を尖らせる、という作業場だ。頭を作るだけで二、三の工程がいる。頭を取りつけたら、表面を白く仕上げて、最後は紙に刺してそろえる。全部でおよそ十八工程。スミスが見たと書いているところは道具も十分にはそろっていなくて、二つ三つと担当を兼ねる人もいた。それでも十人が力を入れて働けば、一日に約十二ポンドできる。中くらいのピンなら一ポンドに四千本余り入るので、一人あたりに直すと一日およそ四千八百本になる。<a class="ref" href="#wealth" aria-label="出典1">[1]</a></p>
+
+<p>一人で最初から最後までやる場合の数字も出てくる。この仕事を習ったことがなく、道具にも慣れていない人なら、一日に二十本はとても作れない。一つ作るのも難しいかもしれない、とスミスは見積もった。こっちは同じ十人を一人ずつ働かせて計った数字じゃない。そこでスミスが挙げるのが、同じ手順を繰り返せば手が慣れること、作業を替えるたびにかかる時間を省けること、それから、仕事を一つずつ見ると、それに合う道具が考えやすくなることだ。四千八百本には、手の動きも、時間の使い方も、道具を改良する余地も入ってる。<a class="ref" href="#wealth" aria-label="出典1">[1]</a></p>
+
+<figure class="diagram">
+  <figcaption>ピン作りの主な工程と、スミスが記した一日の生産量</figcaption>
+  <ol class="steps" role="list">
+    <li>針金を引き伸ばし、まっすぐにする</li>
+    <li>針金を切り、先を尖らせる</li>
+    <li>頭をつける側を研ぐ</li>
+    <li>ピンの頭を作る（2～3工程）</li>
+    <li>頭を取りつけ、表面を白く仕上げる</li>
+    <li>紙に刺してそろえる</li>
+  </ol>
+  <div class="production">約18工程のうち本文に挙がる作業をまとめた。十人で<strong>一日約12ポンド</strong>。中サイズで<strong>合計48,000本余り</strong>、十人で割ると<strong>一人約4,800本</strong>。<a class="ref" href="#wealth" aria-label="出典1">[1]</a></div>
+</figure>
+
+<p>ピンの作り方は、当時のフランスでも何度か印刷されてる。1755年に出たディドロたちの『百科全書』第5巻では、アレクサンドル・ドレールがピンを作る十八の作業を書き出した。技師ペロネによる別の記録も残ってる。研究者のジャン＝ルイ・ポーセルは、『百科全書』の項目のほかにも、スミスが使った可能性のあるフランス語の資料を挙げている。人数や出来高に目が行くけど、スミスがピンを選んだ理由も面白い。織物みたいに規模の大きい産業だと、工程がいくつもの場所に分かれていて、見学しても一度には見えない。ピンなら、最初の針金から紙に刺すところまで、同じ部屋で見渡せる。<a class="ref" href="#wealth" aria-label="出典1">[1]</a> <a class="ref" href="#pins" aria-label="出典2">[2]</a></p>
+
+<figure class="engraving">
+  <img src="pin-making.jpg" width="600" height="479" alt="上段に職人たちのピン製造作業、下段に工程ごとの道具を描いた版画" loading="lazy">
+  <figcaption>『百科全書』図版集「ピン職人」第2図、1762年。ルイ＝ジャック・グシエ原画、A・J・ドフェルト彫版。フランスの作業場を描いた図版。<a href="https://commons.wikimedia.org/wiki/File:1762_Diderot%27s_Encyclopedie%2C_Epinglier_II.jpg">Wikimedia Commons</a> · <a href="https://creativecommons.org/publicdomain/mark/1.0/">パブリックドメイン</a></figcaption>
+</figure>
+
+<h2>専業で食べていけるだけの買い手がいるか</h2>
+
+<p>第2章になると、スミスは晩飯の話をする。肉屋やビールの醸造屋やパン屋に、自分が腹を空かせている事情をいちいち話さなくても、相手にも得になる条件を出せば取引はできる。こっちはパンを買えるし、パン屋はその代金で別のものを買える。知り合いでもない大勢の人に日々の暮らしを支えてもらうなら、こういう関係が要る。ピンを作る人が、食べ物を自分で全部用意せずに一日中ピンを作っていられるのも、作った分を売って暮らせるからだ。<a class="ref" href="#wealth" aria-label="出典1">[1]</a></p>
+
+<p>だから第3章では、分業をどこまで細かくできるかは市場の広さで決まる、と話が進む。市場の広さっていうのは、ここでは、作ったものを実際に買ってくれる相手にどれだけ届くか、ということ。スミスはスコットランド北部の内陸を思い浮かべて、釘を一日千本作れる職人がいても、一年かけてその一日分さえ売り切れないところでは、釘だけで暮らせないだろうと書く。そこに住んでいる大工が家具も荷車も作るのは、仕事が遅いからでも腕が足りないからでもない。一種類だけ作っていては、注文が足りないんだ。<a class="ref" href="#wealth" aria-label="出典1">[1]</a></p>
+
+<p>すると、船の話が関係してくる。スミスの計算では、ロンドンとエディンバラを往復する荷車は、二人と馬八頭で、六週間ほどに四トン近く運ぶ。同じ期間に、ロンドンとエディンバラの港リースを往復する船なら、船員六人か八人で二百トンを運ぶこともよくあったという。海上輸送の危険や保険料もある。それでも、重さのわりに値段が安い品まで遠くへ送れるとなると、売り先が変わる。町の数も住む人の数もそのままで、専業で暮らせる仕事が増えうる。スミスはそこまで含めて市場を見ていた。<a class="ref" href="#wealth" aria-label="出典1">[1]</a></p>
+
+<p>スミスはグラスゴー大学で道徳哲学を教えたあと、若いバクルー公爵の家庭教師として大陸へ渡った。1764年、フランス南部のトゥールーズから友人のデイヴィッド・ヒュームに、暇をつぶすために本を書き始めた、と手紙を出してる。その手紙に本の題名はないけど、ピンの話なら渡仏前のグラスゴーでの講義にもすでに出てくる。帰国後はスコットランドのカコーディで執筆し、ロンドンで刊行にこぎつけた。その年の7月、北米の十三植民地が独立を宣言する。『国富論』では刊行の時点で、植民地との貿易を自国の商人に独占させ、そのための軍事費を納税者が負担する仕組みが、誰にとって得なのかを問うていた。<a class="ref" href="#wealth" aria-label="出典1">[1]</a> <a class="ref" href="#pins" aria-label="出典2">[2]</a> <a class="ref" href="#life" aria-label="出典3">[3]</a></p>
+
+<figure class="map">
+  <img src="smith-map.png" width="1240" height="1260" alt="スミスゆかりの7都市。スコットランドの西にグラスゴー、東にカコーディとエディンバラ。南にロンドンがあり、海峡を渡るとパリ、南にトゥールーズ、パリの南東にジュネーヴがある" loading="lazy">
+  <figcaption>スミスが学び、教え、執筆した町と大陸滞在先。都市は現在の位置。<a href="https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-land/">海岸線はNatural Earth 1:1,000万 Land（パブリックドメイン）</a>。<a class="ref" href="#life" aria-label="出典3">[3]</a></figcaption>
+</figure>
+
+<figure class="timeline">
+  <figcaption>年表　スミスの生涯と『国富論』の刊行</figcaption>
+  <dl>
+    <div><dt>1723年</dt><dd>スコットランドのカコーディで生まれ、6月5日に洗礼を受ける。</dd></div>
+    <div><dt>1751～64年</dt><dd>グラスゴー大学で論理学、のちに道徳哲学を教える。</dd></div>
+    <div><dt>1759年</dt><dd>『道徳感情論』初版を刊行する。</dd></div>
+    <div><dt>1764～66年</dt><dd>バクルー公爵に同行し、トゥールーズ、ジュネーヴ、パリなどに滞在する。</dd></div>
+    <div><dt>1767～73年</dt><dd>カコーディを拠点に『国富論』の執筆を進める。</dd></div>
+    <div><dt>1776年3月9日</dt><dd>ロンドンで『国富論』初版（全2巻）を刊行する。</dd></div>
+    <div><dt>1784年</dt><dd>『国富論』第3版（全3巻）を刊行。「重商主義体系の結論」などを増補する。</dd></div>
+    <div><dt>1790年</dt><dd>『道徳感情論』第6版を刊行する。7月17日、エディンバラで死去。</dd></div>
+  </dl>
+</figure>
+
+<h2>商人が得をするとき、誰が得をするか</h2>
+
+<p>第4編には、外国からの輸入を制限してまで国内産業を守る必要があるのか、という章がある。スミスの答えの一つは、商人は資金を手元に近いところに置くほうが安心なので、利益が同じくらいなら国内で使いたがる、というものだ。取引相手のことも、もめたときに頼る法律のことも、地元ならよくわかってる。そのうえで、その資金でできるだけ価値の高い品を作ろうとすれば、国内で一年に生まれる生産物の価値が増える。商人は自分の安全と利益を考えただけなのに、国内の年間所得を増やすことにもなる。このくだりで出てくるのが、「見えざる手」という言葉だ。『国富論』ではここ一か所に出てくる。<a class="ref" href="#wealth" aria-label="出典1">[1]</a></p>
+
+<p>その言い方をどう聞くかで、研究者の読みも分かれる。エマ・ロスチャイルドは、同じ章で、公益のためと言いながら商売する人のことをスミスがそっけなく扱う点も読んで、「見えざる手」には軽い皮肉があると考えた。ギャヴィン・ケネディは、商人が感じる投資先の危険と、その判断から意図せず生じる効果に注目する。どこに資金を置くかについては、商人の持っている地元の情報が話の前提になってる。そこで考えたいのは、自分の利益を追う人が、別の条件に置かれたらどうするか、ということだ。<a class="ref" href="#invisible-hand" aria-label="出典4">[4]</a></p>
+
+<p>実際、同じ商売の人たちが集まると、値段をつり上げる相談に行き着きがちだ、とスミスは第1編でも書いてる。第4編で取り上げたイギリス東インド会社は、特許で取引を独占し、ベンガルでは統治も担っていた。会社は買い手としては現地の品を安く仕入れたいし、売り手としては競争相手を締め出して高く売りたい。統治する側なら住民が豊かになり、収入が増えることにも関心があるはずなのに、商人としての都合がそれに優先してしまう。買い手と売り手が自由に相手を選べる場合と、取引相手を権力で限れる場合とでは、自分の利益を追う行動の結果が変わる。<a class="ref" href="#wealth" aria-label="出典1">[1]</a></p>
+
+<figure class="engraving">
+  <img src="east-india-house.jpg" width="612" height="437" alt="ロンドンにあった東インド会社本館。列柱のある正面と、通りを行き交う人々が描かれている" loading="lazy">
+  <figcaption>ロンドンの東インド会社本館。スミス没後の1817年ごろにトマス・ホズマー・シェパードが描いたもの。<a href="https://commons.wikimedia.org/wiki/File:East_India_House_THS_1817_edited.jpg">Wikimedia Commons</a> · <a href="https://creativecommons.org/publicdomain/mark/1.0/">パブリックドメイン</a></figcaption>
+</figure>
+
+<p>1784年の第3版で足した章では、そもそも品物を作るのは、誰かがそれを使うためだ、と言い切っている。輸入を制限して国内の作り手を守れば、買う人がもっと安く手に入れられたはずの品に余分な金を払う。その負担を引き受ける人まで数に入れて、誰のための政策なのかを考えよう、という話だ。<a class="ref" href="#wealth" aria-label="出典1">[1]</a></p>
+
+<p>ここで、先に書いた『道徳感情論』も関わってくる。こちらでいう「共感」は、相手の立場を想像して、その人が何を感じているかを考えることだ。自分の行いについても、どちらにも肩入れしない人ならどう見るか、と考える。スミスはこれを「公平な観察者」と呼ぶ。19世紀後半のドイツでは、人間を共感で説明する本と、自分の利益で説明する本とは矛盾する、フランス旅行で思想が変わったんだ、という読み方が出た。「アダム・スミス問題」と呼ばれる議論だ。いまは、共感を利他心と同じものと扱うと、そもそもの議論を取り違える、という見方が有力だ。パン屋に代金を払う動機は自分の晩飯でいいし、だからといって、代金をごまかした自分の行いが正しいことにはならない。単純な転向説には無理があるとしても、市場のなかでこうした道徳的な判断がどこまで働くとスミスが考えたのかは、読み方が分かれる。<a class="ref" href="#sentiments" aria-label="出典5">[5]</a></p>
+
+<h2>一日中、同じ仕事をする人の側から読む</h2>
+
+<p>最後の第5編で、スミスはまた分業の話をする。今度は、一日に何本できるかを数える側から、毎日その工程をやる側へと話が移る。いつも同じ単純な手順で、難しいことを考えたり、新しいやり方を試したりする必要がほとんどなければ、そういう力を使う機会がなくなる。仕事以外のことを判断したり、社会のことを人と話したりする力まで衰えうる、とスミスは考えた。家計に余裕がなければ、子どもは働ける年になったら仕事に就くし、仕事が終わってから勉強する時間も気力も残りにくい。<a class="ref" href="#wealth" aria-label="出典1">[1]</a></p>
+
+<p>賃金の話でも、スミスは働く人の側から考えてる。第1編第8章では、雇う側と雇われる側が賃金を決めるとき、雇い主は人数が少なくて足並みをそろえやすいし、仕事を止めても蓄えで暮らせる期間が長い、と指摘する。作業場で一人あたり何本作れたかを割り算しても、その人にいくら渡るかは出てこない。人数や蓄えの違いで、交渉できる条件も違ってくる。<a class="ref" href="#wealth" aria-label="出典1">[1]</a></p>
+
+<p>そこで、地区ごとに小さな学校を設けて、読み書きと計算を習えるようにしようと言う。働く人の家でも払える額の授業料にして、教師の給料の一部は公費で出す。スミスが政府の役目として挙げたのは、国防、司法、それに、社会への利益は大きくても少数の出資者には採算が合わない事業や施設だった。道路や運河が使えれば遠くの買い手と取引できる。学校に通えれば、仕事のなかでは使う機会が少ない力を養える。同じ本で両方に公の出番があるのは、取引が増えれば社会に必要なものも全部そろう、と考えていたわけじゃないからだ。<a class="ref" href="#wealth" aria-label="出典1">[1]</a></p>
+
+<p>いまの工場では、分業は一つの建物の中だけで起きるわけじゃない。経済学者トマス・ホームズが米国の製造業を調べると、同じ業種の工場が近くに多いところほど、材料や部品などを外から買う比率が高い傾向があった。集まったことが原因だとこの数字だけで決まるわけじゃないけど、取引相手が多いところでは、工程を専門の会社に任せやすい、という読み方ができる。<a class="ref" href="#holmes" aria-label="出典6">[6]</a></p>
+
+<p>それで、最初の十人のところに戻ってみる。一日に四万八千本作れたと聞けば、まず作り方を知りたくなる。でも、それを一日だけで終わらせず仕事として続けるには、次の四万八千本も売れる相手がいる。その相手に届く道や船があって、値段や取引先を一部の商人だけで決められない仕組みもいる。そこで働く人には、仕事以外のことを学ぶ時間もいる。何本作れたかと、その作り方でどんなふうに暮らせるか。『国富論』は、その二つを一冊の中で考えてる。<a class="ref" href="#wealth" aria-label="出典1">[1]</a></p>
+
+<footer>
+  <h2>出典</h2>
+  <ol>
+    <li id="wealth">Adam Smith, <cite lang="en">An Inquiry into the Nature and Causes of the Wealth of Nations</cite>（1776年初版）。序論、第1編第1～3章・第8章・第10章第2部、第4編第2・7～9章、第5編第1章第3部（青少年の教育）。<a href="https://www.gutenberg.org/ebooks/3300">Project Gutenberg全文</a> · <a href="https://oll-resources.s3.amazonaws.com/titles/220/Smith_0141-02_EBk_v6.0.pdf">グラスゴー版第1巻・第3版序言</a> · <a href="https://oll-resources.s3.amazonaws.com/titles/237/Smith_0206-01_EBk_v6.0.pdf#page=9">Cannan版の書誌序論</a></li>
+    <li id="pins">Alexandre Deleyre「Épingle」『百科全書』第5巻（1755年）。Jean-Louis Peaucelle「Adam Smith's use of multiple references for his pin making example」<cite lang="en">European Journal of the History of Economic Thought</cite> 13巻4号（2006年）。<a href="https://oll-resources.s3.us-east-2.amazonaws.com/oll3/store/titles/2732/Diderot_EncyclopedicLiberty1642_LF.pdf#page=217">「Épingle」英訳と講義への注</a> · <a href="https://doi.org/10.1080/09672560601025829">Peaucelle論文</a></li>
+    <li id="life"><cite lang="en">The Correspondence of Adam Smith</cite>、書簡82（スミスからヒューム、1764年7月5日）および巻頭年譜。グラスゴー大学の伝記と米国国立公文書館の独立宣言資料も参照。<a href="https://oll-resources.s3.amazonaws.com/titles/203/Smith_0141-07_EBk_v6.0.pdf">グラスゴー版書簡集</a> · <a href="https://www.gla.ac.uk/explore/adamsmith300/explorelearn/life/biography/">グラスゴー大学</a> · <a href="https://www.archives.gov/historical-docs/declaration">独立宣言</a></li>
+    <li id="invisible-hand">Emma Rothschild「Adam Smith and the Invisible Hand」<cite lang="en">American Economic Review</cite> 84巻2号（1994年）、319–322頁。Gavin Kennedy「Adam Smith and the Role of the Metaphor of an Invisible Hand」<cite lang="en">Economic Affairs</cite> 31巻1号（2011年）、53–57頁。<a href="https://www.jstor.org/stable/2117851">Rothschild論文</a> · <a href="https://doi.org/10.1111/j.1468-0270.2010.02048.x">Kennedy論文</a></li>
+    <li id="sentiments">Adam Smith, <cite lang="en">The Theory of Moral Sentiments</cite>（1759年初版、1790年第6版）、第1部第1篇、第3部。Leonidas Montes「Das Adam Smith Problem」<cite lang="en">Journal of the History of Economic Thought</cite> 25巻1号（2003年）、63–90頁。<a href="https://oll-resources.s3.amazonaws.com/titles/192/Smith_0141-01_EBk_v6.0.pdf">グラスゴー版『道徳感情論』</a> · <a href="https://doi.org/10.1080/1042771032000058325">Montes論文</a></li>
+    <li id="holmes">Thomas J. Holmes「Localization of Industry and Vertical Disintegration」<cite lang="en">The Review of Economics and Statistics</cite> 81巻2号（1999年）、314–325頁。<a href="https://users.econ.umn.edu/~holmes/class/2003f8601/papers/REStat1999.pdf">論文全文</a></li>
+  </ol>
+  <nav aria-label="チャンネル"><a href="../../../quiet-archive/book/">本チャンネルの目次へ</a></nav>
+</footer>
+</article>
+</main>
+</body>
+</html>
