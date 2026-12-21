@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>コンテナはどうやって世界の荷物の形を決めたのか</title>
+<style>
+  :root { color-scheme: light; background: #f8f5ed; color: #242822; }
+  body { margin: 0; font: 18px/1.95 "Hiragino Mincho ProN", "Yu Mincho", "Noto Serif CJK JP", serif; overflow-wrap: break-word; }
+  article { width: min(100% - 2.5rem, 45rem); margin: 0 auto; }
+  header { margin: clamp(2rem, 6vw, 4rem) 0 1.65rem; padding-bottom: 1.45rem; border-bottom: 1px solid #a39b8c; }
+  h1 { margin: .45rem 0 0; font-size: clamp(1.7rem, 5vw, 2.65rem); line-height: 1.4; }
+  h2 { margin: 2.25em 0 .7em; font-size: 1.3em; line-height: 1.55; }
+  p { margin: 0 0 1.2em; }
+  a, h2, time { color: #6f3728; }
+  a { text-underline-offset: .2em; }
+  time, figcaption, footer, .ref { font-family: system-ui, sans-serif; }
+  time, figcaption, footer { font-size: .875rem; line-height: 1.7; }
+  .ref { font-size: .69em; white-space: nowrap; vertical-align: .12em; }
+  figure { margin: 1.85rem auto 2.6rem; }
+  img { display: block; width: 100%; height: auto; }
+  figcaption { margin-top: .65rem; color: #524b43; }
+  .dimensions { padding: .8rem 1rem; border-block: 1px solid #c7bdac; background: #f1ece1; }
+  .dimensions figcaption { margin-top: 0; font-weight: 700; }
+  .dimensions dl { display: grid; gap: .9rem; margin: .65rem 0; font: .875rem/1.65 system-ui, sans-serif; }
+  .dimensions dt { font-weight: 650; }
+  .dimensions dd { margin: .15rem 0 0; }
+  .box-profile { box-sizing: border-box; display: block; border: 2px solid #664b3c; background: repeating-linear-gradient(90deg, #e9d7c7 0 6px, #c2a694 6px 8px); }
+  .box-20 { width: 49.6883%; aspect-ratio: 6058 / 2591; }
+  .box-40 { width: 100%; aspect-ratio: 12192 / 2591; }
+  .box-high { width: 100%; aspect-ratio: 12192 / 2896; }
+  .dimensions p { margin: .55rem 0 0; font: .875rem/1.65 system-ui, sans-serif; }
+  .timeline { padding: .8rem 1rem; border-block: 1px solid #c7bdac; background: #f1ece1; }
+  .timeline figcaption { margin-top: 0; font-weight: 700; }
+  .timeline dl { margin: .5rem 0 0; font: .875rem/1.65 system-ui, sans-serif; }
+  .timeline dl > div { display: grid; grid-template-columns: minmax(7.15rem, 25%) 1fr; gap: .65rem; padding: .35rem 0; border-top: 1px solid #d8cebf; }
+  .timeline dt { color: #6f3728; font-weight: 650; }
+  .timeline dd { margin: 0; }
+  footer { margin: 2.5rem 0; padding-top: .25rem; border-top: 1px solid #a39b8c; }
+  footer h2 { margin-top: 1.2em; }
+  footer ol { padding-inline-start: 1.5em; }
+  footer li { margin-bottom: .65em; }
+  footer nav { border-top: 1px solid #a39b8c; margin-top: 1.5rem; padding-top: 1rem; }
+  @media (max-width: 35rem) {
+    body { font-size: 1rem; }
+    .timeline dl > div { grid-template-columns: 1fr; gap: 0; }
+  }
+</style>
+</head>
+<body>
+<main>
+<article>
+<header>
+  <time datetime="2026-12-21">2026-12-21</time>
+  <h1>コンテナはどうやって世界の荷物の形を決めたのか</h1>
+</header>
+
+<p>1956年4月26日、アメリカ東岸、ニュージャージー州のポート・ニューアークから、アイディアルXという船がテキサスのヒューストンに向けて出た。甲板には、トラックの荷台から外した長さ35フィートの箱が58個載っていた。今日は、ここから今の輸送用コンテナにつながる話をしたい。港で箱が積まれているのを見ても、中身はそれぞれ違うよね。それでも同じクレーンで持ち上げて、船から鉄道やトラックに渡せる。箱のどこをそろえたらそれができて、そろえたことで港の仕事や品物の作り方までどう変わったのか。そこをたどってみたいんだ。<a class="ref" href="#source-port">[1]</a></p>
+
+<h2>港で荷物を一つずつ積んでいた</h2>
+
+<p>当時の港じゃ、木箱や樽、麻袋、それに木枠で梱包した機械なんかが、別々の荷物として届く。沖仲仕と呼ばれる港の作業員が一つずつ運んで、ロープの網やパレットに載せる。船のクレーンで船倉に下ろしたら、下で待っている人たちが、航海中に崩れないよう隙間を詰めて積む。着いた港では、それをまた一つずつ出す。こういう運び方をブレークバルク、つまり個品積みという。一般的な貨物船は海を走るのとほぼ同じだけ港にいて、積み下ろしに数日、長ければ2週間近くかかった。海上輸送の費用の約半分が港での積み下ろしだったともいわれる。<a class="ref" href="#source-box">[2]</a></p>
+
+<p>荷物を何度も持ち替えれば落とすこともあるし、埠頭で雨にも当たる。倉庫に置いた酒や衣料が抜き取られることもあった。荷主は丈夫な木箱と保管場所にお金を払って、壊れたり盗まれたりしたときに備えて保険もかける。だから工場で箱に詰めて封をし、届け先まで開けずに済むと、変わるのは積み込みの値段だけじゃない。マーク・レビンソンの『The Box』が紹介する事例では、損傷の補償請求は最大95％減り、海上保険料は最大30％下がった。どちらも変化が大きかった事例の数字だ。<a class="ref" href="#source-box">[2]</a></p>
+
+<p>箱に詰めたまま運ぶ方法は、アイディアルXの前にもあった。19世紀にはイギリスやアメリカで馬車と鉄道のあいだで箱を移していたし、1948年には米陸軍が波形の鋼板で補給用の箱を作った。朝鮮戦争中にはCONEXという補給便が日本から朝鮮半島へ箱を運び、1952年には米本土からの輸送も試した。補給所で詰めて鍵をかけた箱を、トラック、鉄道、船に積み替えて運んだ。1955年にはホワイト・パス＆ユーコン鉄道が専用船クリフォード・J・ロジャース号と専用の箱、貨車、クレーンをそろえ、バンクーバーからアラスカのスカグウェイを経て、カナダのユーコンへ運び始めている。どちらも、限られた輸送網の中ではすでに成り立っていた。<a class="ref" href="#source-box">[2]</a><a class="ref" href="#source-conex">[3]</a></p>
+
+<figure>
+  <img src="2026-12-21_thing-02-container_01-conex-military.jpg" width="1432" height="1102" alt="クレーンで軍用コンテナを輸送艦に積み込む作業">
+  <figcaption>CONEXを米軍の輸送艦LST-530に積み込む作業。SP6 Samuel L. Swain（米陸軍）撮影。パブリックドメイン（米国連邦政府職員の職務著作物）。<a href="https://commons.wikimedia.org/wiki/File:A_conex_container_is_loaded_onto_LST-530.jpg">Wikimedia Commons</a></figcaption>
+</figure>
+
+<p>マルコム・マクリーンはトラック運送業をやっていた人で、荷主が工場から届け先まで全部でいくら払うかを考えていた。第二次大戦期のタンカーを改造して、補強した甲板に車輪を外したトレーラーの箱だけを載せる。ヒューストンに着いたら箱ごと別の車台に載せる。船とトラックに加えてクレーンや運賃の決め方も変え、一続きの運送として売った。レビンソンが引く当時の比較だと、従来の船への積み込みが貨物1トンあたり5.83ドルで、アイディアルXの方式はマクリーン側の試算で0.158ドル。差は約97％だけど、この数字は埠頭で船に積む作業の費用だ。マクリーンを発明者と呼ぶ話はよくあるけど、何を発明と呼ぶかで話が変わる。箱を使った先行例はいくつもある。レビンソンが重く見るのは、それを大きな外洋航路でも商売として続けられる仕組みにしたところだ。<a class="ref" href="#source-port">[1]</a><a class="ref" href="#source-box">[2]</a></p>
+
+<h2>同じ場所に、同じ穴をあける</h2>
+
+<p>マクリーンの会社、のちのシーランドが35フィートにしたのは、米東海岸の道路で使える長さに合わせたからだ。一方、米西岸からハワイへ運ぶマトソンは、船に効率よく載せて重さを配分するのに都合のよい24フィートを選んだ。シートレインには27フィート、グレース・ラインには17フィートの箱があった。それぞれの航路では理由のある寸法なんだけど、別の会社に箱が渡ったとたん、クレーンでつかむ位置も車台に留める位置も合わなくなる。国をまたいで同じ箱を使うには、そろえる場所を決める必要があった。<a class="ref" href="#source-box">[2]</a></p>
+
+<p>そこで箱の角を見ると分かりやすい。シーランドの機械技術者キース・タントリンガーは、上下合わせて八つの角に、中が空洞で穴のあいた鋼の金具を付けた。そこへ留め具を差し込んで90度回すと、穴の内側に引っかかって抜けなくなる。この留め具がツイストロック。上の角はクレーンで吊るときに使える。箱を重ねるときは上下の箱の金具をつなぎ、トラックの車台や貨車に載せるときは下の角で留める。箱の外側をロープで縛ったり、底に手を入れたりする必要がない。この穴の形と位置を、他社の機械にも合わせられるかが問題だった。<a class="ref" href="#source-patent">[4]</a><a class="ref" href="#source-iso">[5]</a></p>
+
+<figure>
+  <img src="2026-12-21_thing-02-container_02-twistlock-corner.jpg" width="3324" height="2374" alt="コンテナ上部の角にある鋼の金具。上面と側面に穴が開いている" loading="lazy">
+  <figcaption>コンテナ上部のコーナー金具。上面の穴にツイストロックがかみ合う。ArnoldReinhold撮影。メタデータを除去して再保存。<a href="https://commons.wikimedia.org/wiki/File:Container_twistlock_connector.agr.jpg">Wikimedia Commons</a> · <a rel="license" href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></figcaption>
+</figure>
+
+<p>国際標準化機構、略してISOは、1961年に貨物コンテナの専門委員会を設けた。シーランドは角の金具や固定の仕組みにかかわる特許を、業界が使用料なしで使えるようにした。各社が同じ金具を使えば、箱だけでなく受け取る側の設備も作りやすくなるからだ。角の金具はISO 1161、外寸と箱自体を含めた最大の重さはISO 668で決める。1968年の最初の勧告では、主な長さに10、20、30、40フィートがあり、幅と高さは8フィートが基本だった。1970年の第2版には高さ8フィート6インチの40フィート型も載り、のちには1フィート高いハイキューブも広まった。シーランドはやがて40フィートに移り、マトソンは自社で設備をそろえたハワイ航路で長く24フィートを使った。<a class="ref" href="#source-box">[2]</a><a class="ref" href="#source-patent">[4]</a><a class="ref" href="#source-iso">[5]</a></p>
+
+<figure class="dimensions">
+  <figcaption>ISOコンテナの外寸と横から見た比率</figcaption>
+  <dl>
+    <div><dt>20フィート（1 TEU）</dt><dd><span class="box-profile box-20" aria-hidden="true"></span>長さ 6,058 mm × 高さ 2,591 mm</dd></div>
+    <div><dt>40フィート（2 TEU）</dt><dd><span class="box-profile box-40" aria-hidden="true"></span>長さ 12,192 mm × 高さ 2,591 mm</dd></div>
+    <div><dt>40フィート・ハイキューブ（2 TEU）</dt><dd><span class="box-profile box-high" aria-hidden="true"></span>長さ 12,192 mm × 高さ 2,896 mm</dd></div>
+  </dl>
+  <p>幅はどれも 2,438 mm。TEUは20フィート型を1とする換算単位。<a class="ref" href="#source-iso">[5]</a></p>
+</figure>
+
+<h2>箱が移ると、仕事も移る</h2>
+
+<p>この箱を使う船が増えると、港にも違う広さが要る。船の上をまたぐ大型のガントリークレーンと、降ろした箱を並べておくヤード、それを運び出す道路や鉄道だ。ニューヨークではマンハッタンやブルックリンの細長い埠頭から、対岸のニューアークや1962年に開いたエリザベスのターミナルへ仕事が移った。サンフランシスコ湾では対岸のオークランド、ロンドンでは河口側のティルベリーや東海岸のフェリクストウへ。船倉で荷物を積む人は大勢いたけど、箱ならクレーンの運転手や、ヤードで箱をまたいで運ぶ車両の運転手、置き場所を管理する人がいれば扱える。仕事の中身も人数も変わる。<a class="ref" href="#source-port">[1]</a><a class="ref" href="#source-box">[2]</a><a class="ref" href="#source-labor">[6]</a></p>
+
+<figure>
+  <img src="2026-12-21_thing-02-container_03-gantry-crane.jpg" width="2400" height="1464" alt="岸壁から船の上に張り出す大型コンテナクレーン" loading="lazy">
+  <figcaption>ニュージーランドのリトルトン港にあるコンテナクレーン。Bernard Spragg. NZ撮影。<a href="https://commons.wikimedia.org/wiki/File:Container_Crane_Lyttelton._(12807777564).jpg">Wikimedia Commons</a> · <a rel="license" href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a></figcaption>
+</figure>
+
+<p>そこで米西岸の港湾労働組合ILWUを率いたハリー・ブリッジズは、機械化で浮くお金の一部を働く人に回すよう交渉した。1960年10月18日、船主団体PMAとの機械化・近代化協定、略してM&amp;M協定がまとまる。経営側は機械を入れて作業の決まりを変えられる。組合は、正規登録されていた人の雇用保護と、船会社が出す総額2,900万ドルの基金を確保した。早く退職する人の給付や、仕事が減ったときの収入の保障がそこに含まれた。<a class="ref" href="#source-labor">[6]</a></p>
+
+<p>しばらく大きな争議を避けながら機械化を進めた現実的な合意だった、という見方がある。一方で、守られるのは主に先に正規登録されていた人だ。登録区分の違う若手や日雇いには同じ保障がなく、経験を積める仕事も減る。古参のための協定だと批判され、1971年にはコンテナを扱う仕事の割り振りなどをめぐって、西岸全体で長いストライキになった。カリフォルニア、オレゴン、ワシントンの港湾労働者は、1960年の約2万6,000人から1980年には約1万1,000人に減っている。荷役に何人必要かが変わると、その仕事を誰が続けられるかも交渉の問題になるわけだ。<a class="ref" href="#source-labor">[6]</a></p>
+
+<p>日本でも、シーランドが北大西洋の定期輸送を始めた1966年に、日本郵船がマトソンと協定を結んで運用を学んだ。1967年9月にマトソンのハワイアン・プランターが神戸と東京で箱を積み、翌年8月27日には三菱重工の神戸造船所で日本初の新造コンテナ専用船、箱根丸ができる。9月に日本郵船と昭和海運の共同運航でカリフォルニア航路に入り、神戸や東京、オークランドやロサンゼルスを回った。積める量は752 TEU。20フィートの箱752個分という意味で、40フィートなら1個で2 TEUと数える。積み下ろしで港にいる日数が減り、船自体も速くなって、それまで約80日だった一周が約30日になった。箱根丸は20フィート型とマトソンの24フィート型をどちらも積めた。規格が切り替わる途中だから、船を造る側も両方に合わせたんだ。<a class="ref" href="#source-japan">[7]</a></p>
+
+<figure class="timeline">
+  <figcaption>輸送用コンテナの年表</figcaption>
+  <dl>
+    <div><dt>1952年</dt><dd>米陸軍が朝鮮戦争の補給で、米本土からのCONEX輸送を試す</dd></div>
+    <div><dt>1955年</dt><dd>ホワイト・パス＆ユーコン鉄道が専用船で輸送を始める</dd></div>
+    <div><dt>1956年4月26日</dt><dd>アイディアルXが箱58個を載せ、ニューアークからヒューストンへ出港</dd></div>
+    <div><dt>1960〜1962年</dt><dd>米西岸でM&amp;M協定。ISOの専門委員会発足。エリザベスの専用ターミナル開業</dd></div>
+    <div><dt>1966年</dt><dd>シーランドが北大西洋に進出。日本郵船とマトソンが提携</dd></div>
+    <div><dt>1968年</dt><dd>ISO/R 668の第1版。箱根丸がカリフォルニア航路に就航</dd></div>
+    <div><dt>1970年</dt><dd>ISO/R 668の第2版。高さ8フィート6インチの型も収録</dd></div>
+    <div><dt>2023〜2024年</dt><dd>24,346 TEUのMSCイリーナが就航。2024年の世界の港湾取扱量は約9億2,000万TEU</dd></div>
+  </dl>
+</figure>
+
+<h2>安くなったのは、何に払うお金か</h2>
+
+<p>それで世界貿易がどれだけ増えたのか、というところは、何を数えるかで見え方が違う。経済学者デイヴィッド・ハメルズが2007年の論文で調べたところ、航空運賃は戦後に大きく下がったのに、定期船の運賃の指数や品物の値段に対する運賃の割合は、期待するほど下がっていなかった。1970年代から80年代の初めには、原油高などで上がった時期もある。船に払う運賃だけで、戦後の貿易の伸びをどこまで説明できるんだろう。<a class="ref" href="#source-hummels">[8]</a></p>
+
+<p>ベルンホーフェン、エルサーリ、ネラーは、1962〜1990年の貿易を品目ごと、国の組み合わせごとに調べた。港や鉄道のコンテナ施設を導入した時期がずれているのを使って、その前後で取引がどう変わったかを見る。先進国どうしを対象にした彼らの初期の推計では、導入から20年分の効果を足すと約700％で、同じ分析での関税引き下げや自由貿易協定の効果を上回った。自動車部品のように箱に入る品だけでなく、普通は別の船で運ぶ完成車にも、周りの物流が変わったことで効果が及んだ可能性があるという。<a class="ref" href="#source-trade">[9]</a></p>
+
+<p>港で何日待つか、何回積み替えるか、どのくらい壊れるかまで考えると、運賃の表では見えない費用がある。到着までの日数が読みやすければ、別の国から部品を取り寄せて組み立てる計画も立てやすい。ただ、そもそも取引が増える見込みのあった港から先に設備を入れたのかもしれない。同じ時期に関税は下がり、通信も発達し、企業は国をまたいで生産を分け始めた。約700％はその条件を置いた推計で、実際の世界貿易の伸びをそのまま数えた数字とは違う。<a class="ref" href="#source-hummels">[8]</a><a class="ref" href="#source-trade">[9]</a></p>
+
+<figure>
+  <img src="2026-12-21_thing-02-container_04-rotterdam-stacks.jpg" width="5184" height="3888" alt="ロッテルダム港のヤードに段積みされた色の異なるコンテナ" loading="lazy">
+  <figcaption>ロッテルダム港に積まれたコンテナ（2017年）。AgainErick撮影。メタデータを除去して再保存。<a href="https://commons.wikimedia.org/wiki/File:Shipping_container_stacks_-_Port_of_Rotterdam_-_2017_-_2.jpg">Wikimedia Commons</a> · <a rel="license" href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></figcaption>
+</figure>
+
+<p>2023年に就航したMSCイリーナは24,346 TEUを積める。箱根丸の32倍あまりだ。国連貿易開発会議によると、2024年に世界の港が扱った量は約9億2,000万TEUで、前年より6.9％増えた。アジアの開発途上国・地域の港で、その約6割を扱った。この数字は港で扱った量だから、積み替えれば同じ箱も別の港でまた数える。しかも、アジアから北米や欧州に届いた荷物を降ろしたあと、同じだけの荷物が反対向きにあるとは限らない。次に荷物を詰める場所へ空の箱を運ぶ必要がある。BCGは2015年の試算で、それに業界全体で年150億〜200億ドルかかると見積もった。<a class="ref" href="#source-scale">[10]</a><a class="ref" href="#source-empty">[11]</a></p>
+
+<p>港にある箱を見ても、中に何が入っているかは外からじゃ分からない。でも荷物を送る側は、扉を通るか、箱に何個入るか、どこで詰めて次はどこで箱が要るかまで考えている。運ぶ側は、同じ位置にある穴を使って箱を受け取る。ニューアークでトラックから外した58個の箱は、まず一つの航路を移動した。工場や倉庫で荷物をまとめるときにはもう、遠くの港にあるクレーンが持ち上げられる寸法と金具が決まっている。荷物の形が決まるのは、船に載るよりずっと前なんだよね。</p>
+
+<footer>
+  <h2>出典</h2>
+  <ol>
+    <li id="source-port">アイディアルXの航海とエリザベスの専用ターミナル。<a href="https://www.panynj.gov/port/en/our-port/history.html">ニューヨーク・ニュージャージー港湾公社の港史</a> · <a href="https://portfolio.panynj.gov/2016/04/27/port-newarkmalcom-mcleans-box-changes-the-world/">同公社の航海記録</a></li>
+    <li id="source-box">従来の荷役、先行例、マクリーンの事業、各社の寸法と港の変化。<a href="https://press.princeton.edu/books/paperback/9780691170817/the-box">Marc Levinson, <cite>The Box</cite>（2006年、増補版2016年）</a></li>
+    <li id="source-conex">米陸軍とホワイト・パス＆ユーコン鉄道の先行例。<a href="https://asu.army.mil/alog/2003/novdec03/pdf/nov_dec_alog.pdf#page=42">米陸軍の兵站史（2003年）</a> · <a href="https://deepblue.lib.umich.edu/bitstream/handle/2027.42/102480/mheins_1.pdf#page=21">Matthew Heinsの研究（2013年）</a> · <a href="https://archives-ftp.gov.yk.ca/library/special/MT_Online_2003_12_17_The_Clifford_J_Rogers.pdf">ユーコン公文書館のクリフォード・J・ロジャース号資料</a></li>
+    <li id="source-patent">角で固定する設計と特許の開放。<a href="https://patents.google.com/patent/US3027025A/en">Keith W. Tantlinger、米国特許 US3027025A</a> · <a href="https://www.smithsonianmag.com/innovation/shipping-container-idea-before-time-180963730/">Marc Levinsonによる標準化の経緯（Smithsonian Magazine）</a></li>
+    <li id="source-iso">外形寸法、質量、角の金具。<a href="https://cdn.standards.iteh.ai/samples/983/06fafd8a30a34faf8f40af82e5c368f1/ISO-R-668-1968.pdf">ISO/R 668:1968原文</a> · <a href="https://cdn.standards.iteh.ai/samples/3397/c8286982808b49629df3238b3feddcaa/ISO-R-668-1970.pdf">ISO/R 668:1970原文</a> · <a href="https://www.iso.org/standard/76912.html">ISO 668:2020</a> · <a href="https://www.iso.org/standard/86404.html">ISO 1161:2026</a></li>
+    <li id="source-labor">M&amp;M協定の条件と、その後の労使交渉。<a href="https://digicoll.lib.berkeley.edu/record/72238/files/lb000193.pdf">協定文書</a> · <a href="https://www.ilwu.org/history/the-ilwu-story/">ILWUの組合史</a> · <a href="https://escholarship.org/uc/item/4h6877f9">研究論文「The Union Ruptured」</a> · <a href="https://portside.org/2023-11-30/harry-bridges-and-ilwu-then-and-now">米西岸の港湾労働者数</a></li>
+    <li id="source-japan">日本への導入、箱根丸の諸元と運航日数。<a href="https://museum.nyk.com/history.html">日本郵船歴史博物館「日本郵船の歴史」</a> · <a href="https://museum.nyk.com/kouseki/200910/index.html">同館『航跡』</a> · <a href="https://zousen-shiryoukan.jasnaoe.or.jp/funeisan/archives05/">日本船舶海洋工学会「第5回ふね遺産」</a> · <a href="https://zousen-shiryoukan.jasnaoe.or.jp/wp/wp-content/uploads/item/funenokagaku/funenokagaku-vol21-07.pdf#page=70">『船の科学』1968年7月号</a> · <a href="https://jglobal.jst.go.jp/detail?JGLOBAL_ID=201602009386606271">『船舶』1968年掲載の箱根丸建造記事</a></li>
+    <li id="source-hummels"><a href="https://www.aeaweb.org/articles?id=10.1257/jep.21.3.131">David Hummels, “Transportation Costs and International Trade in the Second Era of Globalization”（2007年）</a></li>
+    <li id="source-trade">Daniel M. Bernhofen, Zouheir El-Sahli, Richard Kneller, “Estimating the effects of the container revolution on world trade”。<a href="https://doi.org/10.1016/j.jinteco.2015.09.001">掲載論文（2016年）</a> · <a href="https://www.econstor.eu/bitstream/10419/260062/1/wp2013-004.pdf">初期の推計（2013年の討議論文）</a></li>
+    <li id="source-scale">MSCイリーナの積載能力と2024年の港湾取扱量。<a href="https://www.yzjship.com/en/newsdetails/72/582.html">建造した揚子江船業の発表</a> · <a href="https://unctadstat2.unctad.org/insights/theme/109">UNCTAD Data Hubの港湾統計</a> · <a href="https://unctadstat2.unctad.org/insights/theme/245">地域別の取扱量</a></li>
+    <li id="source-empty"><a href="https://www.bcg.com/publications/2015/transportation-travel-logistics-think-outside-your-boxes-solving-global-container-repositioning-puzzle">Boston Consulting Group, “Solving the Global Container-Repositioning Puzzle”（2015年）</a></li>
+  </ol>
+  <nav aria-label="記事の案内">
+    <a href="../../../quiet-archive/thing/">物チャンネルの目次</a>
+  </nav>
+</footer>
+</article>
+</main>
+</body>
+</html>
