@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>インカのキープ――結び目に記録した数と、その読み手</title>
+<style>
+:root { color-scheme:light; background:#f8f5ed; color:#292923; }
+* { box-sizing:border-box; }
+body { margin:0; font:18px/1.95 "Hiragino Mincho ProN","Yu Mincho","Noto Serif CJK JP",serif; overflow-wrap:break-word; }
+article { width:min(100% - 2.5rem,45rem); margin:0 auto; }
+header { margin:clamp(2rem,6vw,4rem) 0 1.65rem; padding-bottom:1.45rem; border-bottom:1px solid #a39b8c; }
+h1 { margin:.45rem 0 0; font-size:clamp(1.7rem,5vw,2.65rem); line-height:1.4; text-wrap:balance; }
+h2 { margin:2.25em 0 .7em; font-size:1.3em; line-height:1.55; }
+p { margin:0 0 1.2em; }
+a,h2,time { color:#754126; }
+a { text-underline-offset:.2em; }
+a:focus-visible { outline:2px solid #754126; outline-offset:4px; }
+time,figcaption,footer,.ref,.knot-panel { font-family:system-ui,sans-serif; }
+time,figcaption,footer { font-size:.875rem; line-height:1.75; }
+.ref { font-size:.69em; white-space:nowrap; vertical-align:.12em; margin-left:.12em; }
+figure { margin:1.85rem auto 2.6rem; }
+img { display:block; max-width:100%; width:100%; height:auto; }
+.photo { max-width:38rem; }
+.portrait { max-width:29rem; }
+figcaption { margin-top:.65rem; color:#554b40; }
+.diagram,.timeline { padding:1rem; border-block:1px solid #c7bdac; background:#f1ece1; }
+.figure-title,.timeline>figcaption { font-weight:700; margin-top:0; }
+.knot-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:1rem; }
+.knot-panel h3 { margin:.55rem 0 0; text-align:center; color:#754126; font-size:1.35rem; }
+.knot-panel svg { display:block; width:100%; height:auto; }
+svg text { font:16px system-ui,sans-serif; fill:#37352f; }
+.cord { fill:none; stroke:#aa8b5d; stroke-width:4; stroke-linecap:round; }
+.knot { fill:none; stroke:#754126; stroke-width:3.5; stroke-linecap:round; }
+.timeline dl { margin:.5rem 0 0; font:.875rem/1.7 system-ui,sans-serif; }
+.timeline dl>div { display:grid; grid-template-columns:minmax(7.8rem,25%) 1fr; gap:.65rem; padding:.45rem 0; border-top:1px solid #d8cebf; }
+.timeline dt { color:#754126; font-weight:650; }
+.timeline dd { margin:0; }
+footer { margin:2.5rem 0; padding-top:.25rem; border-top:1px solid #a39b8c; }
+footer h2 { margin-top:1.2em; }
+footer ol { padding-inline-start:1.6em; }
+footer li { margin-bottom:.8em; }
+footer nav { border-top:1px solid #a39b8c; margin-top:1.5rem; padding-top:1rem; }
+@media(max-width:35rem) { body{font-size:1rem;} .knot-grid{grid-template-columns:1fr;gap:.5rem;} .knot-panel{width:min(100%,20rem);margin-inline:auto;} .timeline dl>div{grid-template-columns:1fr;gap:0;} }
+</style>
+</head>
+<body><main><article>
+<header><time datetime="2026-12-25">2026-12-25</time><h1>インカのキープ――結び目に記録した数と、その読み手</h1></header>
+<div class="prose">
+<p>15世紀半ばから16世紀前半、南米アンデスの、いまのペルーを中心とする地域にインカ帝国があった。そこで役人が人口や食料の量を記録するのに使っていたのが、キープという縄の束だ。綿やリャマ、アルパカの毛で紐を作り、そこに結び目をつける。倉庫に何がどれだけあり、誰がどれだけ働くのか。そういう国の仕事に、この縄が使われていた。今日は、結び目の数を読むところから、その記録を扱った人たちの仕事まで見ていきたい。<a class="ref" href="#basic" aria-label="出典1">[1]</a></p>
+<p>キープはケチュア語で「結び目」という意味だ。写真を見ると、太い紐から細い紐がたくさん下がっている。結び目を数えれば何でも分かりそうだけど、数が読めても、それが食料なのか、人なのかは別に確かめないといけない。実物の縄と、それを読めた人の説明。その両方がどう関わっていたかを考えると、この道具の使われ方が少しずつ見えてくる。<a class="ref" href="#basic" aria-label="出典1">[1]</a></p>
+</div>
+<figure class="photo"><img src="img1-inca-khipu-cleveland.jpg" width="1920" height="1595" alt="湾曲した太い主紐から、多数の細い紐が広がるインカ期のキープ" loading="lazy"><figcaption>インカ期のキープ（15〜16世紀）。主紐から下がる紐に、まとまって結び目がある。<br>クリーブランド美術館、1940.469／<a href="https://www.clevelandart.org/art/1940.469">所蔵品情報</a>／<a rel="license" href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a>／<a href="https://commons.wikimedia.org/wiki/File:Peru,_Inca_Period,_15th-16th_Century_-_Inka_Khipu_(Fiber_Recording_Device)_-_1940.469_-_Cleveland_Museum_of_Art.tif">画像出典：Wikimedia Commons</a>（公開用にメタデータを除去）</figcaption></figure>
+<div class="prose">
+<h2>結び目を数える前に、位置を見る</h2>
+<p>まず縄の作りから。横に渡る太い紐を主紐、そこから下がる紐を垂れ紐と呼ぶ。垂れ紐の途中に、さらに細い補助紐がつくこともある。反対に、主紐の上へ出る上部紐もあって、こちらは下がる紐の数値の合計を示すことが多い。どの紐に何をまとめたかを、縄のつながり方でも区別できたわけだ。白や茶などの色、糸をより合わせる向き、主紐に表裏どちら向きで取りつけたかも、調べる対象になる。<a class="ref" href="#structure" aria-label="出典2">[2]</a></p>
+<p>数の読み方を明らかにしたのは、リーランド・ロックだった。アメリカ自然史博物館のキープを調べ、1912年に論文を出している。仕組みは十進法の位取り。つまり、一、十、百という位を、紐の上の場所で分ける。主紐に近いほうが大きな位で、先端に近いほうが一の位だ。十以上の位では、単結びという普通の結び目の数を見る。百の位置に二つあれば二百、十の位置に三つあれば三十になる。<a class="ref" href="#locke" aria-label="出典3">[3]</a></p>
+<p>一の位だけは結び方が違う。二から九は、紐を何回巻いて結んだかで示す長結びを使う。四なら四回巻きの結び目を一つ作る。一は八の字結びだ。だから二百三十四は、上から単結び二つ、単結び三つ、四回巻きの長結び一つ、と読める。百一なら、百の位置に単結び一つ、十の位置は空けて、一の位置に八の字結びを一つ置く。ゼロのために別の結び目を作る必要はなく、その位を空白にしておくんだ。下の図では、同じ高さが同じ位になるように並べた。百一の紐の途中が空いているのは、結び忘れを描いたものではない。十がないことを、その空白で示している。<a class="ref" href="#locke" aria-label="出典3">[3]</a></p>
+</div><figure class="diagram"><figcaption class="figure-title">結び目の十進法――234と101</figcaption><div class="knot-grid"><section class="knot-panel"><h3>234</h3><svg viewBox="0 0 320 365" width="320" height="365" role="img" aria-label="234を表す垂れ紐の模式図"><rect x="2" y="75" width="316" height="70" rx="3" fill="#ece6d8"/><rect x="2" y="165" width="316" height="75" rx="3" fill="#f4efe5"/><rect x="2" y="260" width="316" height="80" rx="3" fill="#ece6d8"/><path d="M20 40 H300 M134 40 V350" class="cord"/><text x="20" y="25">主紐</text><text x="16" y="114">百の位</text><text x="16" y="207">十の位</text><text x="16" y="304">一の位</text><path d="M134 92 C119 85 119 107 134 105 C148 111 151 90 134 92 M126 102 L142 96" class="knot"/><path d="M134 114 C119 107 119 129 134 127 C148 133 151 112 134 114 M126 124 L142 118" class="knot"/><path d="M134 173 C119 166 119 188 134 186 C148 192 151 171 134 173 M126 183 L142 177" class="knot"/><path d="M134 193 C119 186 119 208 134 206 C148 212 151 191 134 193 M126 203 L142 197" class="knot"/><path d="M134 213 C119 206 119 228 134 226 C148 232 151 211 134 213 M126 223 L142 217" class="knot"/><ellipse cx="134" cy="283" rx="14" ry="5" class="knot"/><ellipse cx="134" cy="294" rx="14" ry="5" class="knot"/><ellipse cx="134" cy="305" rx="14" ry="5" class="knot"/><ellipse cx="134" cy="316" rx="14" ry="5" class="knot"/><text x="175" y="111">単結び × 2</text><text x="175" y="204">単結び × 3</text><text x="175" y="298">4回巻きの</text><text x="175" y="319">長結び × 1</text></svg></section><section class="knot-panel"><h3>101</h3><svg viewBox="0 0 320 365" width="320" height="365" role="img" aria-label="101を表す垂れ紐の模式図"><rect x="2" y="75" width="316" height="70" rx="3" fill="#ece6d8"/><rect x="2" y="165" width="316" height="75" rx="3" fill="#f4efe5"/><rect x="2" y="260" width="316" height="80" rx="3" fill="#ece6d8"/><path d="M20 40 H300 M134 40 V350" class="cord"/><text x="20" y="25">主紐</text><text x="16" y="114">百の位</text><text x="16" y="207">十の位</text><text x="16" y="304">一の位</text><path d="M134 103 C119 96 119 118 134 116 C148 122 151 101 134 103 M126 113 L142 107" class="knot"/><path d="M134 276 C109 270 112 292 134 299 C157 307 154 329 134 324 C113 319 116 305 134 299 C155 291 155 276 134 276" class="knot"/><text x="175" y="114">単結び × 1</text><text x="175" y="204">結び目なし</text><text x="175" y="226">＝ 0</text><text x="175" y="303">8の字結び</text><text x="175" y="325">× 1</text></svg></section></div><figcaption>上が大きな位、下が一の位。同じ高さが同じ位を表す。234は単結び2個・単結び3個・4回巻きの長結び1個。101は単結び1個・空白・8の字結び1個。<br>数値と位置の関係を示す模式図で、結ぶ手順や実物の寸法を再現したものではない。ロックの説明に基づき作図。<a class="ref" href="#locke" aria-label="出典3">[3]</a></figcaption></figure><div class="prose">
+<p>これで紐から数値を取り出せる。ただ、どこに百の位があって、どこが十の位なのかを、並んだ紐の中で見分ける必要がある。結び目がない場所も記録の一部だからね。ロックのあと、マルシアとロバートのアシャー夫妻が、1970〜80年代に数百本を数学的に調べて研究を進めた。数字を読めることは大きな前進だったけど、そこから先には、その数字を何の記録として読むかという問題が残った。<a class="ref" href="#locke" aria-label="出典3">[3]</a><a class="ref" href="#medrano-talk" aria-label="出典4">[4]</a></p>
+</div>
+<figure class="photo"><img src="img3-locke-khipu-plate-xxi-1912.jpg" width="3354" height="2682" alt="ロックの図版。左に紐の構造、右に巻き数の異なる長結びと一を示す結び目が並ぶ" loading="lazy"><figcaption>リーランド・ロックの1912年論文の図版 Plate XXI。右側に結び目の種類と数が並ぶ。<br>L. Leland Locke、<cite>American Anthropologist</cite> 14(2)／Public Domain（著作権保護期間満了）／<a href="https://commons.wikimedia.org/wiki/File:The_Ancient_Quipu_Plate_XXI.jpg">画像出典：Wikimedia Commons</a>（公開用にメタデータを除去）</figcaption></figure>
+<div class="prose">
+<h2>倉庫の床から、集計する役人まで</h2>
+<p>その手がかりが、ペルーのカニェテ谷にあるインカワシで見つかっている。インカの行政と軍事の拠点にあった倉庫を、アレハンドロ・チューやゲイリー・アートンたちが調べた。そこではピーナッツや唐辛子、黒豆などの農産物と一緒に、床からキープが出てきた。博物館で縄だけを見る場合と違って、何を扱う場所に置かれていたのかが分かる。食料の在庫を記録していたという読み方を、出土した場所と現物から確かめられるんだ。<a class="ref" href="#inkawasi" aria-label="出典5">[5]</a></p>
+<p>キープの出た場所が大切なのは、これまで見つかった多くの縄では、使われていた場面が分からないからだ。墓から出たものもあれば、盗掘を経て収集されたものもある。縄の数値を読めても、どんな品物を、どんな単位で数えたのかを判断する手がかりが足りない。倉庫の床と農産物がそろうインカワシでは、その手がかりが残っていた。縄を細かく観察する研究に、発掘した場所の情報を合わせて考えられる。<a class="ref" href="#inkawasi" aria-label="出典5">[5]</a></p>
+<p>もっとも、食料と一緒に出たからといって、すべての紐の色がどの作物を表すかまで一度に決まるわけではない。現物との関係を調べ、紐どうしの数値を比べて、記録の仕方を詰めていく。キープを作り、保管して読み解く専門の役人は、キープカマヨックと呼ばれた。結べるだけでも、足し算ができるだけでも足りない。何をどんな区分で記録したかを理解して扱う仕事だった。<a class="ref" href="#inkawasi" aria-label="出典5">[5]</a><a class="ref" href="#basic" aria-label="出典1">[1]</a></p>
+<p>数が別の役人へ渡った痕跡もある。リマ近郊の行政拠点プルチュコで見つかった二十一本のキープを、アートンとキャリー・ブレジンが調べ、2005年に発表した。下の段階にある記録の数を合計すると、上の段階のキープの値と合う。そうした関係から、三段階にわたる集計の仕組みを読み取ったんだ。同じ数が別の縄に繰り返し現れるのも、単なる重複ではなく、集計して渡す作業の結果として説明できる。<a class="ref" href="#puruchuco" aria-label="出典6">[6]</a></p>
+<p>ここで確かめられたのは、複数の記録のあいだに計算上の関係があることだ。合計が合えば、その数字がどの下位の記録をまとめたものかをたどれる。けれど、それだけでは記録された項目の名前まで読めたことにはならない。何についての集計なのかという問いは、まだ残る。数字の関係が分かったことを大事にしながら、分かっていない意味まで読めたことにしない。その区別が、この縄を調べるときには必要になる。<a class="ref" href="#puruchuco" aria-label="出典6">[6]</a></p>
+<p>インカではミタ制という、順番に労働を担う税の仕組みがあった。道路や倉庫を造り、畑で働く人を割り当てるには、誰がどこに住み、どれだけ動員できるかを把握する必要がある。道路を走って情報を運ぶチャスキという伝令も、キープを運んだ。倉庫で数えたものが記録になり、それを専門の人が読み、ほかの記録とまとめる。プルチュコの縄のあいだに見える足し算は、その行政の仕事を具体的に示している。<a class="ref" href="#basic" aria-label="出典1">[1]</a><a class="ref" href="#puruchuco" aria-label="出典6">[6]</a></p>
+</div>
+<figure class="photo portrait"><img src="img2-inca-khipu-larco.jpg" width="3201" height="3236" alt="ラルコ博物館の展示ケース。上下にキープが展示され、紐の色や長さの違いが見える" loading="lazy"><figcaption>リマのラルコ博物館に展示されたキープ。色や紐のまとまりも観察できる。<br>Photo by bobistraveling／<a rel="license" href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>／<a href="https://commons.wikimedia.org/wiki/File:52_Quipu_Inca_Larco_Museum_Lima_Peru_1840.jpg">画像出典：Wikimedia Commons（原出典 Flickr）</a>（公開用にメタデータを除去）</figcaption></figure>
+<div class="prose">
+<h2>使うことを認めた側が、焼くことも命じた</h2>
+<p>1532年、スペイン人がカハマルカで皇帝アタワルパを捕らえた。その後もキープは使われた。植民地の役所や裁判では、キープカマヨックが縄の記録を読み上げ、それをスペイン語で書き取ることがあった。徴税にも、訴訟の証拠にもなる。支配する人が代わっても、土地の人や物について知るために、それまでの記録と、それを説明できる人が必要だったわけだ。<a class="ref" href="#medrano-talk" aria-label="出典4">[4]</a><a class="ref" href="#narrative" aria-label="出典7">[7]</a></p>
+<p>ところが、教会は別の扱いもした。1582〜83年の第三回リマ公会議では、先住民の宗教や祖先の系譜に関わるキープを、偶像崇拝の道具として焼却・破壊するよう命じた。一方で、告解、つまり自分の罪を司祭に告げるときには、罪を犯した回数を数えるためにキープを使わせた。同じ結び目でも、祖先について覚えておくためのものは排除され、キリスト教の実践に役立つものは利用される。記録を残せるかどうかが、記録する内容と支配する側の判断に左右されたんだ。縄を使うこと自体が一律に消えたのではなく、何を記録し、何のために使うかを、教会が選別していった。<a class="ref" href="#narrative" aria-label="出典7">[7]</a></p>
+<p>失われた数を焼却だけで説明することもできない。綿や毛は湿気があれば腐るから、いま残る実物には、乾燥したペルー海岸部の遺跡や墓から出たものが多い。現存数も、約九百点以上とする集計から約千四百点とする集計まで幅がある。調査の時点や、どこまでを収録するかが違うので、一つの確定した総数としては言えない。残った縄だけを見て、かつて使われた場所や用途の全体を決めるのも難しい。<a class="ref" href="#inventory" aria-label="出典8">[8]</a><a class="ref" href="#mali" aria-label="出典9">[9]</a><a class="ref" href="#chronology" aria-label="出典10">[10]</a></p>
+<p>それでも村で受け継がれたものがある。フランク・サロモンが1994年に調査した、ペルー山間部のサン・アンドレス・デ・トゥピコチャ村だ。アイリュと呼ばれる共同体の集団が、キープを大事に保管していた。村の労働奉仕や自治と関わり、儀礼でも扱われる。これは、インカの記録をそのまま全部読める人が残っていた、という話ではない。縄を引き継ぐことと、昔の個々の結び目を読めることは、分けて考える必要がある。<a class="ref" href="#salomon" aria-label="出典11">[11]</a></p>
+</div>
+<figure class="timeline"><figcaption>記録が使われた時代と、読み解く研究</figcaption><dl><div><dt>780〜1024年頃</dt><dd>ワリ文化のキープの一部に得られた放射性炭素年代。<a class="ref" href="#chronology" aria-label="出典10">[10]</a></dd></div><div><dt>1532年</dt><dd>カハマルカでスペイン人が皇帝アタワルパを捕縛。<a class="ref" href="#narrative" aria-label="出典7">[7]</a></dd></div><div><dt>1582〜83年</dt><dd>第三回リマ公会議。宗教・系譜に関わるキープの破壊を命令。<a class="ref" href="#narrative" aria-label="出典7">[7]</a></dd></div><div><dt>1615年頃</dt><dd>ワマン・ポマの年代記にキープを持つ役人の図。<a class="ref" href="#guaman" aria-label="出典15">[15]</a></dd></div><div><dt>1670年</dt><dd>後にサンタ谷のキープと照合される人口調査。<a class="ref" href="#medrano" aria-label="出典12">[12]</a></dd></div><div><dt>1783年</dt><dd>コリャタのキープが手紙に使われたとされる反乱。<a class="ref" href="#hyland" aria-label="出典13">[13]</a></dd></div><div><dt>1912年</dt><dd>ロックが十進法の位取りを論文で説明。<a class="ref" href="#locke" aria-label="出典3">[3]</a></dd></div><div><dt>1994年</dt><dd>サロモンがトゥピコチャで、儀礼に使われるキープを調査。<a class="ref" href="#salomon" aria-label="出典11">[11]</a></dd></div><div><dt>2005年</dt><dd>プルチュコのキープの階層的集計をアートンとブレジンが報告。<a class="ref" href="#puruchuco" aria-label="出典6">[6]</a></dd></div><div><dt>2017〜18年</dt><dd>ハイランドが表語音節説を発表。メドラノとアートンが人口調査との照合を発表。<a class="ref" href="#hyland" aria-label="出典13">[13]</a><a class="ref" href="#medrano" aria-label="出典12">[12]</a></dd></div></dl></figure>
+<div class="prose">
+<h2>数以外を、どこまで読めるのか</h2>
+<p>ここで最初の問題に戻ろう。数が読めても、それが誰や何についての数なのかは、数字だけでは決まらない。スペイン支配期の年代記には、キープで歴史や歌、系譜も記録したという話が残っている。ワマン・ポマの1615年頃の年代記にも、キープを持つ役人の絵と記述がある。ただ、話し言葉を一語ずつ縄に記したのか、縄を見た人が覚えている話を語ったのか。それは同じことではなく、いまも議論になっている。<a class="ref" href="#basic" aria-label="出典1">[1]</a><a class="ref" href="#narrative" aria-label="出典7">[7]</a><a class="ref" href="#guaman" aria-label="出典15">[15]</a></p>
+<p>アートンは、色や糸のより方、結びつける向きなどの組み合わせが、数以外の情報を表したと考えた。二値的な組み合わせというのは、よりの向きや表裏など、二つの状態を区別して組み合わせることだ。マニー・メドラノとの2018年の研究では、サンタ谷の六本のキープを、1670年の人口調査文書と照合した。紐の構成や取りつける向きと、住民の集団や個人の区分との対応を検討している。数値以外の社会的な区別まで縄に記された、という方向の研究だ。<a class="ref" href="#medrano" aria-label="出典12">[12]</a></p>
+<p>サビーヌ・ハイランドは、別のキープから言語との関係を考えている。サン・フアン・デ・コリャタ村に伝わる二本で、1783年の反乱の際に手紙として使われたとされるものだ。アルパカや鹿など、毛の種類による手触りと色の組み合わせに注目した。これが語や音節、つまり言葉の音のまとまりを表す「表語音節的」な仕組みだった、という仮説を2017年に出している。触って素材を見分けることも、読む行為に含まれたと考えるんだ。<a class="ref" href="#hyland" aria-label="出典13">[13]</a></p>
+<p>ただし、この仮説でインカ期のキープが広く読めるようになったわけではない。社会集団を区別する記号が見つかることと、話し言葉を直接記録する文字だと確かめることには、まだ別の証拠が要る。サロモンは、言語を写す文字かどうかだけで測らず、目と手で共同体の秩序や関係を示す、非言語的な記号の仕組みとして考える。記憶を助ける道具とする慎重な見方もある。数字の解読、社会的な区分の推定、音を表したという仮説は、それぞれ確かさが違う話なんだ。<a class="ref" href="#salomon" aria-label="出典11">[11]</a><a class="ref" href="#hyland" aria-label="出典13">[13]</a><a class="ref" href="#medrano-talk" aria-label="出典4">[4]</a></p>
+</div>
+<div class="prose">
+<h2>縄と、それを扱った人を一緒に見る</h2>
+<p>時代の違いにも気をつけたい。インカ以前のワリ文化にもキープはあり、繊維に残る炭素を測って、780〜1024年頃とされた実物がある。こちらは色糸を巻きつける作りが特徴で、インカの十進法と同じとは限らない。さらに古いカラル＝スーペの遺跡でも結び目のある縄が見つかり、キープの起源とする見方がある。ただ、後の記録の仕組みへ直接つながる証拠は十分ではない。形が似た縄を、すべて同じ読み方で扱うことはできない。<a class="ref" href="#chronology" aria-label="出典10">[10]</a><a class="ref" href="#caral" aria-label="出典14">[14]</a></p>
+<p>写真のキープを見るとき、いま確かに読める数と、まだ確かめられない意味が、一緒に残っている。インカワシでは食料がそばにあり、プルチュコでは別の縄との合計が合った。裁判では、読める人が説明した。どれも、縄だけで意味が全部分かるわけではないことを教えてくれる。何を数え、誰に渡し、誰が説明したのか。そこまで調べていくことで、結び目を作るという手仕事が、行政や村の暮らしの中でどんな記録になっていたのかを、具体的にたどれるんだ。<a class="ref" href="#inkawasi" aria-label="出典5">[5]</a><a class="ref" href="#puruchuco" aria-label="出典6">[6]</a><a class="ref" href="#narrative" aria-label="出典7">[7]</a></p>
+</div>
+<footer><h2>出典</h2><ol><li id="basic">スミソニアン国立アメリカ・インディアン博物館、<a href="https://americanindian.si.edu/nk360/inka/pdf/inka-teachers-guide.pdf">The Chaski: Official Messengers of the Inka Empire</a>。キープの素材、記録内容、伝令と行政。</li><li id="structure">米国国立標準技術研究所（NIST）、<a href="https://www.nist.gov/nist-museum/standardizing-empire">Standardizing an Empire</a>。主紐・垂れ紐・補助紐・上部紐と、撚り・結びつけ方。</li><li id="locke">L. Leland Locke、<a href="https://doi.org/10.1525/aa.1912.14.2.02a00070">The Ancient Quipu, a Peruvian Knot Record</a>、<cite>American Anthropologist</cite> 14(2)、1912年、325–332頁。<a href="https://www.si.edu/object/nmah_1590977">スミソニアンの解説と書誌</a>も参照。</li><li id="medrano-talk">Manuel Medrano、<a href="https://www.gresham.ac.uk/watch-now/knot-just-numbers">Knot Just Numbers: Andean Khipu Strings</a>、Gresham College、2021年。アシャー夫妻の研究、植民地期の記録利用、解釈の範囲。</li><li id="inkawasi">Gary Urton・Alejandro Chu、<a href="https://doi.org/10.7183/1045-6635.26.4.512">Accounting in the King’s Storehouse: The Inkawasi Khipu Archive</a>、<cite>Latin American Antiquity</cite> 26(4)、2015年、512–529頁。<a href="https://www.researchgate.net/publication/288020164_Accounting_in_the_King%27s_Storehouse_The_Inkawasi_Khipu_Archive">著者公開版</a>。</li><li id="puruchuco">Gary Urton・Carrie J. Brezine、<a href="https://pubmed.ncbi.nlm.nih.gov/16099983/">Khipu Accounting in Ancient Peru</a>、<cite>Science</cite> 309、2005年、1065–1067頁。プルチュコの21本と階層的集計。</li><li id="narrative">Jeffrey Quilter・Gary Urton編、<a href="https://www.academia.edu/55510504/Narrative_Threads_Accounting_and_Recounting_in_Andean_Khipu_Quilter_and_Urton_eds_UTPRESS"><cite>Narrative Threads: Accounting and Recounting in Andean Khipu</cite></a>、University of Texas Press、2002年。特に植民地期の使用、第三回リマ公会議と告解への利用を扱う各章。</li><li id="inventory">Monica L. Smith、<a href="https://anthro.ucla.edu/wp-content/uploads/2020/08/2021-Smith-Indus-Writing-and-Inka-Khipu.pdf">Indus Writing and Inka Khipu Compared: Two Ancient Scripts that Depended on Scribal Intermediaries</a>、2021年。博物館所蔵900点以上という集計への言及。</li><li id="mali">MALI（リマ美術館）・Manuel Medrano、<a href="https://artsandculture.google.com/story/9AXRnol-w-3crQ">What Do We Know About Khipus?</a>。現存数約1,400点、形態と用途の多様性。</li><li id="chronology">Alexander Cherkinsky・Gary Urton、<a href="https://citeseerx.ist.psu.edu/document?doi=1a7874c484ed3a249b9e424635231ec8d5c9d518&amp;repid=rep1&amp;type=pdf">Radiocarbon Chronology of Andean Khipus</a>、<cite>Open Journal of Archaeometry</cite> 2:5260、2014年。ワリ期の年代測定、出土文脈と保存環境。</li><li id="salomon">Frank Salomon、<a href="https://www.dukeupress.edu/the-cord-keepers"><cite>The Cord Keepers: Khipus and Cultural Life in a Peruvian Village</cite></a>、Duke University Press、2004年。1994年のトゥピコチャ調査、自治・儀礼・非言語的記号の議論。</li><li id="medrano">Manuel Medrano・Gary Urton、<a href="https://doi.org/10.1215/00141801-4260638">Toward the Decipherment of a Set of Mid-Colonial Khipus from the Santa Valley, Coastal Peru</a>、<cite>Ethnohistory</cite> 65(1)、2018年、1–23頁。6本のキープと1670年の人口調査の照合。</li><li id="hyland">Sabine Hyland、<a href="https://research-repository.st-andrews.ac.uk/bitstream/handle/10023/12326/Hyland_2017_CA_TwistedCords_VoR.pdf?isAllowed=y&amp;sequence=5">Writing with Twisted Cords: The Inscriptive Capacity of Andean Khipus</a>、<cite>Current Anthropology</cite> 58(3)、2017年、412–419頁。コリャタの2本と表語音節的解釈の仮説。</li><li id="caral">UNESCO世界遺産センター、<a href="https://whc.unesco.org/en/list/1269/">Sacred City of Caral-Supe</a>。出土した縄をキープと紹介しているが、後代の記録体系との直接の連続性は確定していない。ワリ期との違いは出典[10]も参照。</li><li id="guaman">ワマン・ポマ、<a href="https://poma.kb.dk/permalink/2006/poma/362/en/text/">『新しい年代記と良き統治』キープを持つ役人の図</a>、1615年頃。デンマーク王立図書館所蔵・公開。</li></ol><nav aria-label="チャンネル目次"><a href="../../../quiet-archive/thing/">Quiet Archive「物」チャンネルの目次へ</a></nav></footer>
+</article></main></body>
+</html>
