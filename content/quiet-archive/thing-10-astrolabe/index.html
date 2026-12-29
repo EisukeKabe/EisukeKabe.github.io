@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>アストロラーベ――星の高さを測って時刻を読む仕組み</title>
+<style>
+:root { color-scheme:light; background:#f8f5ed; color:#292923; }
+* { box-sizing:border-box; }
+body { margin:0; font:18px/1.95 "Hiragino Mincho ProN","Yu Mincho","Noto Serif CJK JP",serif; overflow-wrap:break-word; }
+article { width:min(100% - 2.5rem,45rem); margin:0 auto; }
+header { margin:clamp(2rem,6vw,4rem) 0 1.65rem; padding-bottom:1.45rem; border-bottom:1px solid #a39b8c; }
+h1 { margin:.45rem 0 0; font-size:clamp(1.7rem,5vw,2.65rem); line-height:1.4; text-wrap:balance; }
+h2 { margin:2.25em 0 .7em; font-size:1.3em; line-height:1.55; }
+p { margin:0 0 1.2em; }
+a,h2,time { color:#754126; }
+a { text-underline-offset:.2em; }
+a:focus-visible { outline:2px solid #754126; outline-offset:4px; }
+time,figcaption,footer,.ref { font-family:system-ui,sans-serif; }
+time,figcaption,footer { font-size:.875rem; line-height:1.75; }
+.ref { font-size:.69em; white-space:nowrap; vertical-align:.12em; margin-left:.12em; }
+figure { margin:1.85rem auto 2.6rem; }
+img { display:block; max-width:100%; width:100%; height:auto; }
+.photo { max-width:38rem; }
+figcaption { margin-top:.65rem; color:#554b40; }
+.diagram { padding:1rem; border-block:1px solid #c7bdac; background:#f1ece1; }
+.figure-title { font-weight:700; margin-top:0; }
+footer { margin:2.5rem 0; padding-top:.25rem; border-top:1px solid #a39b8c; }
+footer h2 { margin-top:1.2em; }
+footer ol { padding-inline-start:1.6em; }
+footer li { margin-bottom:.8em; }
+footer nav { border-top:1px solid #a39b8c; margin-top:1.5rem; padding-top:1rem; }
+
+.photo { max-width:35rem; }
+.photo-pair { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:.65rem; }
+.photo-pair span { display:block; margin:.25rem 0 0; color:#554b40; font:.8rem/1.5 system-ui,sans-serif; }
+.layers { position:relative; display:grid; grid-template-columns:minmax(5rem,28%) 1fr; gap:.15rem 1rem; margin:0; }
+.layers dt { display:grid; align-items:center; position:relative; }
+.layers dd { margin:0; padding:.35rem 0; border-bottom:1px solid #d8cebf; font:.9rem/1.55 system-ui,sans-serif; }
+.layers strong { color:#754126; }
+.layers dt::after { content:""; position:absolute; z-index:1; left:50%; width:2px; top:-.15rem; bottom:-.15rem; background:#513f2d; }
+.layers dt:first-of-type::after { top:50%; }
+.layers dt:last-of-type::after { bottom:50%; }
+.layers i { justify-self:center; width:94%; height:.6rem; border:1px solid #846039; border-radius:.45rem; background:#d6b887; }
+.layers .rete i { background:repeating-linear-gradient(110deg,#b6925d 0 4px,transparent 4px 11px); }
+.layers .mater i { height:1rem; border-width:0 .35rem .35rem; border-radius:0 0 .45rem .45rem; background:transparent; }
+.layers .alidade i { width:78%; height:.4rem; background:#ad8b58; }
+.layer-caption { margin-top:0; margin-bottom:.55rem; }
+footer a { overflow-wrap:anywhere; }
+@media (max-width:35rem) { body { font-size:1rem; } .layers { gap:.15rem .65rem; } }
+.visually-hidden { position:absolute; width:1px; height:1px; overflow:hidden; clip-path:inset(50%); white-space:nowrap; }
+</style>
+</head>
+<body>
+<main>
+<article>
+<header>
+  <time datetime="2026-12-29">2026-12-29</time>
+  <h1>アストロラーベ――星の高さを測って時刻を読む仕組み</h1>
+</header>
+<p class="prose">1654年から55年にかけてのこと。いまのイラン北東部、マシュハドで、ムハンマド・ザマーンという人が真鍮のアストロラーベを作った。上に輪っかがついていて、手で提げられる。表には透かし彫りの円盤が重なっていて、裏には両端に穴の開いた定規がついている。これで夜に星の高さを測ると、その土地でいま何時かが分かるんだ。今日はこの一枚を表に返したり裏に返したりしながら、どうやって時刻を出すのか見ていきたい。<a class="ref" href="#met" aria-label="出典1">[1]</a></p>
+<figure class="photo">
+  <div class="photo-pair"><div><img src="thing-10-astrolabe-front.jpg" width="1048" height="1400" alt="上に吊り輪があり、中央の軸のまわりに透かし彫りの星図板と細い目盛りが見える。"><span>表</span></div><div><img src="thing-10-astrolabe-back.jpg" width="1048" height="1400" alt="円盤の中央に、両端に照準用の穴が付いた定規があり、周囲に目盛りが刻まれている。"><span>裏</span></div></div>
+  <figcaption>ムハンマド・ザマーン・アル＝ムナッジム・アル＝アストゥルラービー作。イラン、マシュハド、1654〜55年。<a href="https://www.metmuseum.org/art/collection/search/451699">メトロポリタン美術館（63.166a–j）</a>所蔵・撮影。写真は <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0（The Met Open Access）</a>。</figcaption>
+</figure>
+<p class="prose">写真の表側、真鍮の隙間から細かい曲線が見えてるよね。上の透かし彫りと下の曲線は別々の板にあって、上だけ回せる。持ち上げて裏返すと、今度は細長い定規が回る。同じ軸を使うけど、表と裏でやる仕事は別だ。裏で測るのは、星が地平線から何度上にあるか。表では、その角度になるまで星の位置を動かして、空がどこまで回って見えているかを調べる。<a class="ref" href="#met" aria-label="出典1">[1]</a><a class="ref" href="#oxford" aria-label="出典2">[2]</a></p>
+<h2>裏で星の高さを測る</h2>
+<p class="prose">夜、空に出ている星のうち、この道具の星図に載っていて、自分でも見分けられるものを一つ選ぶ。輪に指を通して本体をぶら下げると、重みで円盤が垂直になる。輪を支えている上の張り出しには「玉座」という名がある。裏の定規はアリダード、星に狙いを合わせるための照準定規だ。これを回して、両端の穴を通して星が見えるところで止める。そこで定規の端が指している外周の数字を読む。地平線をゼロ度として、真上なら九十度。その間の何度かを、まず一つ測ったわけだ。<a class="ref" href="#met" aria-label="出典1">[1]</a><a class="ref" href="#oxford" aria-label="出典2">[2]</a></p>
+<p class="prose">このとき、星が空の東側にいるか西側にいるかも見ておく。高さだけ測って手を引っ込めると、あとで候補が二つ出ることがあるからね。子午線、つまり真北と真南を通る線の東側で高度を上げているときと、西側で下げているときに、同じ高さを通ることがある。裏の目盛りから読み取れるのは傾きだから、どちら側を向いて測ったかまでは残らない。太陽で測るときも同じで、午前か午後かが要る。太陽は穴からのぞかず、太陽側の穴を通った光がもう一方の穴に重なるように定規を回して測る。<a class="ref" href="#oxford" aria-label="出典2">[2]</a><a class="ref" href="#chaucer" aria-label="出典3">[3]</a></p>
+<h2>表で、その土地の空を合わせる</h2>
+<p class="prose">表に返す前に、板の重なりを見ておこう。縁が盛り上がっている厚い本体が母板、マーテルとも呼ばれる。そこにはまっているのが緯度板。その上に載る透かし彫りがレート、星の位置を刻んだ回転式の星図だ。真ん中を一本の軸が貫いている。軸の先に差し込む「馬」と呼ばれる小さなくさびを外せば、部品をばらせる。緯度板が何枚かあっても、使うときに読むのは星図のすぐ下に置いた一枚だ。残りは本体のくぼみに重ねておける。<a class="ref" href="#met" aria-label="出典1">[1]</a><a class="ref" href="#oxford" aria-label="出典2">[2]</a></p>
+<figure class="diagram">
+  <p class="figure-title layer-caption">アストロラーベを横から見た部品の重なり</p>
+  <dl class="layers">
+    <dt class="rete"><i aria-hidden="true"></i><span class="visually-hidden">表側</span></dt>
+    <dd><strong>星図板（レート）</strong><br>透かし彫りの板が回る。</dd>
+    <dt><i aria-hidden="true"></i><span class="visually-hidden">内側</span></dt>
+    <dd><strong>緯度板</strong><br>その土地の地平線と高さの線が入る。</dd>
+    <dt class="mater"><i aria-hidden="true"></i><span class="visually-hidden">本体</span></dt>
+    <dd><strong>母板（マーテル）</strong><br>くぼみに緯度板がはまる。</dd>
+    <dt class="alidade"><i aria-hidden="true"></i><span class="visually-hidden">裏側</span></dt>
+    <dd><strong>照準定規（アリダード）</strong><br>裏で回して星の高さを測る。</dd>
+  </dl>
+  <figcaption>中央の線が共通の軸。実物では緯度板は母板のくぼみに収まる。図では重なりが分かるよう、部品の間を空けてある。</figcaption>
+</figure>
+<p class="prose">緯度板を替えるのは、土地によって地平線と星の位置関係が違うからだ。たとえば北へ移動すると、北極星は前にいた場所より高く見える。星図に刻んだ星同士の位置はそのまま使えるけど、どこが地平線で、どこから上が見えるかは変わる。それで緯度ごとに、地平線と、そこから十度、二十度といった高さの線を刻む。同じ高さを結ぶ線は高度円。そのほかに、どの方角かを読むための線も入っている。高さの線をよく見ると、円盤の軸を中心に同じ間隔で並んでるわけじゃない。観測する人にとって真上にあたる点と、空が回って見える中心とは、ふつう別の場所にあるからね。<a class="ref" href="#oxford" aria-label="出典2">[2]</a></p>
+<p class="prose">そもそも丸い空の位置をどうやって平らな板に刻むのか。ここで使うのが立体射影という作図だ。空を球の内側として扱って、よく使われた方式では、天の南極、地球の自転軸を南に延ばした先の点から、球の上のそれぞれの点にまっすぐ線を引く。その線が天の赤道を含む平面を横切るところを取る。すると球の上の星を平面の点で示せるし、地平線や高度円も円弧として描ける。距離がそのまま移るわけじゃない。天の北極を中心とする一日の回転を、板の上でも同じ軸を中心とする回転として扱える。そこが、この作図を使う理由なんだ。<a class="ref" href="#oxford" aria-label="出典2">[2]</a></p>
+<p class="prose">じゃあ、さっき測った星を表で探す。レートにある細い突起の先が、個々の明るい星の位置だ。その星を示す針先を、測った高さの線に重ねる。星が東に見えたなら、子午線より東のほうで合わせる。一つの星がそこに来るまで板を回せば、ほかの星の針先も一緒に動く。そのまま地平線の曲線を見れば、どの星が昇りかけていて、どれが沈みかけているかも読める。星図に針がない星まで、この板から一つずつ読み取れるわけじゃないけど、測るのに使った星ひとつから、板に載っている星の並びが決まる。<a class="ref" href="#met" aria-label="出典1">[1]</a><a class="ref" href="#oxford" aria-label="出典2">[2]</a><a class="ref" href="#chaucer" aria-label="出典3">[3]</a></p>
+<p class="prose">ただ、これで決まったのは星図の向きだよね。太陽を基準にした時刻を出すには、その日の太陽が星図のどこにいるかも必要だ。レートには軸の中心からずれた輪がひとつある。これが黄道、太陽が一年かけて星々のあいだを通って見える道だ。たとえば暦と黄道の目盛りを突き合わせれば、その日の太陽の位置をこの輪の上に取れる。昼ならその点を測った高さに合わせる。夜なら星で向きを決めたあと、その日の太陽の点を使う。目盛りの作りによって読み方は違うけど、表に指示針のある型では、その点に針を当てて外周の時刻の目盛りへ延ばして読む。<a class="ref" href="#oxford" aria-label="出典2">[2]</a><a class="ref" href="#chaucer" aria-label="出典3">[3]</a></p>
+<p class="prose">このやり方は、1391年にイングランドのチョーサーが息子に向けて書いた手引きでもたどれる。夜の時刻を求めるところでは、見覚えのある星の高さを取って、それが子午線のどちら側にあったか覚えておけと教えている。この手引きでは調べた太陽の位置に表の指示針を当てるんだけど、針を回す前に、外で何を確かめるかまで書いてある。<a class="ref" href="#chaucer" aria-label="出典3">[3]</a></p>
+<p class="prose">ここで読む時刻は、その土地で太陽が観測地点の子午線を通って最も高くなるときを正午とする、地方の太陽時だ。いまのように離れた都市どうしで共通の時計に合わせているわけじゃない。同じ板で、時刻を調べる手順を逆にも使える。その日の太陽の点が東の地平線に来るところまで回すと日の出、西なら日の入りだ。観測では今の空に板を合わせた。今度は、まだ見ていない空の状態を板の上で先に作って、いつそうなるかを読むんだ。<a class="ref" href="#oxford" aria-label="出典2">[2]</a><a class="ref" href="#chaucer" aria-label="出典3">[3]</a></p>
+<h2>線を刻んだ人たち</h2>
+<p class="prose">マシュハドの品に戻ると、作る人がどこまで決めておかなくちゃいけないかが分かってくる。どの緯度の板を入れるか、どの星を採って、突起のどこを針先にするか。本体や板の真鍮は鋳造したり、叩いて形を整えたりする。上の板は、針の先端を支える部分を残しつつ、下の線が見えるように地金をくり抜く。下の板には曲線を引いて刻む。きれいに磨いても、芯の穴や針先がずれていたら、測った高さを別のところに合わせることになる。金属を切ったり彫ったりする腕と、どこを切り、どこに線を引くかを決める天文学の知識が、同じ道具の上で要るわけだ。<a class="ref" href="#met" aria-label="出典1">[1]</a><a class="ref" href="#oxford" aria-label="出典2">[2]</a></p>
+<p class="prose">この形を最初に作った人は分かっていない。紀元前のギリシアの天文学者ヒッパルコスまでさかのぼる見方はあるし、二世紀のプトレマイオスには、空を平面に写す作図を扱った著作がある。けれど、作図を知っていたことと、軸で板を重ねて持ち歩ける道具にしたこととでは、確かめるべき証拠が違う。六世紀のアレクサンドリアの学者ピロポノスが書いたギリシア語の現存最古の使い方の本が残っている。七世紀にはシリア語の解説書も書かれた。初期の道具そのものが見つからない時代でも、どう使うかを伝える文章は残っているんだ。<a class="ref" href="#origins" aria-label="出典4">[4]</a><a class="ref" href="#philoponus" aria-label="出典5">[5]</a><a class="ref" href="#king" aria-label="出典6">[6]</a></p>
+<p class="prose">八世紀以降のイスラーム世界では、ギリシア語やシリア語から天文学の文献がアラビア語に訳されていった。九世紀には、アストロラーベの作り方や使い方をアラビア語で論じた人たちがいる。その時代の道具を見つけたとして、書物と同じように年まで分かるかというと、そこには別の難しさがある。<a class="ref" href="#king" aria-label="出典6">[6]</a><a class="ref" href="#origins" aria-label="出典4">[4]</a></p>
+<p class="prose">物のほうで年代を確かめるときにも、似た区別が要る。ナストゥルスの名とイスラーム暦315年、西暦で927〜928年にあたる年が入った一台が残っている。作り手と製作年が刻まれた完品としては、知られている最古の例だ。一方でオックスフォードにあるハフィーフ作の一台は、九世紀末のものかもしれない。こちらは年が刻まれておらず、年代は作りや銘の比較から見積もっている。銘に書かれた年と、後から研究者が見積もった年には、違う種類の証拠があるんだ。<a class="ref" href="#nastulus" aria-label="出典7">[7]</a><a class="ref" href="#khafif" aria-label="出典8">[8]</a></p>
+<p class="prose">十世紀の作り手には、物より文章から分かる人もいる。バグダードの書籍商イブン・アル＝ナディームが編んだ『フィフリスト』という書物の目録には、器具の作り手たちの名前も載っている。その中に、アレッポの宮廷に仕えたアル＝イジュリヤという女性が出てくる。彼女と父親はいずれも、ナストゥルスとされる職人の弟子として記されている。いまはマリアムの名で紹介されることもあるけど、この記録にその個人名は出てこない。何を専門にする家で、誰に学び、どこに仕えたか。短い記録が伝えてくれるのは、そこまでだ。<a class="ref" href="#fihrist" aria-label="出典9">[9]</a><a class="ref" href="#nastulus" aria-label="出典7">[7]</a></p>
+<h2>測れることと、実際に測ったこと</h2>
+<p class="prose">持ち主にとって何が大事だったかは、板ごとに違ったはずだ。たとえば礼拝の時刻を求めるなら、太陽がどこまで上がったかや、物の影がどれだけ伸びたかが問題になる。礼拝でメッカに向く方角をキブラという。その方角を求めるために、各地の地名と緯度・経度を裏に刻んだ器具もあった。占星術で生まれたときの空を調べる人なら、東の地平線から黄道のどの部分が昇っていたかが気になる。同じ星図を回すにしても、知りたいものが違う。裏の「影の正方形」という目盛りも、これとは別の使い道で、立っている場所から塔までの水平距離が分かれば、見上げた角度から高さを出せる。<a class="ref" href="#oxford" aria-label="出典2">[2]</a><a class="ref" href="#prayer" aria-label="出典10">[10]</a><a class="ref" href="#astrology" aria-label="出典11">[11]</a></p>
+<p class="prose">一方で、銘がよく残る品には、道具といっしょに作り手や持ち主の立場が見えるものもある。1291年のイエメンで、のちに王になるウマル・イブン・ユースフが名を刻んだ一台がある。真鍮の地に銀をはめ込み、自分の製作書にもこの品に当たる記述が残る。館の研究では、銘の言い回しなどから、名前の残っていない金工職人と一緒に作った可能性も指摘されている。誰の銘が入っているかと、誰が実際にどの工程を手がけたかは、分けて考えたほうがいい。<a class="ref" href="#yemen" aria-label="出典12">[12]</a><a class="ref" href="#yemen-catalog" aria-label="出典13">[13]</a></p>
+<p class="prose">宮廷の品なら、精密な目盛りを作らせるだけの知識や技術がそこに集まっていることも、手に取った相手には伝わる。贈り物や収集品としての価値を重く見る研究があるのはそういうところだ。でも、細工の見事さから、観測に使った回数まで読み取ることはできない。逆に目盛りが読めるからといって、それが毎晩使われた証拠にもならない。マシュハドの品にしても、写真で確かめられるのは、誰かが星の高さを測り、その数字を表に移して使えるように、部品がきちんと作り込まれていることだ。<a class="ref" href="#met" aria-label="出典1">[1]</a><a class="ref" href="#yemen-catalog" aria-label="出典13">[13]</a><a class="ref" href="#court" aria-label="出典14">[14]</a></p>
+<p class="prose">もう一度、写真の裏の定規から表の透かし彫りへ目を移してみる。裏の定規が教えてくれるのは、そのとき見ていた星が地平線から何度上がっていたかだ。表で探すのは、その高さに星が来るときの空の向き。そこで太陽の位置を読めば時刻が出る。観測した人の手元にあったのは角度一つと、星がどちらに見えたかという情報だった。そこから時刻までたどれるように、作り手が星の位置と土地ごとの地平線を別の板に刻んでおいた。二枚を重ねて回すところに、その仕事が残ってるんだ。<a class="ref" href="#met" aria-label="出典1">[1]</a><a class="ref" href="#oxford" aria-label="出典2">[2]</a></p>
+<footer>
+  <h2>出典</h2>
+  <ol>
+    <li id="met"><a href="https://www.metmuseum.org/art/collection/search/451699">メトロポリタン美術館「Planispheric Astrolabe」収蔵番号 63.166a–j</a></li>
+    <li id="oxford"><a href="https://www.mhs.ox.ac.uk/astrolabe/catalogue/Glossary/glossary.html">オックスフォード大学科学史博物館、アストロラーベの部品・作図用語集</a></li>
+    <li id="chaucer"><a href="https://middleagesforeducators.princeton.edu/sites/g/files/toruqf351/files/documents/Chaucer.pdf">ジェフリー・チョーサー『アストロラーベ論』第I・II部（プリンストン大学 Middle Ages for Educators）</a></li>
+    <li id="origins"><a href="https://www.mhs.ox.ac.uk/students/03to04/Astrolabes/Starholder_history.html">オックスフォード大学科学史博物館「Starholder — History」</a></li>
+    <li id="philoponus"><a href="https://medieval.lib.cam.ac.uk/catalogue/University%20Library/MS-DD-00015-00027">ケンブリッジ大学図書館、ピロポノス『アストロラーベ論』写本解題</a></li>
+    <li id="king"><a href="https://press.uchicago.edu/books/HOC/HOC_V2_B1/HOC_VOLUME2_Book1_chapter2.pdf">『The History of Cartography』第2巻第1部、第2章「Celestial Mapping」</a></li>
+    <li id="nastulus"><a href="https://ismi.mpiwg-berlin.mpg.de/biography/Nastulus_BEA.htm">マックス・プランク科学史研究所 ISMI、ナストゥルスの項</a></li>
+    <li id="khafif"><a href="https://www.mhs.ox.ac.uk/astrolabe/exhibition/47632.html">オックスフォード大学科学史博物館、ハフィーフ作アストロラーベの解説</a></li>
+    <li id="fihrist"><a href="https://sourcebooks.fordham.edu/science/Women-in-the-History-of-Science.pdf#page=91">イブン・アル＝ナディーム『フィフリスト』英訳抜粋（フォーダム大学）</a></li>
+    <li id="prayer"><a href="https://www.hsm.ox.ac.uk/prayer">オックスフォード大学科学史博物館「Prayer」</a></li>
+    <li id="astrology"><a href="https://www.metmuseum.org/essays/astronomy-and-astrology-in-the-medieval-islamic-world">メトロポリタン美術館「Astronomy and Astrology in the Medieval Islamic World」</a></li>
+    <li id="yemen"><a href="https://www.metmuseum.org/art/collection/search/444408">メトロポリタン美術館、ウマル・イブン・ユースフのアストロラーベ</a></li>
+    <li id="yemen-catalog"><a href="https://resources.metmuseum.org/resources/metpublications/pdf/Masterpieces_from_the_Department_of_Islamic_Art_in_The_Metropolitan_Museum_of_Art.pdf#page=176">メトロポリタン美術館『Masterpieces from the Department of Islamic Art』、ウマル作の解説</a></li>
+    <li id="court"><a href="https://www.mhs.ox.ac.uk/astrolabe/exhibition/possession.html">オックスフォード大学科学史博物館「The Astrolabe, East and West — Possession」</a></li>
+  </ol>
+  <nav aria-label="チャンネル別目次"><a href="https://eisukekabe.github.io/quiet-archive/thing/">物チャンネルの目次へ</a></nav>
+</footer>
+</article>
+</main>
+</body>
+</html>
