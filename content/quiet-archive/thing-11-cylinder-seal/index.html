@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>円筒印章――粘土に転がして何を確かめたのか</title>
+<style>
+:root { color-scheme:light; background:#f8f5ed; color:#292923; }
+* { box-sizing:border-box; }
+body { margin:0; font:18px/1.95 "Hiragino Mincho ProN","Yu Mincho","Noto Serif CJK JP",serif; overflow-wrap:break-word; }
+article { width:min(100% - 2.5rem,45rem); margin:0 auto; }
+header { margin:clamp(2rem,6vw,4rem) 0 1.65rem; padding-bottom:1.45rem; border-bottom:1px solid #a39b8c; }
+h1 { margin:.45rem 0 0; font-size:clamp(1.7rem,5vw,2.65rem); line-height:1.4; text-wrap:balance; }
+h2 { margin:2.25em 0 .7em; font-size:1.3em; line-height:1.55; }
+p { margin:0 0 1.2em; }
+a,h2,time { color:#754126; }
+a { text-underline-offset:.2em; }
+a:focus-visible { outline:2px solid #754126; outline-offset:4px; }
+time,figcaption,footer,.ref { font-family:system-ui,sans-serif; }
+time,figcaption,footer { font-size:.875rem; line-height:1.75; }
+.ref { font-size:.69em; white-space:nowrap; vertical-align:.12em; margin-left:.12em; }
+figure { margin:1.85rem auto 2.6rem; }
+img { display:block; max-width:100%; width:100%; height:auto; }
+.photo { max-width:38rem; }
+figcaption { margin-top:.65rem; color:#554b40; }
+.diagram { padding:1rem; border-block:1px solid #c7bdac; background:#f1ece1; }
+.figure-title { font-weight:700; margin-top:0; }
+footer { margin:2.5rem 0; padding-top:.25rem; border-top:1px solid #a39b8c; }
+footer h2 { margin-top:1.2em; }
+footer ol { padding-inline-start:1.6em; }
+footer li { margin-bottom:.8em; }
+footer nav { border-top:1px solid #a39b8c; margin-top:1.5rem; padding-top:1rem; }
+
+.photo { max-width:35rem; }
+footer a { overflow-wrap:anywhere; }
+.map { display:block; width:100%; height:auto; border:1px solid #bcb09d; }
+.map text { font-family:system-ui,sans-serif; }
+.map .city { fill:#382b21; font-size:23px; font-weight:700; paint-order:stroke; stroke:#f2ebdb; stroke-width:4px; stroke-linejoin:round; }
+.map .region { fill:#5b5143; font-size:22px; paint-order:stroke; stroke:#f2ebdb; stroke-width:4px; }
+.map .water { fill:#365969; font-size:22px; }
+.figure-title { font-size:1rem; font-family:system-ui,sans-serif; margin:0 0 .65rem; }
+.photo-case { max-width:24rem; }
+.sealing-steps { list-style:none; padding:0; margin:0; display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:.75rem; }
+.sealing-steps li { padding:.45rem .55rem; border:1px solid #c7bdac; font:.9rem/1.55 system-ui,sans-serif; }
+.sealing-steps svg { display:block; width:100%; max-width:8rem; height:auto; margin:0 auto .2rem; }
+.sealing-steps strong { display:block; color:#754126; }
+.timeline { display:grid; grid-template-columns:minmax(8.5rem,29%) 1fr; margin:0; font:.9rem/1.6 system-ui,sans-serif; }
+.timeline dt,.timeline dd { margin:0; padding:.4rem 0; border-top:1px solid #d8cebf; }
+.timeline dt { padding-right:.65rem; color:#754126; font-weight:700; }
+@media (max-width:35rem) {
+  body { font-size:1rem; }
+  .timeline { grid-template-columns:minmax(6.75rem,35%) 1fr; }
+  .sealing-steps { grid-template-columns:1fr; gap:.4rem; }
+  .sealing-steps li { display:grid; grid-template-columns:4.4rem 1fr; gap:.55rem; align-items:center; }
+  .sealing-steps svg { margin:0; }
+}
+</style>
+</head>
+<body>
+<main>
+<article>
+<header>
+  <time datetime="2026-12-30">2026-12-30</time>
+  <h1>円筒印章――粘土に転がして何を確かめたのか</h1>
+</header>
+<p class="prose">紀元前3500年から3100年ごろ、いまのイラクにあたるメソポタミアで、白い石灰岩に人と動物を彫った円筒印章が作られた。ルーヴルにあるこの一つは、高さが6.2センチ、直径が4.3センチ。人が動物に餌をやっているところが、石の側面をぐるっと取り巻いている。これをやわらかい粘土に当てて転がすと、石の上では一度に見えなかった絵が、平らな面に続けて出てくる。今日はこの石を、どう彫って、誰がどこに転がしたのかっていう話をしたい。<a class="ref" href="#louvre" aria-label="出典1">[1]</a></p>
+<figure class="photo">
+  <img src="thing-11-cylinder-seal-louvre.jpg" width="1500" height="825" alt="ウルク期の白い石灰岩の円筒印章と、人物と家畜が並ぶ現代の印影。" decoding="async">
+  <figcaption>白い石灰岩の円筒印章と現代の印影。紀元前3500〜3100年ごろ。ルーヴル美術館（AO 6620）所蔵。写真は Jastrow（Marie-Lan Nguyen）、<a href="https://commons.wikimedia.org/wiki/File:Cylinder_seal_king_Louvre_AO6620.jpg">パブリックドメイン（撮影者による公開）</a>。</figcaption>
+</figure>
+<p class="prose">石のへこんだところに粘土が入るから、印を取るとそこが盛り上がる。右と左もひっくり返る。石の上に文字を入れるなら、粘土のほうで読める向きに彫るわけだ。平らな面を一度押す印章は、円筒が登場するよりずっと前からあった。円筒だと、転がした分だけ帯が延びて、一周を越えると同じ図柄がまた出てくる。石を持ち上げて押す位置を変えなくても、人物や動物が並ぶ場面をひと続きに写せるんだ。<a class="ref" href="#nippur" aria-label="出典2">[2]</a><a class="ref" href="#walters" aria-label="出典3">[3]</a><a class="ref" href="#hunt" aria-label="出典4">[4]</a></p>
+<h2>石の側面を彫る</h2>
+<p class="prose">もう一つ、紀元前2100年ごろのニップルに伝わる印章を見てみよう。こっちは高さが2.6センチ。写真の印影で椅子に座っているのが神で、その前に注ぎ口のある器を持った人がいる。その後ろで手を上げているのは、角のある冠をかぶった女神だ。神の前へ人が進み出る「拝謁」の場面だね。印章そのものを眺めると、石を回さないと次の人物が見えない。彫る人は、それぞれの人物が粘土の上でどんな間隔で並ぶかまで考えて、曲面のどこを削るか決めていたことになる。<a class="ref" href="#nippur" aria-label="出典2">[2]</a></p>
+<figure class="photo">
+  <img src="thing-11-cylinder-seal-nippur.jpg" width="1500" height="1150" alt="小さな石の円筒と現代の印影。器を持つ人物が座る神の前に立ち、背後で女神が両手を上げている。" loading="lazy" decoding="async">
+  <figcaption>ニップルの円筒印章と現代の印影。ウル第三王朝期、紀元前2112〜2004年ごろ。メトロポリタン美術館（59.41.37）所蔵、<a href="https://commons.wikimedia.org/wiki/File:Cylinder_seal_and_modern_impression-_worshiper_pouring_a_libation_before_a_seated_god_MET_DP222641.jpg">写真は The Met Open Access（DP222641）</a>、<a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a>。</figcaption>
+</figure>
+<p class="prose">石は種類によって削りやすさが違う。職人はまず石を円筒に整えて、紐を通すものなら軸に沿って穴を開ける。側面を磨いてから模様を入れる。穴があれば、使い終わるたびに円筒をどこかに置かなくても、紐に通して持ち歩ける。最初の写真の白い石灰岩もあれば、紀元前2千年紀には赤鉄鉱や石英の仲間のような硬い石も広く加工されるようになった。その変化には研磨材、つまり石をすり減らすための硬い粒が関わっていたと考えられている。石英の粒よりよく削れるエメリーという研磨材もその一つだ。道具の先の形だけ見ていると抜け落ちるけど、その先と印章のあいだに何を入れてこすったかで、扱える石が変わってくる。<a class="ref" href="#louvre" aria-label="出典1">[1]</a><a class="ref" href="#mini" aria-label="出典5">[5]</a><a class="ref" href="#sax" aria-label="出典6">[6]</a></p>
+<p class="prose">使った道具を知るには、彫られた人や動物の形だけじゃなく、溝の底や端も見る。たとえば弓ぎりは、弓の弦を軸に巻きつけて往復させ、軸を回す道具だ。先で丸いくぼみを掘れる。軸を横に据えて円盤形の刃をつければ、刃の縁を石に当てて溝を切れる。この円盤を使う方法が紀元前4千年紀にもうあったという説もある。石の加工痕を調べたマーガレット・サックスとナイジェル・ミークスは、やすりでも似た線を作れることを踏まえて、円盤の導入はもっと後、紀元前2千年紀前半の古バビロニア期だった可能性が高いとした。線がきれいに揃っていても、それだけでは回転する刃を使ったとは言えないんだ。<a class="ref" href="#sax" aria-label="出典6">[6]</a><a class="ref" href="#iranart" aria-label="出典7">[7]</a></p>
+<h2>粘土に何を残したか</h2>
+<p class="prose">さて、彫り上がった石をどこに当てるか。壺のふたや扉を留めるところに粘土をかぶせ、乾く前に印章を転がす。封泥っていう、ふさぐための粘土だね。留め具を外すときにそこが割れるから、預けた側は封が破られたことに気づける。考古学者が手に取るのは、もう壺や扉から外れた粘土のかけらだったりする。それでも、片側に印影、反対側に紐や容器の跡が残れば、どんなところに粘土を当てたかが分かる。誰かが持ち歩いた石と、荷物や部屋を閉じたときに残した粘土は、同じ使い方を別の側から伝えている。<a class="ref" href="#mini" aria-label="出典5">[5]</a><a class="ref" href="#walters" aria-label="出典3">[3]</a><a class="ref" href="#admin" aria-label="出典9">[9]</a></p>
+<p class="prose">ウルクで初期の円筒印章が使われていたころ、いまのイラン南西部のスサやチョガ・ミシュにも、粘土に転がした跡が残っている。どの町で初めて作ったかは決めにくい。ウルクでは早い時期の石の円筒そのものが見つかっている。考古学者ホリー・ピットマンは、スサや、いまのシリア北東部のテル・ブラクにも、時期の近い、人物の体を丸く深く彫った印章の資料があることを指摘している。石で残ったものと粘土で残ったものを年代順に並べても、まだ出ていない資料はある。いま見つかっている中で最も古いものが、その土地で最初に作られた一個だとは限らない。<a class="ref" href="#mini" aria-label="出典5">[5]</a><a class="ref" href="#iranart" aria-label="出典7">[7]</a><a class="ref" href="#origins" aria-label="出典8">[8]</a></p>
+<figure class="diagram">
+  <p class="figure-title">本文に出てくる主な遺跡</p>
+  <svg class="map" viewBox="0 0 521 366" role="img" aria-labelledby="map-title map-desc">
+    <title id="map-title">メソポタミアと周辺の地図</title>
+    <desc id="map-desc">北西のアナトリアにカネシュ、南東のメソポタミア南部にニップル、ウルク、ウル、その東のイラン南西部にスサがある。上が北。</desc>
+    <rect width="521" height="366" fill="#d9e6e5"/>
+    <path d="M111.0,181.7L112.7,186.9L113.4,189.2L90.2,200.4L79.1,196.8L73.8,185.7L84.5,184.7L86.1,184.5L89.4,177.8L105.7,178.2L126.3,169.9L111.0,181.7Z" fill="#f2ebdb" stroke="#c0b59f" stroke-width="1" fill-rule="evenodd"/>
+    <path d="M495.0,360.1L478.3,323.1L466.1,327.6L451.7,318.4L443.3,329.2L429.8,327.9L434.5,340.1L432.5,346.4L439.4,366.0L131.1,366.0L131.1,365.8L132.1,356.1L134.9,345.0L134.2,341.0L127.8,352.2L124.6,366.0L91.7,366.0L77.5,331.3L75.2,333.8L84.6,363.1L86.1,366.0L0.0,366.0L0.0,302.1L15.5,294.3L24.8,286.3L44.8,284.0L60.9,287.5L67.1,301.3L72.3,292.2L90.5,298.8L108.1,300.4L119.3,293.4L125.9,284.2L124.3,282.7L130.3,269.7L134.9,248.8L138.1,241.8L138.8,241.5L146.8,218.9L158.1,199.4L158.5,198.4L156.4,177.2L162.0,165.8L153.6,153.2L162.2,142.8L148.4,145.1L129.4,138.8L113.9,154.7L79.5,157.8L61.2,143.0L36.7,142.0L31.5,153.5L15.9,156.8L0.0,146.1L0.0,28.1L5.4,16.1L48.6,19.7L75.8,1.8L81.8,0.0L153.2,0.0L179.2,12.9L211.7,23.6L238.1,19.3L257.6,21.8L284.4,7.3L286.5,0.0L443.8,0.0L455.5,14.4L467.1,34.0L477.6,35.3L484.6,42.8L465.9,45.0L462.0,66.6L458.1,76.3L449.8,82.8L450.4,96.5L457.6,116.9L479.0,122.7L494.8,136.6L521.0,140.5L521.0,366.0L498.4,366.0L495.0,360.1Z" fill="#f2ebdb" stroke="#c0b59f" stroke-width="1" fill-rule="evenodd"/>
+
+    <path d="M372.9,291.0L374.7,293.1L378.0,294.4L383.3,295.4L387.8,297.1L393.3,300.4L396.0,302.2L398.2,302.2L400.8,301.1L405.1,300.6L411.4,300.8L415.2,300.4L416.8,299.5L417.8,299.3L418.4,300.3M271.7,204.4L274.5,205.5L275.8,205.4L276.5,204.3L278.1,204.0L280.4,204.3L281.6,204.2L282.0,204.1L282.5,203.8L283.2,204.2L285.2,203.8L288.1,202.5L290.6,202.2L292.7,202.8L294.2,203.9L295.7,206.0L297.2,207.9L298.3,208.3L299.5,207.8L300.1,208.0L300.4,208.2L301.0,208.2L301.3,207.0L302.0,206.7L302.8,207.1L302.8,207.9L302.0,209.0L302.0,209.9L302.8,210.6L303.2,211.7L303.0,213.1L303.9,214.6L304.6,215.1L306.0,216.3L307.0,217.8L306.7,219.4L307.2,219.9L308.5,219.3L309.7,219.3L311.0,220.0L311.4,221.3L310.9,223.1L311.9,225.4L314.3,228.0L316.3,229.6L317.9,230.1L318.9,230.0L319.5,229.4L320.6,229.7L322.3,230.9L323.6,231.4L324.7,231.1L327.4,231.7L329.3,232.4L331.8,233.4L334.7,235.4L336.0,237.7L336.9,238.5L337.6,238.5L338.6,238.6L340.4,239.6L342.5,242.5L345.5,248.8L345.7,249.7L345.8,251.6L345.1,254.4L345.6,258.0L347.1,262.1L347.8,265.2L347.9,267.4L348.6,269.7L349.9,272.2L350.6,275.1L350.5,278.3L352.2,281.5L357.2,286.2L363.4,287.2L366.0,288.3L367.2,289.7L369.1,290.5L373.0,291.0" fill="none" stroke="#7296a0" stroke-width="1.5"/>
+    <path d="M303.0,131.4L304.3,133.4L305.0,134.0L305.6,134.2L306.0,134.7L306.1,136.5L307.1,137.7L310.6,139.1L311.7,139.9L312.0,140.5L311.7,140.9L313.9,141.2L314.8,141.7L314.9,142.5L314.6,142.9L313.7,143.0L312.9,143.9L311.9,145.8L313.6,147.6L317.8,149.0L321.0,151.6L323.0,155.1L324.3,158.7L325.0,162.3L324.9,164.8L324.1,166.0L323.9,167.3L324.2,168.6L323.9,169.6L323.0,170.3L322.8,172.3L323.1,175.5L325.0,179.8L328.6,185.1L330.0,188.4L329.3,189.7L330.4,193.2L333.2,198.8L334.9,203.7L335.6,208.0L336.5,210.9L337.6,212.5L338.9,213.6L341.0,214.2L345.0,214.9L347.2,215.7L348.9,217.0L349.5,218.8L348.9,221.1L348.8,222.7L349.2,223.5L348.8,224.7L347.7,226.2L347.0,227.8L346.8,229.3L347.1,231.5L348.0,234.4L348.8,235.9L349.5,235.9L350.7,237.5L352.1,240.5L355.1,243.3L359.5,246.1L362.0,247.1L363.0,247.0L363.4,247.4L363.4,248.0L363.4,248.7L364.2,249.4L365.6,250.0L367.5,250.2L368.3,250.9L368.3,251.9L369.2,253.3L371.1,255.0L374.3,256.3L380.8,257.8L385.8,254.6L388.2,254.2L389.6,255.4L392.9,256.7L397.8,258.0L400.8,259.5L401.6,261.0L401.7,262.8L401.1,264.8L400.9,266.4L401.2,267.6L402.2,268.6L403.8,269.5L405.2,271.3L406.4,274.0L407.9,275.4L409.8,275.5L410.9,276.6L411.0,278.7L412.7,282.1L416.0,286.7L417.6,291.5L417.7,299.5" fill="none" stroke="#7296a0" stroke-width="1.5"/>
+    <text x="63" y="52" class="region">アナトリア</text>
+    <text x="332" y="180" transform="rotate(21 332 180)" class="region">メソポタミア</text>
+    <text x="32" y="198" class="water">地中海</text>
+    <text x="410" y="352" class="water" style="font-size:19px;paint-order:stroke;stroke:#e6eae0;stroke-width:3px">ペルシア湾</text>
+    <path d="M29,69V32m-6,9 6,-9 6,9" fill="none" stroke="#5b5143" stroke-width="1.8" transform="translate(0 7)"/>
+    <text x="21" y="30" fill="#5b5143" font-size="16">北</text>
+    <path d="M150.3,81.7L200,71" fill="none" stroke="#775036" stroke-width="1.2"/>
+    <circle cx="150.3" cy="81.7" r="4.7" fill="#8c4328" stroke="#f8f5ed" stroke-width="1.5"/>
+    <text x="204" y="77" class="city">カネシュ</text>
+    <path d="M367.6,268.2L423,228" fill="none" stroke="#775036" stroke-width="1.2"/>
+    <circle cx="367.6" cy="268.2" r="4.7" fill="#8c4328" stroke="#f8f5ed" stroke-width="1.5"/>
+    <text x="337" y="234" class="city">ニップル</text>
+    <path d="M376.9,290.5L404,274" fill="none" stroke="#775036" stroke-width="1.2"/>
+    <circle cx="376.9" cy="290.5" r="4.7" fill="#8c4328" stroke="#f8f5ed" stroke-width="1.5"/>
+    <text x="334" y="280" class="city">ウルク</text>
+    <path d="M387.4,300.5L419,317" fill="none" stroke="#775036" stroke-width="1.2"/>
+    <circle cx="387.4" cy="300.5" r="4.7" fill="#8c4328" stroke="#f8f5ed" stroke-width="1.5"/>
+    <text x="423" y="323" class="city">ウル</text>
+    <path d="M436.2,266.5L462,242" fill="none" stroke="#775036" stroke-width="1.2"/>
+    <circle cx="436.2" cy="266.5" r="4.7" fill="#8c4328" stroke="#f8f5ed" stroke-width="1.5"/>
+    <text x="466" y="248" class="city">スサ</text>
+  </svg>
+  <figcaption>点は遺跡のおおよその位置。海岸線と、ティグリス・ユーフラテス両河川は現代の地形を簡略化したもの。<a class="ref" href="#naturalearth" aria-label="出典21">[21]</a><a class="ref" href="#rivers" aria-label="出典22">[22]</a><a class="ref" href="#ahwar" aria-label="出典23">[23]</a><a class="ref" href="#susa" aria-label="出典24">[24]</a><a class="ref" href="#kanesh" aria-label="出典25">[25]</a><a class="ref" href="#nuffar" aria-label="出典26">[26]</a></figcaption>
+</figure>
+<p class="prose">まだ人の名前を文字で彫っていない時期の印も、物を扱う仕事に使われていた。そこで、似た図柄の印がいくつか出てきたとき、それぞれの人が持つ印なのか、仕事の担当や組織が使う印なのかという問題が出てくる。ピットマンは、初期の絵には、物品をどの組織が扱い、どの仕事に回したかを伝える役目があったと考えている。でも、誰に印を預けたかまで絵からは読めない。いくつもの粘土片を比べて、同じ印章の細かい彫り跡がどこに出るか、どんな品物を扱った跡と一緒かを調べる必要がある。<a class="ref" href="#origins" aria-label="出典8">[8]</a><a class="ref" href="#signs" aria-label="出典10">[10]</a><a class="ref" href="#winter" aria-label="出典11">[11]</a></p>
+<p class="prose">その絵と、文字とのつながりを追った研究もある。キャスリン・ケリーたちは、壺や布を運ぶことに関わる印章の図柄と、原楔形文字、つまり楔形文字になる前の記録用の記号を比べた。似ているのは形だけか、それとも、どちらも同じ種類の品物を扱うときに使われたのか。そこを突き合わせて、一部の図柄が文字の記号に取り込まれた可能性を示したんだ。たとえば、網に入れた壺と房のついた布が、印章の絵では一緒に運ばれていることがある。研究では、それに似た形が衣類や繊維を扱う粘土板にも出てくるところまで追っている。壺に入っていたものが乳から取った油なのか、ほかの油や酒なのかはまだ絞れない。印章は押すたびに基本的に同じ絵が出る。一方、粘土板に書く記号は、何をいくつ扱ったかに応じて選んで並べられる。物を扱った記録の中で絵と文字がどんな仕事をそれぞれ受け持ったのかを見ていくと、似た形があることの意味も考えやすくなる。<a class="ref" href="#signs" aria-label="出典10">[10]</a></p>
+<h2>持ち主の名と、押した人</h2>
+<p class="prose">紀元前3千年紀半ばのウルの墓では、プアビの右腕の近くから濃い青のラピスラズリの印章が見つかった。ペン博物館にある一つには、女性たちの宴が上下二段に彫られている。そばにあった別の印章にはプアビの名と、女王と読める称号がある。夫の名は添えていない。この墓では、宴の絵がある石と、名を記した石が、同じ人のそばに残された。名が読めることと、その印を生前にどんな場で使ったかが分かることとは、別の話だね。<a class="ref" href="#puabi" aria-label="出典12">[12]</a><a class="ref" href="#queen" aria-label="出典13">[13]</a></p>
+<p class="prose">アッカド期の宮廷役人バル・イリの印章には、持ち主の名と、飲み物を給仕する役目が彫られている。その横の絵では人が野生のヤギを捕まえている。役目は文字で読めるけど、どうしてこの人がこの狩りの絵を選んだのかは分からない。後のウル第三王朝期には、さっき見た、神の前へ人が進み出る構図がよく使われる。こうした絵を宗教の場面として読むほか、同じ構図が役人の印章にどう使われたかに注目する研究もある。石や図柄に身を守る力があると考えられたこともあって、一つの印章にどこまでその意味があったかは、使われた場所や銘文と合わせて考えることになる。<a class="ref" href="#hunt" aria-label="出典4">[4]</a><a class="ref" href="#nippur" aria-label="出典2">[2]</a><a class="ref" href="#winter" aria-label="出典11">[11]</a><a class="ref" href="#walters" aria-label="出典3">[3]</a></p>
+<p class="prose">ウル第三王朝期には牧人や料理人にも印を持つ人がいた。印影に、醸造をする人の奴隷だと記されているアンドゥルルナという人もいる。この人は、ある醸造人に代わって大麦の借り入れを受け取り、自分の印を押した。誰の名が彫られているかを読めば、どんな立場の人がその場で仕事をしたかまで分かることがあるんだ。<a class="ref" href="#lost" aria-label="出典15">[15]</a></p>
+<p class="prose">文字があれば手がかりは増える。でも、彫ってある名と、それを手に取って押した人がいつも同じとは限らない。父や兄弟の印を借りた例や、役人が前任者の印を使った例がある。持ち主が亡くなったあとも、知っている人たちのあいだでその印が使われることがあった。石を削り直すこともある。書記ルガル・エゼムの印章では、神の前にある三日月の部分に彫り直しの可能性が指摘されている。貴重な石を使い続けるためか、仕えた神殿が変わったためか。削った跡が見えても、理由はそこから一つには絞れない。<a class="ref" href="#winter" aria-label="出典11">[11]</a><a class="ref" href="#menil" aria-label="出典14">[14]</a></p>
+<p class="prose">逆に、手元から離れた印を使わせないためには、人に知らせる必要があった。商人ウル・ドゥンの名を彫った印がなくなり、集会の決定で触れ役が通りを回って角笛を鳴らし、この件で商人に請求できないと知らせた、という文章が残っている。この商人の名はウル第三王朝期のニップルの文書でも確認できる。ただ、紛失の話は書き継がれた文面で残っていて、実際の出来事を伝えたと見る研究者もいれば、後の古バビロニア期の書記教育のなかで書かれた可能性を考える研究者もいる。少なくとも、名前入りの石が手元にないと、本人の知らないところで印が使われかねないこと、その効力を取り消すには周囲の人にも分かる手続きが要ることが、この文章から読み取れる。<a class="ref" href="#lost" aria-label="出典15">[15]</a><a class="ref" href="#neumann" aria-label="出典16">[16]</a></p>
+<h2>粘土板を包んでから押す</h2>
+<p class="prose">紀元前20〜19世紀ごろ、いまのトルコ中部のカネシュ。北メソポタミアのアッシュルから来た商人たちは、スズや織物などを取引していた。ここに残った一つの粘土板には、アッシュル・タクラクという人への銀の借りが清算されたことが書いてある。粘土板に書いて終わりじゃない。それをもう一枚の粘土でくるんで、外側にも中と同じ内容を書いた。その外側の表と裏、縁にまで、四つの印章の跡が残っている。その一つにアッシュル・タクラクの名があって、神の前へ人が進む絵は、目を大きく描くアナトリアの彫り方で作られている。<a class="ref" href="#case" aria-label="出典17">[17]</a></p>
+<figure class="photo photo-case">
+  <img src="thing-11-cylinder-seal-case.jpg" width="900" height="1200" alt="カネシュの粘土の封筒。表面に楔形文字と立っている人物などの印影が残っている。" loading="lazy" decoding="async">
+  <figcaption>銀の借りを清算した粘土板の封筒。カネシュ、紀元前20〜19世紀ごろ。メトロポリタン美術館（66.245.16b）所蔵、<a href="https://commons.wikimedia.org/wiki/File:Cuneiform_tablet_case_impressed_with_four_cylinder_seals_in_Anatolian_and_Old_Assyrian_style,_for_cuneiform_tablet_66.245.16a-_quittance_for_a_loan_in_silver_MET_DP162273.jpg">写真は The Met Open Access（DP162273）</a>、<a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a>。</figcaption>
+</figure>
+<figure class="diagram">
+  <p class="figure-title">カネシュの粘土板と封筒</p>
+  <ol class="sealing-steps">
+    <li><svg viewBox="0 0 120 76" aria-hidden="true"><rect x="24" y="22" width="72" height="41" rx="6" fill="#d8ae7d" stroke="#805831" stroke-width="2"/><path d="m38 34 8 3m6-3 7 3m6-3 8 3m-34 7 8 3m6-3 9 3m6-3 10 3m-39 7 8 3m6-3 9 3" stroke="#805831" stroke-width="2" /></svg><div><strong>粘土板に書く</strong>銀の借りを清算したことを記す。</div></li>
+    <li><svg viewBox="0 0 120 76" aria-hidden="true"><rect x="19" y="15" width="82" height="53" rx="10" fill="#d8ae7d" stroke="#805831" stroke-width="2"/><rect x="31" y="26" width="58" height="31" rx="5" fill="#f1ece1" stroke="#805831" stroke-width="1.5" stroke-dasharray="4 3"/><path d="m42 36 8 3m7-3 7 3m6-3 8 3m-35 6 8 3m6-3 9 3" stroke="#a77f53" stroke-width="1.5" /></svg><div><strong>粘土で包む</strong>外側にも中と同じ内容を書く。</div></li>
+    <li><svg viewBox="0 0 120 76" aria-hidden="true"><rect x="19" y="34" width="89" height="34" rx="8" fill="#d8ae7d" stroke="#805831" stroke-width="2"/><path d="M30 58h64M30 51l5-4 5 4 5-4 5 4 5-4 5 4 5-4 5 4 5-4 5 4 5-4 5 4" fill="none" stroke="#805831" stroke-width="1.8"/><path d="M24 14h38v19H24z" fill="#a98258" stroke="#5e422a" stroke-width="1.5"/><ellipse cx="62" cy="23.5" rx="5" ry="9.5" fill="#e2c19d" stroke="#5e422a" stroke-width="1.5"/><path d="M75 23h24m-7-6 7 6-7 6" fill="none" stroke="#754126" stroke-width="2"/></svg><div><strong>外側に印を残す</strong>表や裏、縁に印章を転がす。</div></li>
+  </ol>
+  <figcaption>中央の破線は封筒の中の粘土板。文字と印影は仕組みを示すために簡略化した。<a class="ref" href="#case" aria-label="出典17">[17]</a></figcaption>
+</figure>
+<p class="prose">包んだままでも外の文は読める。中を確かめるには、印のある外側を割ることになる。粘土の封筒を作った意味はそこにあった。それから、別のカネシュの文書には、証人二人がそれぞれの印を外側に転がしたことが分かるものもある。こちらは商人二人が、商売の書類などを相手に盗まれたと言い合ったときの証言を包んだものだ。判決は分からないけど、印のある封筒が残っているから、証言に立ち会った人が文書にどう関わったかは分かる。押した人が誰で、借りを返す側なのか、受け取る側なのか、立ち会った側なのか。それを知るには、印の数を数えるだけじゃ足りない。どこにどの印があり、中と外に何と書かれているのかを合わせて読むんだ。<a class="ref" href="#case" aria-label="出典17">[17]</a><a class="ref" href="#witness" aria-label="出典18">[18]</a></p>
+<h2>転がす場所が変わる</h2>
+<p class="prose">紀元前1千年紀には、植物の茎から作ったパピルスや、動物の皮を加工した羊皮紙に、アラム語などをインクで書くやり方が広がる。巻いた文書を紐で縛るなら、結び目に小さな粘土をつけて、そこだけに平らな印を押せば用が足りる。粘土の広い面を転がしていたころとは、印を受ける場所が変わったわけだ。ただ、同じ時期のどこでも円筒が使われなくなったわけじゃない。ペルシアのペルセポリスでは、王の財務を扱う役人たちが、粘土板や粘土の札に円筒を転がし続けた。都の記録には円筒と平らな印の両方が残っている。<a class="ref" href="#mini" aria-label="出典5">[5]</a><a class="ref" href="#iranseals" aria-label="出典19">[19]</a><a class="ref" href="#persepolis" aria-label="出典20">[20]</a></p>
+<figure class="diagram">
+  <p class="figure-title">円筒印章の使われ方の移り変わり</p>
+  <dl class="timeline">
+    <dt>前3500〜3100年ごろ</dt><dd>ウルク期。壺などを封じる粘土や、記録用の粘土板に円筒を転がす。<a class="ref" href="#louvre" aria-label="出典1">[1]</a><a class="ref" href="#iranart" aria-label="出典7">[7]</a></dd>
+    <dt>前3千年紀半ば</dt><dd>ウルでプアビとともにラピスラズリの印章が葬られる。<a class="ref" href="#puabi" aria-label="出典12">[12]</a><a class="ref" href="#queen" aria-label="出典13">[13]</a></dd>
+    <dt>前2100年ごろ</dt><dd>ウル第三王朝期。ニップルに、座る神に液体を捧げる図柄が彫られる。<a class="ref" href="#nippur" aria-label="出典2">[2]</a></dd>
+    <dt>前20〜19世紀ごろ</dt><dd>カネシュの銀の取引の記録が、四つの印を押した粘土の封筒に残る。<a class="ref" href="#case" aria-label="出典17">[17]</a></dd>
+    <dt>前1千年紀</dt><dd>巻く文書が広がり、結び目の粘土に押す印章が増える。ペルセポリスでは円筒も使われる。<a class="ref" href="#mini" aria-label="出典5">[5]</a><a class="ref" href="#persepolis" aria-label="出典20">[20]</a></dd>
+  </dl>
+</figure>
+<p class="prose">最初の白い円筒に戻ろう。写真の粘土は、彫られた絵を見せるために現代に取った印影だ。カネシュの封筒のほうには、古代の人が銀の借りを清算したときの印が残っている。二つを見比べると、石の上でどんな絵を作れたかと、その絵をいつ、誰に見せる必要があったかを、別々にたどれる。粘土を包んでいくつも印を残したところには、その文書をあとで誰かが開き、書いてあることを確かめるところまで考えていた人たちの仕事が残っている。<a class="ref" href="#louvre" aria-label="出典1">[1]</a><a class="ref" href="#case" aria-label="出典17">[17]</a><a class="ref" href="#witness" aria-label="出典18">[18]</a></p>
+<footer>
+  <h2>出典</h2>
+  <ol>
+    <li id="louvre">Musée du Louvre『Sceau-cylindre : roi-prêtre nourrissant le troupeau d’Inanna（AO 6620）』<br><a href="https://collections.louvre.fr/ark:/53355/cl010167301">https://collections.louvre.fr/ark:/53355/cl010167301</a></li>
+    <li id="nippur">The Metropolitan Museum of Art『Cylinder seal and modern impression: worshiper pouring a libation before a seated god（59.41.37）』<br><a href="https://www.metmuseum.org/art/collection/search/324867">https://www.metmuseum.org/art/collection/search/324867</a></li>
+    <li id="walters">The Walters Art Museum『Cylinder Seal with a Presentation Scene（42.412）』<br><a href="https://art.thewalters.org/object/42.412/">https://art.thewalters.org/object/42.412/</a></li>
+    <li id="hunt">The Metropolitan Museum of Art『Cylinder seal and modern impression: hunting scene』<br><a href="https://www.metmuseum.org/art/collection/search/329090">https://www.metmuseum.org/art/collection/search/329090</a></li>
+    <li id="mini">Holly Pittman with Joan Aruz／The Metropolitan Museum of Art『Ancient Art in Miniature: Near Eastern Seals from the Collection of Martin and Sarah Cherkasky』<br><a href="https://resources.metmuseum.org/resources/metpublications/pdf/Ancient_Art_in_Miniature_Ancient_Near_Eastern_Seals_from_the_Collection_of_Martin_and_Sarah_Cherkask.pdf#page=14">https://resources.metmuseum.org/resources/metpublications/pdf/Ancient_Art_in_Miniature_Ancient_Near_Eastern_Seals_from_the_Collection_of_Martin_and_Sarah_Cherkask.pdf#page=14</a></li>
+    <li id="sax">Margaret Sax, Nigel D. Meeks『The Introduction of Wheel Cutting as a Technique for Engraving Cylinder Seals: Its Distinction from Filing』<br><a href="https://www.cambridge.org/core/journals/iraq/article/abs/introduction-of-wheel-cutting-as-a-technique-for-engraving-cylinder-seals-its-distinction-from-filing/168720DCB026678AE76DFCDB50E4B40B">https://www.cambridge.org/core/journals/iraq/article/abs/introduction-of-wheel-cutting-as-a-technique-for-engraving-cylinder-seals-its-distinction-from-filing/168720DCB026678AE76DFCDB50E4B40B</a></li>
+    <li id="iranart">Encyclopaedia Iranica『Art in Iran i. Neolithic to Median』<br><a href="https://www.iranicaonline.org/articles/art-in-iran-i-neolithic-to-median/">https://www.iranicaonline.org/articles/art-in-iran-i-neolithic-to-median/</a></li>
+    <li id="origins">Holly Pittman『Iconicity, Composition, and Semantics: A Structural Investigation of Pictures in an Early Writing Environment』<br><a href="https://isac-idb-static.uchicago.edu/multimedia/460954/isacs14.pdf#page=262">https://isac-idb-static.uchicago.edu/multimedia/460954/isacs14.pdf#page=262</a></li>
+    <li id="admin">Holly Pittman『Administrative Role of Seal Imagery in the Early Bronze Age: Mesopotamian and Iranian Traders on the Plateau』<br><a href="https://www.cambridge.org/core/books/seals-and-sealing-in-the-ancient-world/administrative-role-of-seal-imagery-in-the-early-bronze-age-mesopotamian-and-iranian-traders-on-the-plateau/3A66F03D9286CD7B79074DCC2910C611">https://www.cambridge.org/core/books/seals-and-sealing-in-the-ancient-world/administrative-role-of-seal-imagery-in-the-early-bronze-age-mesopotamian-and-iranian-traders-on-the-plateau/3A66F03D9286CD7B79074DCC2910C611</a></li>
+    <li id="signs">Kathryn Kelley, Mattia Cartolano, Silvia Ferrara『Seals and Signs: Tracing the Origins of Writing in Ancient South-west Asia』<br><a href="https://www.cambridge.org/core/journals/antiquity/article/seals-and-signs-tracing-the-origins-of-writing-in-ancient-southwest-asia/B3C2D400F3F80A7A0162D9035C9C2804">https://www.cambridge.org/core/journals/antiquity/article/seals-and-signs-tracing-the-origins-of-writing-in-ancient-southwest-asia/B3C2D400F3F80A7A0162D9035C9C2804</a></li>
+    <li id="winter">Irene J. Winter『Legitimation of Authority through Image and Legend: Seals Belonging to Officials in the Administrative Bureaucracy of the Ur III State』<br><a href="https://oi.uchicago.edu/sites/default/files/uploads/shared/docs/saoc46.pdf#page=82">https://oi.uchicago.edu/sites/default/files/uploads/shared/docs/saoc46.pdf#page=82</a></li>
+    <li id="puabi">Penn Museum『Cylinder Seal（B16728）』<br><a href="https://collections.penn.museum/collections/object/47880">https://collections.penn.museum/collections/object/47880</a></li>
+    <li id="queen">Penn Museum『Queen Puabi’s Headdress from the Royal Cemetery at Ur』<br><a href="https://collections.penn.museum/collections/highlights/neareast/puabi.php">https://collections.penn.museum/collections/highlights/neareast/puabi.php</a></li>
+    <li id="menil">The Menil Collection『Cylinder Seal Depicting a Presentation Scene』<br><a href="https://www.menil.org/collection/objects/7238-cylinder-seal-depicting-a-presentation-scene">https://www.menil.org/collection/objects/7238-cylinder-seal-depicting-a-presentation-scene</a></li>
+    <li id="lost">Piotr Steinkeller『Seal Practice in the Ur III Period』<br><a href="https://undena.com/EL-UP/Gibson_and_Biggs_1977_Seals_and_Sealing_-_BM_6.pdf#page=52">https://undena.com/EL-UP/Gibson_and_Biggs_1977_Seals_and_Sealing_-_BM_6.pdf#page=52</a></li>
+    <li id="neumann">Hans Neumann『Ur-Dumuzida and Ur-DUN: Reflections on the Relationship between State-initiated Foreign Trade and Private Economic Activity in Mesopotamia towards the End of the Third Millennium BC』<br><a href="https://archiv.ub.uni-heidelberg.de/propylaeumdok/680/1/Neumann_Ur_Dumuzida_and_Ur_DUN_1999.pdf#page=9">https://archiv.ub.uni-heidelberg.de/propylaeumdok/680/1/Neumann_Ur_Dumuzida_and_Ur_DUN_1999.pdf#page=9</a></li>
+    <li id="case">The Metropolitan Museum of Art『Cuneiform tablet case impressed with four cylinder seals in Anatolian and Old Assyrian style（66.245.16b）』<br><a href="https://www.metmuseum.org/art/collection/search/328902">https://www.metmuseum.org/art/collection/search/328902</a></li>
+    <li id="witness">The Metropolitan Museum of Art『The Art of the Ancient Near East: Cuneiform Tablet and Case with Seal Impressions』<br><a href="https://www.metmuseum.org/-/media/files/learn/for-educators/publications-for-educators/art-of-the-ancient-near-east.pdf#page=79">https://www.metmuseum.org/-/media/files/learn/for-educators/publications-for-educators/art-of-the-ancient-near-east.pdf#page=79</a></li>
+    <li id="iranseals">Encyclopaedia Iranica『Cylinder Seals』<br><a href="https://www.iranicaonline.org/articles/cylinder-seals/">https://www.iranicaonline.org/articles/cylinder-seals/</a></li>
+    <li id="persepolis">Encyclopaedia Iranica『Persepolis Administrative Archives i. Persepolis Fortification Archive』<br><a href="https://www.iranicaonline.org/articles/persepolis-admin-archive/persepolis-administrative-archives-i-persepolis-fortification-archive/">https://www.iranicaonline.org/articles/persepolis-admin-archive/persepolis-administrative-archives-i-persepolis-fortification-archive/</a></li>
+    <li id="naturalearth">Natural Earth『1:110m Physical Vectors（土地・湖、パブリックドメイン）』<br><a href="https://www.naturalearthdata.com/downloads/110m-physical-vectors/">https://www.naturalearthdata.com/downloads/110m-physical-vectors/</a></li>
+    <li id="rivers">Natural Earth『1:50m Rivers, Lake Centerlines（河川、パブリックドメイン）』<br><a href="https://www.naturalearthdata.com/downloads/50m-physical-vectors/50m-rivers-lake-centerlines/">https://www.naturalearthdata.com/downloads/50m-physical-vectors/50m-rivers-lake-centerlines/</a></li>
+    <li id="ahwar">UNESCO World Heritage Centre『Periodic Reporting: The Ahwar of Southern Iraq（ウルク・ウル）』<br><a href="https://whc.unesco.org/document/217952#page=1">https://whc.unesco.org/document/217952#page=1</a></li>
+    <li id="susa">UNESCO World Heritage Centre『Nominations to the World Heritage List（スサ）』<br><a href="https://whc.unesco.org/document/135702#page=51">https://whc.unesco.org/document/135702#page=51</a></li>
+    <li id="kanesh">Cuneiform Digital Library Initiative『Kanesh (mod. Kültepe) – Proveniences』<br><a href="https://cdli.earth/proveniences/291">https://cdli.earth/proveniences/291</a></li>
+    <li id="nuffar">Cuneiform Digital Library Initiative『Nippur (mod. Nuffar) – Proveniences』<br><a href="https://cdli.earth/proveniences/22">https://cdli.earth/proveniences/22</a></li>
+  </ol>
+  <nav aria-label="チャンネル目次"><a href="../../../quiet-archive/thing/">Quiet Archive「物」の目次へ</a></nav>
+</footer>
+</article>
+</main>
+</body>
+</html>
