@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>クーン『科学革命の構造』で読む、科学の考え方が置き換わる仕組み | Quiet Archive</title>
+<meta name="description" content="酸素の発見をたどりながら、通常科学を支える前提がどう変わり、科学者が新しい理論をどう選ぶのかをクーンの一冊で読む。">
+<style>
+  :root { color-scheme: light; background: #f8f5ed; color: #242822; }
+  body { margin: 0; font: 18px/1.95 "Hiragino Mincho ProN", "Yu Mincho", "Noto Serif CJK JP", serif; overflow-wrap: break-word; }
+  article { width: min(100% - 2.5rem, 45rem); margin: 0 auto; }
+  header { margin: clamp(2rem, 6vw, 4rem) 0 1.65rem; padding-bottom: 1.45rem; border-bottom: 1px solid #a39b8c; }
+  h1 { margin: .45rem 0 0; font-size: clamp(1.7rem, 5vw, 2.65rem); line-height: 1.4; }
+  h2 { margin: 2.25em 0 .7em; font-size: 1.3em; line-height: 1.55; }
+  p { margin: 0 0 1.2em; }
+  a, h2, time { color: #305442; }
+  a { text-underline-offset: .2em; }
+  time, figcaption, footer, .ref, .timeline dl { font-family: system-ui, sans-serif; }
+  time, figcaption, footer, .timeline dl { font-size: .875rem; line-height: 1.7; }
+  .ref { font-size: .69em; white-space: nowrap; vertical-align: .12em; }
+  figure { margin: 1.85rem auto 2.6rem; }
+  img { display: block; width: 100%; height: auto; }
+  .historical-image { max-width: 32rem; }
+  figcaption { margin-top: .65rem; color: #524b43; }
+  .timeline { padding: .85rem 1rem; border-block: 1px solid #c7bdac; background: #f1ece1; }
+  .timeline figcaption { margin-top: 0; color: #305442; font-weight: 700; }
+  .timeline dl { margin: .5rem 0 0; }
+  .timeline dl > div { display: grid; grid-template-columns: 7rem 1fr; gap: .65rem; padding: .35rem 0; border-top: 1px solid #d8cebf; }
+  .timeline dt { color: #305442; font-weight: 650; }
+  .timeline dd { margin: 0; }
+  footer { margin: 2.5rem 0; padding-top: .25rem; border-top: 1px solid #a39b8c; }
+  footer h2 { margin-top: 1.2em; }
+  footer ol { padding-inline-start: 1.5em; }
+  footer li { margin-bottom: .65em; }
+  footer nav { border-top: 1px solid #a39b8c; margin-top: 1.5rem; padding-top: 1rem; }
+  @media (max-width: 35rem) {
+    body { font-size: 1rem; }
+  }
+  .timeline h3 { margin: 1em 0 .25em; font: 650 .875rem/1.7 system-ui, sans-serif; color: #305442; }
+  .plates { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.2rem; align-items: start; margin: 1.85rem 0 2.6rem; }
+  .plates figure { margin: 0; }
+  .flow ol { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 1rem; list-style: none; padding: 0; margin: .75rem 0 0; font: .875rem/1.55 system-ui, sans-serif; }
+  .flow li { position: relative; background: #f8f5ed; border-top: 2px solid #a39b8c; padding: .6rem .45rem; text-align: center; }
+  .flow li + li::before { content: "→" / ""; position: absolute; left: -.95rem; top: .6rem; color: #305442; }
+  a:focus-visible { outline: 2px solid #305442; outline-offset: 4px; }
+  @media (max-width: 35rem) {
+    .plates, .flow ol { grid-template-columns: 1fr; }
+    .flow li + li::before { content: "↓" / ""; left: 50%; top: -1.22rem; transform: translateX(-50%); }
+  }
+  @media (max-width: 23rem) { .timeline dl > div { grid-template-columns: 1fr; gap: .1rem; } }
+</style></head>
+<body><main><article>
+<header>
+  <time datetime="2026-12-31">2026年12月31日</time>
+  <h1>クーン『科学革命の構造』で読む、科学の考え方が置き換わる仕組み</h1>
+</header>
+
+<p>1947年の夏、アメリカのハーヴァード大学で物理学を学んでいたトーマス・S・クーンが、授業の準備でアリストテレスの『自然学』を読んでいた。学長のジェイムズ・B・コナントに誘われて、文系の学生に科学の歴史を教える授業を手伝っていたころの話ね。ニュートン力学を習ってきたクーンには、アリストテレスの運動の説明が、どうにも初歩的な間違いだらけに見えた。あれだけいろんなことを考えた人が、物が動く話になると、どうしてこうも見当違いのことを書くんだろう。<a class="ref" href="#kuhn">[1]</a><a class="ref" href="#road">[5]</a></p>
+
+<p>ところが読み直していくと、そもそもアリストテレスが「運動」や「変化」で指していたものが、クーンが物理学で習ったものとは違っていた。その人が空間や物質をどう考えていたかまで含めて読むと、ばらばらに見えていた記述に筋が通る。そうすると、科学の歴史を、昔の人が間違えたところを後の人が少しずつ直してきた話として読むだけでは、分からないことが出てくる。間違いを数える前に、何を説明しようとしていたのかを確かめる必要があるからね。<a class="ref" href="#road">[5]</a></p>
+
+<p>クーンはそこから科学史へ進み、1957年に『コペルニクス革命』を出す。その翌年からスタンフォードの研究センターで社会科学者たちと交流するうちに、自然科学では研究者がかなりの部分で前提を共有していることにも注意が向いた。1962年、その二つの関心が『科学革命の構造』になる。シカゴ大学出版局から出た初版は、理論と観察がどう結びつくかを論理的に考えようとした、論理実証主義の企画『国際統一科学百科事典』の一冊だった。クーンがその中で考えたのは、科学者がふだん共有している前提が、どうやって置き換わるのかということだった。<a class="ref" href="#kuhn">[1]</a><a class="ref" href="#sep">[2]</a></p>
+
+<h2>同じ前提で研究を続ける</h2>
+
+<p>クーンが「通常科学」と呼ぶのは、同じ分野の研究者が、すでにうまくいった研究を手本にして仕事を続ける時期のこと。理論から出した予測と観察の値をもっと正確に合わせる。まだ扱っていない対象に理論を使ってみる。どう測れば値が安定するか、実験の手順を詰める。クーンはこれを「パズル解き」と呼んでいる。何を解くか、何をもって解けたと言うかが、ある程度決まった状態で、まだ答えの出ていない仕事をするという意味ね。毎回、法則の意味や実験のやり方から話し合う必要がないから、細かな差まで調べられる。<a class="ref" href="#kuhn">[1]</a></p>
+
+<p>その研究を支えるものを、初版では「パラダイム」と呼んだ。手本になった業績と、そこで使われた法則や理論、実験装置や応用の仕方まで含む言葉だった。ずいぶん広い。マーガレット・マスターマンは初版を調べて、少なくとも21通りの使い方があると指摘した。ただ彼女は、実際に問題を解いた手本に注目したところに、クーン独自の考えがあるとも言っている。クーン自身も指摘を受けて、1970年の第2版に加えた「後書き―1969年」で、言葉の使い方を整理した。<a class="ref" href="#kuhn">[1]</a><a class="ref" href="#criticism">[3]</a></p>
+
+<p>一つは「専門母体」。その分野の人たちが共有するもの全体のことだ。たとえば、力は質量と加速度を掛けたものだという数式。熱は粒子の運動だというような、現象が何から成り立つかについての考え。予測はどれだけ正確か、ほかの説明とつじつまが合うか、という評価の基準。それに「範例」、つまり実際に問題を解いた手本が入る。もう一つの意味は、その範例そのもの。クーンがとくに大事にしたのはこっちだった。<a class="ref" href="#kuhn">[1]</a></p>
+
+<p>振り子の問題を習うとき、式を覚えて終わりにはならない。動きのどこに注目して、何を測って、どんな条件で式を使うかは、実際に解いてみて分かる。別の問題に出会ったとき、前に解いた問題と何が同じで、どこに手を加えればいいかも、その練習で分かってくる。研究者が共有しているのは、口に出して言える決まりと、具体的な問題を扱うなかで身につけた判断の両方なんだ。<a class="ref" href="#kuhn">[1]</a></p>
+
+<h2>取り出した気体は何だったのか</h2>
+
+<p>予測を細かく立てられるようになると、予測と合わない結果にも気づく。クーンはそれを「変則事例」と呼んだ。最初に疑うのは、測り方に誤差がなかったか、計算に使った条件が合っていたか、といったことだ。理論を使い続ける理由は、それまでにその理論で解けた問題がいくつもあるから。カール・ポパーは、仮説に厳しい試験を課して、間違いを示せるかどうかを問うことを重く見た。前提そのものへの批判を控える研究者が当たり前になれば、科学が教条的になる、とクーンに異議を唱えたわけ。クーンの側からすると、科学史でよく見られるのは、合わない結果が出ても前提を使い続ける仕事のほうで、その仕事を通じてずれの正体も詳しく分かる。何を危険と見るかと、実際に精密な研究がどうできるか、その両方がここで問われている。<a class="ref" href="#kuhn">[1]</a><a class="ref" href="#criticism">[3]</a></p>
+
+<p>18世紀の化学の話に移ろう。当時のフロギストン説では、物が燃えると、その物に含まれていたフロギストンというものが外へ出ると考えた。ところが金属を燃やすと重くなる。何かが出ていくと考えて説明してきたところに、重さが増えるという結果がある。その一方で、1774年、ジョゼフ・プリーストリーが酸化水銀を熱して、ある気体を取り出した。彼はその気体を「脱フロギストン空気」、つまりフロギストンを取り除いた空気として理解した。何が得られたのかを、それまで実験を説明するのに使ってきた理論で考えたわけだ。<a class="ref" href="#kuhn">[1]</a></p>
+
+<p>ラヴォアジエは、金属が重くなることも考えに入れて、1777年までに燃焼を、燃える物が酸素と結びつく過程として捉え直した。何かが出ていくという説明から、空気のある成分が物と結びつくという説明へ移ると、重さが増えることにも説明がつく。取り出された気体は同じでも、何の一種なのか、燃焼にどう関わるのかが違う。「酸素を誰がいつ発見したのか」と聞かれると、気体を取り出した時点と、その気体が酸素として理解されるまでの過程を区別したくなる。クーンが第6章で見ているのは、この二つがそろって初めて、何が発見されたのかが言えるということなんだ。<a class="ref" href="#kuhn">[1]</a></p>
+
+<div class="plates">
+  <figure>
+    <img src="priestley-pneumatic-trough-1775.jpg" width="1063" height="875" alt="水を張った槽と、気体を集めるガラス容器などの実験装置">
+    <figcaption>プリーストリー『各種の空気に関する実験と観察』（1775年）の気体実験装置。<a href="https://commons.wikimedia.org/wiki/File:Priestley_Joseph_pneumatic_trough.jpg">Wikimedia Commons</a>／Public domain</figcaption>
+  </figure>
+  <figure>
+    <img src="lavoisier-gasometer-1789.jpg" width="1554" height="1374" alt="容器や管、目盛りを備えた大型ガス計の図版">
+    <figcaption>ラヴォアジエ『化学原論』（1789年）第8図版の大型ガス計。<a href="https://commons.wikimedia.org/wiki/File:A.L._Lavoisier,_Traite_elementaire_de_chimie_Wellcome_L0031292.jpg">Wikimedia Commons</a>／Wellcome Collection / <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>（メタデータを除去）</figcaption>
+  </figure>
+</div>
+
+<p>同じ章には、1895年のレントゲンの話も出てくる。陰極線管を使った実験の最中に、離れた場所に置いてあった蛍光板が光った。そこで光ると予想していなかったから、調べるべき結果だと分かる。それから数週間かけて調べ、何が起きていたのかを、新しい放射線の働きとして捉えた。最初に光を見たことと、何によって光ったかが分かったことには、やっぱり時間差がある。ただ、こういう発見のたびに分野全体が危機に入るわけじゃない。クーンは、予想外の現象が見つかる話と、研究の前提への信頼が揺らぐ話を、続く章で分けて考えている。<a class="ref" href="#kuhn">[1]</a></p>
+
+<h2>解き方を直すところから、前提を問い直すところへ</h2>
+
+<p>クーンの言う「危機」は、重要な食い違いが解消できず、いまのやり方で研究を続ければいずれ解ける、という信頼が揺らぐ時期だ。天文学なら、地球を中心に置いたプトレマイオスの体系で惑星の動きを説明するために、円の上に重ねた小さな円、つまり周転円の扱いが複雑になり、暦のずれも問題になった。そういうとき、ふだんは研究の前提に置かれていたことが議論の対象になって、違う理論が候補に上がる。食い違いが出たところから、旧来の前提を置き換えるところまでの間には、従来のやり方でどこまで解けるか、新しいやり方で何が解けるかを試す時間がある。<a class="ref" href="#kuhn">[1]</a></p>
+
+<figure class="historical-image">
+  <img src="copernicus-heliocentrism-1543.jpg" width="3070" height="2630" alt="太陽を中心に置き、地球を含む惑星の軌道を同心円で示した図">
+  <figcaption>コペルニクス『天球の回転について』（1543年）の地動説図。<a href="https://commons.wikimedia.org/wiki/File:Copernican_heliocentrism_diagram-2.jpg">Wikimedia Commons</a>／Public domain</figcaption>
+</figure>
+
+<p>新しいやり方が共同体に定着して、どんな問題をどう解くかまで変わる。そこまでをクーンは「科学革命」と呼ぶ。第10章に出てくる振り子の話が分かりやすい。ひもでつった重りが揺れている。アリストテレスの考え方を取る人には、重りが自然に落ちようとして、ひもに妨げられている運動だ。ガリレオが調べたのは、周期をもって繰り返す運動だった。何を観察しているかの答えが変わると、記録しておくべき特徴も、次に調べたいことも変わる。振り子が繰り返し揺れるなら、その周期がどうなるかが研究の問題になる。革命のあとにも、そうやって新しい前提で細かい問題を解く時期が始まる。<a class="ref" href="#kuhn">[1]</a></p>
+
+<figure class="timeline flow">
+  <figcaption>クーンが描いた科学革命の過程</figcaption>
+  <ol>
+    <li>通常科学</li>
+    <li>変則事例の蓄積</li>
+    <li>危機</li>
+    <li>科学革命</li>
+    <li>新しい通常科学</li>
+  </ol>
+</figure>
+
+<h2>何を根拠に新しい理論を選ぶのか</h2>
+
+<p>ここで「共約不可能性」という言葉が出てくる。対立する理論のどちらが優れているかを、両方に中立な一つの尺度で決められない、という話だ。まず、どの問題を重く見て、どんな答えなら解決と認めるかが違う。それから同じ言葉でも、理論の中での意味が違う。ニュートン力学と相対性理論にはどちらにも「質量」があるけど、質量を保存される量として扱うのと、エネルギーとの関係の中で扱うのとでは、同じ語をそのまま当てはめられない。観察でも、振り子のように何を一つの現象として調べるかが違う。この三つが重なると、実験結果を示せば全員が同じ結論に達する、とはいかない。だからクーンの説明では、研究者どうしの説得や世代交代にも役割がある。<a class="ref" href="#kuhn">[1]</a></p>
+
+<p>イムレ・ラカトシュは、理論を選ぶ論理的な基準がなくなったら、集団の雰囲気で考えを変えることと何が違うのか、と批判した。ポール・ファイヤアーベントやダドリー・シェイピアらも、新旧の理論の隔たりをどこまで強く考えるのかをめぐって議論した。クーンはあとで、研究者が理論を選ぶときに共有している基準を五つ挙げている。予測の精度、説明の整合性、扱える範囲、説明の単純さ、それから新しい研究を生み出せるかどうかという生産性だ。どの基準を重く見るかは人によって違う。予測の精度を重く見る人と、今後扱える問題の広さを重く見る人なら、同じ結果を読んでも選択が分かれうる。その違いは、何を根拠に選んだかを互いに話して検討できる、というのがクーンの応答だった。<a class="ref" href="#criticism">[3]</a><a class="ref" href="#tension">[4]</a></p>
+
+<p>後年のクーンは、共約不可能性の話を、主に言葉と分類の問題に絞っていく。フロギストン説で「空気」の一種だったものを、酸素という元素として扱うなら、語を一つ置き換えるだけでは足りない。言葉と一緒に、何を同じ種類に数えるのかも変わっているからね。相手の考え方を理解するには、相手が使う言葉どうしの関係まで学ぶ必要がある。この話は、若いクーンがアリストテレスを読み始めたときの困り方にもつながっている。<a class="ref" href="#road">[5]</a></p>
+
+<p>新しい理論が定着すると、教科書はその理論が使えるように書き直される。振り子なら、いま教える法則でどう解くかが載る。酸素なら、燃焼をどう説明するかが載る。研究の手本を伝えるという目的からすれば、それでいい。一方で、以前の研究者がどんな問題を解こうとしていたかや、理論を選ぶ理由が人によって違ったことは、教科書から見えにくくなる。知識は、前提を共有できる時期には実際に積み上がる。クーンが本の最後まで考えているのは、その積み上がった成果だけをたどると、途中で何を問題とし、何を答えとしたかが変わったことまで、見落としてしまうということなんだ。<a class="ref" href="#kuhn">[1]</a></p>
+
+<figure class="timeline">
+  <figcaption>年表</figcaption>
+  <h3>クーンの生涯</h3>
+  <dl>
+    <div><dt>1922年</dt><dd>オハイオ州シンシナティに生まれる。</dd></div>
+    <div><dt>1947年</dt><dd>ハーヴァード大学でコナントの授業を手伝い、アリストテレス『自然学』を読む。</dd></div>
+    <div><dt>1949年</dt><dd>ハーヴァード大学で理論物理学の博士号を取得。</dd></div>
+    <div><dt>1957年</dt><dd>『コペルニクス革命』刊行。</dd></div>
+    <div><dt>1958〜59年</dt><dd>スタンフォードの行動科学高等研究センターで社会科学者と交流。</dd></div>
+    <div><dt>1965年</dt><dd>ロンドンの国際コロキウムでポパーらと討論。</dd></div>
+    <div><dt>1996年</dt><dd>マサチューセッツ州ケンブリッジで死去。</dd></div>
+  </dl>
+  <h3>『科学革命の構造』の刊行・改版と邦訳</h3>
+  <dl>
+    <div><dt>1962年</dt><dd>シカゴ大学出版局から初版刊行。</dd></div>
+    <div><dt>1970年</dt><dd>「後書き―1969年」を加えた第2版刊行。</dd></div>
+    <div><dt>1971年</dt><dd>中山茂による邦訳刊行。</dd></div>
+    <div><dt>1996年</dt><dd>索引を加えた第3版刊行。</dd></div>
+    <div><dt>2012年</dt><dd>イアン・ハッキングの序説を加えた50周年記念第4版刊行。</dd></div>
+    <div><dt>2023年</dt><dd>青木薫による邦訳新版刊行。</dd></div>
+  </dl>
+  <h3>本書が扱った科学史の事例</h3>
+  <dl>
+    <div><dt>1543年</dt><dd>コペルニクス『天球の回転について』刊行。</dd></div>
+    <div><dt>17世紀前半</dt><dd>ガリレオが振り子と落下運動を分析。</dd></div>
+    <div><dt>1687年</dt><dd>ニュートン『プリンキピア』刊行。</dd></div>
+    <div><dt>1774年</dt><dd>プリーストリーが酸化水銀から酸素を取り出す。</dd></div>
+    <div><dt>1777〜89年</dt><dd>ラヴォアジエが酸素による燃焼理論を確立し、『化学原論』を刊行。</dd></div>
+    <div><dt>1895年</dt><dd>レントゲンが陰極線管の実験中に予想外の蛍光に気づき、X線を発見。</dd></div>
+    <div><dt>1905・1915年</dt><dd>アインシュタインが特殊相対性理論、一般相対性理論を発表。</dd></div>
+  </dl>
+</figure>
+
+<footer>
+  <h2>本と出典</h2>
+  <ol>
+    <li id="kuhn">Thomas S. Kuhn, <cite>The Structure of Scientific Revolutions</cite>（University of Chicago Press、1962年初版、1970年第2版）。序文、全13章、「後書き―1969年」。<a href="https://press.uchicago.edu/ucp/books/book/chicago/S/bo13179781.html">原著50周年記念版</a>／<a href="https://www.msz.co.jp/book/detail/01667/">中山茂訳</a>／<a href="https://www.msz.co.jp/book/detail/09612/">青木薫訳の新版</a></li>
+    <li id="sep">Alexander Bird, “Thomas Kuhn,” <cite>Stanford Encyclopedia of Philosophy</cite>。<a href="https://plato.stanford.edu/entries/thomas-kuhn/">略歴と著作・議論の解説</a></li>
+    <li id="criticism">Imre Lakatos and Alan Musgrave (eds.), <cite>Criticism and the Growth of Knowledge</cite>（Cambridge University Press、1970年）。マスターマン、ポパー、ラカトシュらの論文とクーンの応答。<a href="https://www.cambridge.org/core/books/criticism-and-the-growth-of-knowledge/74C4E5A7D52C5D11F65849CCD0710012">版元</a></li>
+    <li id="tension">Thomas S. Kuhn, “Objectivity, Value Judgment, and Theory Choice,” <cite>The Essential Tension</cite>（University of Chicago Press、1977年）。<a href="https://press.uchicago.edu/ucp/books/book/chicago/E/bo5970650.html">版元</a></li>
+    <li id="road">Thomas S. Kuhn, <cite>The Road Since Structure</cite>（University of Chicago Press、2000年）。「What Are Scientific Revolutions?」および共約不可能性を扱う後期の論文。<a href="https://press.uchicago.edu/ucp/books/book/chicago/R/bo3639271.html">版元</a></li>
+  </ol>
+  <nav aria-label="目次"><a href="https://eisukekabe.github.io/quiet-archive/book/">本チャンネルの目次</a></nav>
+</footer>
+</article></main></body></html>
