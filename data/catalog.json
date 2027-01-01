@@ -485,5 +485,12 @@
     "path": "content/quiet-archive/thing-13-tally-stick/index.html",
     "title": "物 第13回『タリー棒――中世イングランドで木を割って支払いを記録する』",
     "date": "2027-01-01"
+  },
+  {
+    "path": "content/materials/world-history/12-song-northern-peoples/index.html",
+    "title": "No.12「宋代の社会変革と北方民族（遼・金・西夏）」",
+    "date": "2027-01-01",
+    "description": "宋代の社会変革と北方民族を扱う教材。",
+    "worksheet": "content/materials/world-history/12-song-northern-peoples/worksheet.pdf"
   }
 ]
