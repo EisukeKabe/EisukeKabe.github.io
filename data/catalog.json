@@ -492,5 +492,10 @@
     "date": "2027-01-01",
     "description": "宋代の社会変革と北方民族を扱う教材。",
     "worksheet": "content/materials/world-history/12-song-northern-peoples/worksheet.pdf"
+  },
+  {
+    "path": "content/quiet-archive/event-13-titanic-1912/index.html",
+    "title": "事件 第13回『1912年4月14日夜、タイタニックの沈没――氷山衝突から2時間40分、救命ボートと救助まで』",
+    "date": "2027-01-01"
   }
 ]
