@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>タリー棒――中世イングランドで木を割って支払いを記録する</title>
+<style>
+:root { color-scheme:light; background:#f8f5ed; color:#292923; }
+* { box-sizing:border-box; }
+body { margin:0; font:18px/1.95 "Hiragino Mincho ProN","Yu Mincho","Noto Serif CJK JP",serif; overflow-wrap:break-word; }
+article { width:min(100% - 2.5rem,45rem); margin:0 auto; }
+header { margin:clamp(2rem,6vw,4rem) 0 1.65rem; padding-bottom:1.45rem; border-bottom:1px solid #a39b8c; }
+h1 { margin:.45rem 0 0; font-size:clamp(1.7rem,5vw,2.65rem); line-height:1.4; text-wrap:balance; }
+h2 { margin:2.25em 0 .7em; font-size:1.3em; line-height:1.55; }
+p { margin:0 0 1.2em; }
+a,h2,time { color:#754126; }
+a { text-underline-offset:.2em; }
+a:focus-visible { outline:2px solid #754126; outline-offset:4px; }
+time,figcaption,footer,.ref { font-family:system-ui,sans-serif; }
+time,figcaption,footer { font-size:.875rem; line-height:1.75; }
+.ref { font-size:.69em; white-space:nowrap; vertical-align:.12em; margin-left:.12em; }
+figure { margin:1.85rem auto 2.6rem; }
+img { display:block; max-width:100%; width:100%; height:auto; }
+.photo { max-width:38rem; }
+figcaption { margin-top:.65rem; color:#554b40; }
+.diagram { padding:1rem; border-block:1px solid #c7bdac; background:#f1ece1; }
+.figure-title { font-weight:700; margin-top:0; }
+footer { margin:2.5rem 0; padding-top:.25rem; border-top:1px solid #a39b8c; }
+footer h2 { margin-top:1.2em; }
+footer ol { padding-inline-start:1.6em; }
+footer li { margin-bottom:.8em; }
+footer nav { border-top:1px solid #a39b8c; margin-top:1.5rem; padding-top:1rem; }
+.photo { max-width:35rem; }
+.plate { max-width:none; }
+footer a { overflow-wrap:anywhere; }
+.figure-title { font:700 1rem/1.55 system-ui,sans-serif; margin:0 0 .65rem; text-align:left; }
+.diagram table,.timeline,.split-steps { font:.9rem/1.6 system-ui,sans-serif; }
+.diagram table { width:100%; border-collapse:collapse; }
+.diagram th,.diagram td { padding:.4rem .55rem; border-top:1px solid #d8cebf; text-align:left; }
+.diagram th { color:#754126; }
+.timeline { display:grid; grid-template-columns:minmax(8.75rem,27%) 1fr; margin:0; }
+.timeline dt,.timeline dd { margin:0; padding:.4rem 0; border-top:1px solid #d8cebf; }
+.timeline dt { padding-right:.65rem; color:#754126; font-weight:700; }
+.split-steps { display:grid; grid-template-columns:repeat(3,1fr); gap:1.2rem; list-style:none; margin:0; padding:0; }
+.split-steps li { min-width:0; }
+.stick { position:relative; display:block; height:2.75rem; max-width:11rem; margin:0 0 .5rem; }
+.stick span { position:absolute; inset:0; }
+.stock {
+  background:#886443;
+  clip-path:polygon(0 25%,42% 25%,46% 36%,50% 25%,67% 25%,70% 33%,73% 25%,100% 25%,100% 50%,83% 54%,73% 48%,61% 55%,47% 49%,33% 55%,23% 49%,18% 70%,0 70%);
+}
+.foil {
+  background:#be955f;
+  clip-path:polygon(18% 70%,23% 49%,33% 55%,47% 49%,61% 55%,73% 48%,83% 54%,100% 50%,100% 70%,73% 70%,70% 62%,67% 70%,50% 70%,46% 59%,42% 70%);
+}
+.opened .stock { transform:translateY(-.35rem); }
+.opened .foil { transform:translateY(.35rem); }
+.checked { border-bottom:1px solid #c7bdac; }
+@media (max-width:35rem) {
+  body { font-size:1rem; }
+  .timeline { grid-template-columns:minmax(6.75rem,38%) 1fr; }
+  .split-steps { grid-template-columns:1fr; gap:.7rem; }
+  .split-steps li { display:grid; grid-template-columns:38% 1fr; gap:.65rem; align-items:center; }
+  .stick { margin:0; }
+}
+</style>
+</head>
+<body>
+<main>
+<article>
+<header>
+  <time datetime="2027-01-01">2027-01-01</time>
+  <h1>タリー棒――中世イングランドで木を割って支払いを記録する</h1>
+</header>
+<p class="prose">12世紀後半、イングランドの財務府では、地方から納められた税の金額を木の棒に刻んでいた。財務府というのは、王に入る金と王が出す金を扱う役所だね。地方で税や罰金などを集める州長官が金を納めると、財務府は棒を縦に割って、長い方を州長官に渡す。短い方は役所に残す。あとで州長官が収支を説明しに来たとき、役人はしまっておいた片を出して、持ってきた片と合わせる。この木の棒がタリー棒、日本語でいう割符だ。<a class="ref" href="#source-1" aria-label="出典1">[1]</a><a class="ref" href="#source-2" aria-label="出典2">[2]</a></p>
+<figure class="photo">
+  <img src="thing-13-tally-stick-medieval.jpg" width="1000" height="557" alt="木のタリー棒が上下に並び、端の穴、側面の文字、縁の刻みが見える。" decoding="async">
+  <figcaption>中世のタリー棒。穴と刻み、側面の書き付けが残る。写真は <a href="https://commons.wikimedia.org/wiki/File:Medieval_tally_sticks.jpg">Winchester City Council Museums（Wikimedia Commons）</a>、<a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a>。画像の付加情報を除去。</figcaption>
+</figure>
+<h2>木を選んで、金額を刻む</h2>
+<p class="prose">木はよく乾かしたハシバミやヤナギが使われた。縦に割りやすい木だ。断面が四角になるように削っておくと、刻む面と文字を書く面を取れる。現存する棒には節があったり、もとの枝の曲がりが残っていたり、片側に皮がついていたりするものもある。形を整える仕事には、文字を書けて、刻みを読めて、狙った位置で割れれば足りるところがあったんだね。<a class="ref" href="#source-2" aria-label="出典2">[2]</a><a class="ref" href="#source-3" aria-label="出典3">[3]</a></p>
+<p class="prose">財務府で働いていたリチャード・フィッツニゲルが1180年ごろに書いた『財務府対話篇』には、普通のタリーの長さは、人差し指の先から伸ばした親指の先までだとある。端には錐で穴をあける。ひもや棒に通してまとめておくことができた。これは12世紀の手引きにある寸法で、後世のタリーまで同じ長さだったわけじゃない。旧公文書館の資料を調べた会計史家は、14世紀の長い方の片に、長さが5インチ、約13センチほどの細いものを挙げている。同じ所蔵資料でも、18世紀には2フィートから5フィート、約60センチから1.5メートルのものがある。幅のある刻みを何個も入れるなら、それだけ木の長さが要る。<a class="ref" href="#source-1" aria-label="出典1">[1]</a><a class="ref" href="#source-2" aria-label="出典2">[2]</a></p>
+<p class="prose">金額を読むときは、まず刻みの幅を見る。深く見えるから高い、と目分量で読むんじゃなくて、どの幅の刻みがいくつあるかを数える。フィッツニゲルの手引きでは、千ポンドは手のひらの厚さ、百ポンドは親指の厚さ。二十ポンドには、英訳で耳の厚さとされる幅を取る。一ポンドはふくらんだ大麦の一粒ほどで、一シリングはそれより細い溝だ。一ペニーは木を削り取らず、刃で筋だけを入れる。大きい額を表に、ペンスのような小さい単位を裏に置く決まりも書いてある。一ポンドは二十シリング、一シリングは十二ペンス。刻みの種類と数を読んで、金額に戻すんだ。<a class="ref" href="#source-1" aria-label="出典1">[1]</a></p>
+<figure class="diagram">
+  <table>
+    <caption class="figure-title">刻み目一つで表す金額</caption>
+    <thead><tr><th scope="col">金額</th><th scope="col">刻むときの目安</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">1,000ポンド</th><td>手のひらの厚さ</td></tr>
+      <tr><th scope="row">100ポンド</th><td>親指の厚さ</td></tr>
+      <tr><th scope="row">20ポンド</th><td>耳の厚さ</td></tr>
+      <tr><th scope="row">1ポンド</th><td>ふくらんだ大麦一粒ほど</td></tr>
+      <tr><th scope="row">1シリング</th><td>大麦一粒より細い溝</td></tr>
+      <tr><th scope="row">1ペニー</th><td>木を削り取らない切れ目</td></tr>
+    </tbody>
+  </table>
+  <figcaption>12世紀後半の『財務府対話篇』の英訳に基づく。<a class="ref" href="#source-1" aria-label="出典1">[1]</a></figcaption>
+</figure>
+<p class="prose">棒には文字も入る。後世の財務府の作業を記した資料では、向かい合う面に、誰から、何の金を受け取ったかをラテン語で書いた。ほかの面には受け取った日や王の治世で何年目かも入れた。刻みで額が読めても、その額がどの支払いに当たるかは文字を見ないと分からないからね。1739年に国王への貸付を受け取った棒の図版が残っていて、百ポンドを二つ表す刻みが日付のある側に見える。小さい刻みは反対側だ。二つの百ポンドの刻みに残りの刻みを足して読むと、236ポンド4シリング3ペンス半になる。貸し付けた人の名前まで残っているから、額の合う別の棒があっても、どの貸付を記録しているかを確かめられる。別の時代の棒を読むときは、小さい単位の刻み方まで12世紀の手引きと同じだと決めず、その棒と同じ時代の記録を見た方がいい。<a class="ref" href="#source-1" aria-label="出典1">[1]</a><a class="ref" href="#source-2" aria-label="出典2">[2]</a><a class="ref" href="#source-3" aria-label="出典3">[3]</a><a class="ref" href="#source-4" aria-label="出典4">[4]</a></p>
+<figure class="photo plate">
+  <img src="thing-13-tally-stick-diagram.jpg" width="1427" height="208" alt="1739年のタリー棒の図で、上の縁に大きな刻み、下の縁に小さな刻みが並び、側面の文字が描き写されている。" decoding="async">
+  <figcaption>1739年10月25日、国王への貸付金236ポンド4シリング3ペンス半を受領したタリー棒。<a href="https://commons.wikimedia.org/wiki/File:EB1911_Tally_-_tally_stick_(diagram).jpg">『ブリタニカ百科事典』第11版「Tally」図2（1911年）</a>、パブリックドメイン。</figcaption>
+</figure>
+<h2>割った二片を、別々に持つ</h2>
+<p class="prose">後世の作業記録には、どう割ったかも出てくる。刻みと文字を入れた棒を頑丈な台に置く。端から少し入ったところに厚い刃を斜めに当て、木槌で打ち込んで厚みの半分まで切る。そこで棒を返し、その切れ目から先を、刻みの入った面を通るように木の繊維に沿って割る。一方には、割らずに残した端がつく。そっちが長い片、ストック。もう一方が短い控え、フォイルだ。分ける前に刻んであるから、一つの刻みが両方の片に残る。<a class="ref" href="#source-2" aria-label="出典2">[2]</a><a class="ref" href="#source-3" aria-label="出典3">[3]</a></p>
+<figure class="diagram">
+  <p class="figure-title">一つの刻みを両方の片に残す</p>
+  <ol class="split-steps">
+    <li>
+      <span class="stick joined" aria-hidden="true"><span class="stock"></span><span class="foil"></span></span>
+      <span>刻んだ棒を、端を残して縦に割る。</span>
+    </li>
+    <li>
+      <span class="stick opened" aria-hidden="true"><span class="stock"></span><span class="foil"></span></span>
+      <span>長いストックと短いフォイルを別々に持つ。</span>
+    </li>
+    <li>
+      <span class="stick joined checked" aria-hidden="true"><span class="stock"></span><span class="foil"></span></span>
+      <span>合わせて割れ目と刻みの位置を確かめる。</span>
+    </li>
+  </ol>
+  <figcaption>割り方と照合の模式図。上がストック、下がフォイル。<a class="ref" href="#source-2" aria-label="出典2">[2]</a><a class="ref" href="#source-3" aria-label="出典3">[3]</a><a class="ref" href="#source-5" aria-label="出典5">[5]</a></figcaption>
+</figure>
+<p class="prose">州長官がもらうのは、納めた側の証拠になるストックだ。『財務府対話篇』には、復活祭の時期にいったん合わせてから長い片を州長官に返し、秋の聖ミカエル祭の時期にもう一度持ってこさせる手順が出てくる。春に納めた金を秋にも払うという話じゃない。春の受け取りを決算に入れ、巻物の帳簿に書き移して、それだけの額を州長官がもう負わなくていいと確定する。そこで長い片も役所に引き渡す。棒を手元に持つことと、帳簿の上で支払いが済んだことには、時間のずれがあったわけだ。<a class="ref" href="#source-1" aria-label="出典1">[1]</a></p>
+<p class="prose">英国議会の所蔵品には1293年の秋の決算期のものがあって、ランカシャーの罰金1ポンド11シリングを受け取った記録だと分かっている。地方から納まる金には、税のほか、こういう罰金もあった。どの地方で、いつ、どういう理由で生じた金かを残しておくから、あとで州長官の勘定に入れられるんだ。<a class="ref" href="#source-1" aria-label="出典1">[1]</a><a class="ref" href="#source-12" aria-label="出典12">[12]</a></p>
+<p class="prose">片方に刻みを足すと、合わせたときにそこで段ができる。別の木で片方を作っても、刻みの位置や深さに加えて、もとの木が割れた面の細かな凹凸まで合わせるのは難しい。書き入れた取引の内容も照らし合わせられる。ただ、ぴたりと合って分かるのは、二片が同じ棒からできていて、刻みが合うというところまでだ。最初から間違った額を刻めば、両方にその額が残る。どの支払いの記録なのか、帳簿ではもう差し引いた額なのかは、木を合わせるだけじゃ決まらない。作るときの確認と、持ち帰ってからの保管と、最後に帳簿に載せる仕事が要った。<a class="ref" href="#source-1" aria-label="出典1">[1]</a><a class="ref" href="#source-2" aria-label="出典2">[2]</a><a class="ref" href="#source-5" aria-label="出典5">[5]</a></p>
+<p class="prose">役所の外でも、二人のあいだで数を残すのに使えた。修道院の土地を借りている人から地代を集めた管理人が刻んだストックが残っている。払った人はそれを示して、修道院長に支払いを認めてもらえた。商人の掛け取引でも使う。品物を渡した日に全額を受け取らず、あとで払ってもらう取引だ。二片を合わせて刻みを足せば、今回の分は両方に入る。ただ、私的なタリーの短い書き付けや刻みだけでは、それが代金なのか品物の数なのか、当事者を離れると分からないこともある。裁判では相手の印があることで証拠としての重みが増した例もある。誰のどんな約束だったかを示すには、木のほかに印や証言も意味を持ったんだ。<a class="ref" href="#source-2" aria-label="出典2">[2]</a></p>
+<h2>受け取った棒を、次の支払いに渡す</h2>
+<p class="prose">財務府の棒に戻ろう。国王に金を貸した人にとって、金を渡したときのタリーは貸付の証拠になる。イングランド銀行博物館には、銀行が1694年に政府に行った初期の融資の一つを記録したハシバミのタリーが残っている。ここで記録しているのは、政府が金を受け取ったということだ。<a class="ref" href="#source-6" aria-label="出典6">[6]</a></p>
+<p class="prose">これとは使い方が少し違う「割当タリー」もあった。王に金を受け取る権利のある人へ、財務府が特定の税収から払うよう手配する。そのとき渡す棒だ。受け取った人は、棒が指定する徴税官のところへ行って金を受け取る。払った徴税官は今度はその棒を持って、集めた金のうちこれだけは王の指示で支払いに回した、と財務府で示せる。徴税官と受取人が近くにいれば、現金をいったんロンドンに運んで、また送り返す手間が省ける。受取人が離れた土地まで出向く場合は、取り立ての手間を負うのはその人の方だ。行っても、指定された税収がまだ入っていなければ待たされる。<a class="ref" href="#source-2" aria-label="出典2">[2]</a></p>
+<p class="prose">地方の役人から直接タリーが出ることもあった。カーライルの城で王のための工事をしたとき、司教は釘を掛けで買い、納入した人たちにストックを渡した。司教が財務府に出した会計の巻物には、支出を裏付ける短い控えが糸で留めてあった。釘を渡した側と工事を取り仕切った側、それぞれの手に残った木が、あとから支払いを確かめる材料になった。<a class="ref" href="#source-2" aria-label="出典2">[2]</a></p>
+<p class="prose">財務府の帳簿にも手間が増えた。割当タリーを出すとき、役人は帳簿に受け取りと支払いの両方を記した。役所の窓口でそのぶんの金が出入りしたわけじゃない。税を集める人の側で支払いが済んで棒が戻ってくるまでのあいだ、実際に受け取った金と、帳簿の上で受け取った扱いにした金を追う必要があった。木の片が合うかどうかと、どこで金が動いたかを確かめるのは別の仕事だったんだ。<a class="ref" href="#source-2" aria-label="出典2">[2]</a></p>
+<p class="prose">しかも、最初の受取人が徴税官に持っていくとは限らない。受け取る権利ごと別の人への支払いに回すことも、額面より安く譲って先に現金を手にすることもあった。どこまで貨幣と呼べるかは、こういう受け渡しをどれだけ重く見るかで変わる。会計史のウィリアム・バクスターは、次の支払いに使われた割当タリーに、硬貨の不足を補う働きを見た。クリスティン・デザンも、税に充てられ、人に渡せるという性質から、貨幣として流通した可能性を論じている。イングランド銀行博物館の解説では、タリーを債権の記録と呼び、ときにはその債権が人から人に渡ったと説明している。譲渡があったと分かっても、どんな相手まで、どれだけの頻度で受け取ったかはなかなか追えない。徴税官に持ち込んだときに払ってもらえる見込みは、どの税収に割り当てられたかで変わる。額面が同じ二本でも、受け取る側が同じ値をつけるとは限らなかった。<a class="ref" href="#source-2" aria-label="出典2">[2]</a><a class="ref" href="#source-5" aria-label="出典5">[5]</a><a class="ref" href="#source-7" aria-label="出典7">[7]</a></p>
+<h2>木の領収書が紙に替わる</h2>
+<p class="prose">1783年、議会は財務府の受け取りの仕事を改める法律を通した。手数料などで役人に払う方式には費用がかかり、役職の一部を廃止することになった。その中に、控えを預かる職務に関わる財務府侍従と、棒を刻む係の役職も入っていた。ただし法律は、侍従の職が死亡や辞任などで空くまで、木の領収記録を使い続けるつくりだった。新しい紙の領収書には切り込みを入れ、役所の控えと合わせて調べる。そのうえで帳簿の記載とも照らすよう定めた。媒体を替えても、受け取った側と役所の記録をつき合わせる仕事は続いた。<a class="ref" href="#source-1" aria-label="出典1">[1]</a><a class="ref" href="#source-8" aria-label="出典8">[8]</a><a class="ref" href="#source-9" aria-label="出典9">[9]</a></p>
+<p class="prose">木のタリーの使用が終わるのは、法律が通ってから43年後の1826年10月だ。だからイングランド銀行博物館にある1824年のタリーは、廃止が決まってからも作られていた時期のものになる。金額は六千ポンド。長いストックと短いフォイルが揃っていて、ラテン語の文字も読める。中世の実物も残っている。サイエンス・ミュージアム・グループの1440年ごろの一群は、短い控えを伴わないストックだ。そちらはかつて人に渡された側の片を見ている、ということになる。<a class="ref" href="#source-9" aria-label="出典9">[9]</a><a class="ref" href="#source-10" aria-label="出典10">[10]</a><a class="ref" href="#source-11" aria-label="出典11">[11]</a></p>
+<h2>残った棒を暖房炉に入れた日</h2>
+<p class="prose">財務府では以前から古いタリーを処分していた。使わなくなってからも、ウェストミンスター宮殿には荷車およそ二台分の棒が残っていた。1834年10月16日、宮殿の建物を管理する役人の指示で、作業員が上院の地下にある二基の暖房炉でその棒を燃やした。棒を燃やし続けた炉から上へ熱が伝わって、上院の床下の煙道で火がくすぶった。午後、上院を見学していた人たちは、床が妙に熱く、煙が上がってくることに気づく。夕方までに炉の火は落とされたが、床下から火が広がり、上院も下院も、旧宮殿の大部分も焼けた。ウェストミンスター・ホールは消火活動と風向きの変化もあって残った。<a class="ref" href="#source-12" aria-label="出典12">[12]</a><a class="ref" href="#source-13" aria-label="出典13">[13]</a><a class="ref" href="#source-16" aria-label="出典16">[16]</a></p>
+<figure class="photo">
+  <img src="thing-13-tally-stick-turner.jpg" width="1600" height="1188" alt="テムズ川の向こうの議事堂から炎が上がり、手前の水面に光が映っている。" decoding="async">
+  <figcaption>J. M. W. ターナー《上院・下院の火災、1834年10月16日》（1835年）。クリーブランド美術館（1942.647、Bequest of John L. Severance）、<a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a>。<a class="ref" href="#source-14" aria-label="出典14">[14]</a></figcaption>
+</figure>
+<p class="prose">博物館で片方だけのタリーを見ると、刻みも文字もそこにある。でも、その場で割れ目を合わせる相手はもういない。二片が揃った1824年の棒なら、どこまで割って、どこを持ち手として残したかまで見える。当時、合わせるのに必要な片は、金を渡した人と受け取った役所が別々に持っていた。納めた人は役所に残した記録と、役所は相手が持ち帰った記録と突き合わせて、同じ取引を指していることを確かめた。その仕事が、残った木の形から分かるんだ。<a class="ref" href="#source-1" aria-label="出典1">[1]</a><a class="ref" href="#source-5" aria-label="出典5">[5]</a><a class="ref" href="#source-10" aria-label="出典10">[10]</a><a class="ref" href="#source-11" aria-label="出典11">[11]</a></p>
+<figure class="diagram">
+  <p class="figure-title">財務府のタリー棒の年表</p>
+  <dl class="timeline">
+    <dt>1180年ごろ</dt><dd>『財務府対話篇』に寸法、刻み方、決算の手順が記される。</dd>
+    <dt>1694年</dt><dd>イングランド銀行による政府向けの初期融資をタリー棒に記録。</dd>
+    <dt>1783年</dt><dd>木の受け取り記録を紙の領収書に替えると法で定める。</dd>
+    <dt>1826年10月</dt><dd>財務府での使用が終わる。</dd>
+    <dt>1834年10月16日</dt><dd>残った棒を暖房炉で処分し、ウェストミンスター宮殿が焼ける。</dd>
+  </dl>
+</figure>
+<footer>
+<h2>出典</h2>
+<ol>
+  <li id="source-1">リチャード・フィッツニゲル／Yale Law School, Avalon Project「The Dialogue Concerning the Exchequer. circa 1180」<br><a href="https://avalon.law.yale.edu/medieval/excheq.asp">https://avalon.law.yale.edu/medieval/excheq.asp</a></li>
+  <li id="source-2">ウィリアム・T・バクスター「Early accounting: The Tally and checkerboard」<br><a href="https://files01.core.ac.uk/download/pdf/288065774.pdf">https://files01.core.ac.uk/download/pdf/288065774.pdf</a></li>
+  <li id="source-3">Wellcome Collection「A tally stick used to record a financial transaction between the British Exchequer and Barbados. Lithograph, 1835.」<br><a href="https://content.www.wellcomecollection.org/works/szsfztr9">https://content.www.wellcomecollection.org/works/szsfztr9</a></li>
+  <li id="source-4">Encyclopædia Britannica 第11版「Tally, fig. 2」<br><a href="https://commons.wikimedia.org/wiki/File:EB1911_Tally_-_tally_stick_(diagram).jpg">https://commons.wikimedia.org/wiki/File:EB1911_Tally_-_tally_stick_(diagram).jpg</a></li>
+  <li id="source-5">イングランド銀行博物館「The Future of Money exhibition: Large print guide — Tally stick, 1824」<br><a href="https://www.bankofengland.co.uk/-/media/boe/files/museum/the-future-of-money-large-print-guide.pdf">https://www.bankofengland.co.uk/-/media/boe/files/museum/the-future-of-money-large-print-guide.pdf</a></li>
+  <li id="source-6">イングランド銀行博物館「Payments through time — Wooden tally stick」<br><a href="https://www.bankofengland.co.uk/museum/whats-on/exhibitions/325-years-exhibition/payments-through-time">https://www.bankofengland.co.uk/museum/whats-on/exhibitions/325-years-exhibition/payments-through-time</a></li>
+  <li id="source-7">クリスティン・デザン「The high politics of medieval money: Strong coin, heavy taxes, and the English invention of public credit」<br><a href="https://oup.silverchair-cdn.com/book-minimal/10464/chapter-minimal/158335974">https://oup.silverchair-cdn.com/book-minimal/10464/chapter-minimal/158335974</a></li>
+  <li id="source-8">グレートブリテン議会「Receipt of the Exchequer Act 1783 (23 Geo. 3 c. 82)」<br><a href="https://vlex.co.uk/vid/receipt-of-the-exchequer-808395385">https://vlex.co.uk/vid/receipt-of-the-exchequer-808395385</a></li>
+  <li id="source-9">オイゲン・フォン・フィリッポヴィチ「History of the Bank of England and its Financial Services to the State」<br><a href="https://fraser.stlouisfed.org/files/docs/historical/nmc/nmc_591_1911.pdf#page=185">https://fraser.stlouisfed.org/files/docs/historical/nmc/nmc_591_1911.pdf#page=185</a></li>
+  <li id="source-10">イングランド銀行博物館／Google Arts &amp; Culture「Exchequer tally stick」<br><a href="https://artsandculture.google.com/asset/exchequer-tally-stick/KgHlBj5xFlMzdg?hl=en">https://artsandculture.google.com/asset/exchequer-tally-stick/KgHlBj5xFlMzdg?hl=en</a></li>
+  <li id="source-11">Science Museum Group「Medieval Exchequer Tally Sticks」<br><a href="https://collection.sciencemuseumgroup.org.uk/objects/co60506/medieval-exchequer-tally-sticks">https://collection.sciencemuseumgroup.org.uk/objects/co60506/medieval-exchequer-tally-sticks</a></li>
+  <li id="source-12">英国議会「Tally Sticks」<br><a href="https://www.parliament.uk/about/living-heritage/building/palace/estatehistory/from-the-parliamentary-collections/fire-of-westminster/tallysticks/">https://www.parliament.uk/about/living-heritage/building/palace/estatehistory/from-the-parliamentary-collections/fire-of-westminster/tallysticks/</a></li>
+  <li id="source-13">英国議会「The Great Fire of 1834」<br><a href="https://www.parliament.uk/about/living-heritage/building/palace/architecture/palacestructure/great-fire/">https://www.parliament.uk/about/living-heritage/building/palace/architecture/palacestructure/great-fire/</a></li>
+  <li id="source-14">Cleveland Museum of Art「The Burning of the Houses of Lords and Commons, 16 October 1834」<br><a href="https://www.clevelandart.org/art/1942.647">https://www.clevelandart.org/art/1942.647</a></li>
+  <li id="source-15">Winchester City Council Museums「Medieval tally sticks」<br><a href="https://commons.wikimedia.org/wiki/File:Medieval_tally_sticks.jpg">https://commons.wikimedia.org/wiki/File:Medieval_tally_sticks.jpg</a></li>
+  <li id="source-16">英国議会「A Georgian Conflagration: The Fire of 1834」<br><a href="https://www.parliament.uk/globalassets/documents/works-of-art/the-fire-of-1834-booklet.pdf">https://www.parliament.uk/globalassets/documents/works-of-art/the-fire-of-1834-booklet.pdf</a></li>
+</ol>
+<nav aria-label="チャンネル目次"><a href="../../../quiet-archive/thing/">「物」チャンネルの目次に戻る</a></nav>
+</footer>
+</article>
+</main>
+</body>
+</html>
