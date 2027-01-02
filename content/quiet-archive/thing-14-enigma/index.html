@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>エニグマ暗号機――ローターで文字を替え、鍵を配る</title>
+<style>
+:root { color-scheme:light; background:#f8f5ed; color:#292923; }
+* { box-sizing:border-box; }
+body { margin:0; font:18px/1.95 "Hiragino Mincho ProN","Yu Mincho","Noto Serif CJK JP",serif; overflow-wrap:break-word; }
+article { width:min(100% - 2.5rem,45rem); margin:0 auto; }
+header { margin:clamp(2rem,6vw,4rem) 0 1.65rem; padding-bottom:1.45rem; border-bottom:1px solid #a39b8c; }
+h1 { margin:.45rem 0 0; font-size:clamp(1.7rem,5vw,2.65rem); line-height:1.4; text-wrap:balance; }
+h2 { margin:2.25em 0 .7em; font-size:1.3em; line-height:1.55; }
+p { margin:0 0 1.2em; }
+a,h2,time { color:#754126; }
+a { text-underline-offset:.2em; }
+a:focus-visible { outline:2px solid #754126; outline-offset:4px; }
+time,figcaption,footer,.ref { font-family:system-ui,sans-serif; }
+time,figcaption,footer { font-size:.875rem; line-height:1.75; }
+.ref { font-size:.69em; white-space:nowrap; vertical-align:.12em; margin-left:.12em; }
+figure { margin:1.85rem auto 2.6rem; }
+img { display:block; max-width:100%; width:100%; height:auto; }
+.photo { max-width:35rem; }
+.milano { max-width:30rem; }
+.title-phrase { white-space:nowrap; }
+figcaption { margin-top:.65rem; color:#554b40; }
+.diagram { padding:1rem; border-block:1px solid #c7bdac; background:#f1ece1; }
+.figure-title { font:700 1rem/1.55 system-ui,sans-serif; margin:0 0 .65rem; }
+footer { margin:2.5rem 0; padding-top:.25rem; border-top:1px solid #a39b8c; }
+footer h2 { margin-top:1.2em; }
+footer ol { padding-inline-start:1.6em; }
+footer li { margin-bottom:.8em; }
+footer a { overflow-wrap:anywhere; }
+footer nav { border-top:1px solid #a39b8c; margin-top:1.5rem; padding-top:1rem; }
+.timeline,.route-steps { font:.9rem/1.6 system-ui,sans-serif; }
+.timeline { display:grid; grid-template-columns:minmax(8.75rem,27%) 1fr; margin:0; }
+.timeline dt,.timeline dd { margin:0; padding:.4rem 0; border-top:1px solid #d8cebf; }
+.timeline dt { padding-right:.65rem; color:#754126; font-weight:700; }
+.route-steps { margin:0; padding:0; list-style:none; }
+.route-steps li { display:grid; grid-template-columns:5.1rem 1fr; gap:.45rem; align-items:baseline; padding:.5rem 0; border-top:1px solid #d8cebf; }
+.route-steps strong { color:#754126; }
+@media (max-width:35rem) {
+  body { font-size:1rem; }
+  .timeline { grid-template-columns:minmax(6.75rem,38%) 1fr; }
+  .route-steps li { grid-template-columns:4.6rem 1fr; }
+}
+</style>
+</head>
+<body>
+<main>
+<article>
+<header>
+  <time datetime="2027-01-02">2027-01-02</time>
+  <h1><span class="title-phrase">エニグマ暗号機――</span><wbr><span class="title-phrase">ローターで文字を替え、</span><wbr>鍵を配る</h1>
+</header>
+<p class="prose">第二次世界大戦中、ドイツ軍は、無線で命令や報告を送る前にエニグマという機械にかけていた。木箱を開くと、手前に丸いキーが並んでいて、その奥に文字の書かれたランプがある。キーを一つ押すと、押したのとは別の文字が光る。その文字を紙に控えて、無線で送る。受け取った側にも同じ機械があって、設定を揃えてから届いた文字を打つと、元の文が一文字ずつ光って出てくる。出発点はもっと前で、第一次世界大戦の末、ドイツの電気技師が考えた装置だった。<a class="ref" href="#source-1" aria-label="出典1">[1]</a><a class="ref" href="#source-3" aria-label="出典3">[3]</a></p>
+<h2>キーを押す前に決めること</h2>
+<p class="prose">アルトゥール・シェルビウスが最初の暗号装置を特許出願したのは、1918年2月23日だ。文字の置き換えを、配線を入れた円盤を回すことで変えていく。彼と組んだ技師リヒャルト・リッターは、海軍や外務省にも売り込んだ。海軍は機密を守る力は認めたものの、当時の通信量では導入するほどでもないと見た。1923年にはベルンの万国郵便連合の会議で商用機を披露している。初期には変換後の文字を紙に印字する大きな機種もあって、木箱に入ったランプ式の姿に最初から決まっていたわけじゃない。のちにドイツ軍は商用機から発展した機種を採用し、陸軍や空軍で使うエニグマIには前面の差し込み盤が付いた。<a class="ref" href="#source-1" aria-label="出典1">[1]</a><a class="ref" href="#source-2" aria-label="出典2">[2]</a><a class="ref" href="#source-3" aria-label="出典3">[3]</a><a class="ref" href="#source-4" aria-label="出典4">[4]</a></p>
+<figure class="photo milano">
+  <img src="thing-14-enigma-milano.jpg" width="1039" height="1133" alt="木箱を開けたエニグマ。上部にローターの窓、中央にランプとキー、手前にケーブルの差し込み口が並ぶ。" decoding="async">
+  <figcaption>ミラノのレオナルド・ダ・ヴィンチ国立科学技術博物館にある軍用エニグマ。写真は <a href="https://commons.wikimedia.org/wiki/File:Enigma_(crittografia)_-_Museo_scienza_e_tecnologia_Milano.jpg">Alessandro Nassiri（Wikimedia Commons）</a>、<a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>。</figcaption>
+</figure>
+<p class="prose">エニグマIの木箱を開けると、奥の小窓に円盤の目盛りが見える。円盤はローターと呼ばれていて、両面に26個ずつ金属の接点がある。表側の接点から裏側のどの接点に電気が抜けるかは、円盤の中の配線で決まる。戦時中の標準的な陸軍・空軍の機種では、配線の違う5枚から3枚を選んで軸に並べた。同じ3枚でも順番を変えれば、電気の通り道は変わる。円盤の外周には目盛りの付いたリングがはまっている。これを内部の配線に対してずらして固定するのがリング設定だ。小窓に同じ目盛りを出しても、リングの取り付け位置が違えば、中の配線は同じ向きにならない。<a class="ref" href="#source-3" aria-label="出典3">[3]</a><a class="ref" href="#source-4" aria-label="出典4">[4]</a></p>
+<p class="prose">指でキーを押し込むと、電気が流れる直前に、右端のローターが必ず一目盛り進む。ローターの縁には切り欠きがあって、その位置まで来ると、次の打鍵で左隣も進む。真ん中のローターが左隣を進める位置に来たときは、次の打鍵で真ん中自身も進む。右に動かされた直後にこれが起きるから、真ん中だけ二打続けて動くことがある。ダブルステッピングと呼ばれる動きだ。だから同じキーをもう一度押しても、電気は前と同じ配線を通るとは限らない。<a class="ref" href="#source-3" aria-label="出典3">[3]</a><a class="ref" href="#source-4" aria-label="出典4">[4]</a></p>
+<figure class="photo rotors">
+  <img src="thing-14-enigma-rotors.jpg" width="1000" height="750" alt="同じ軸に通した三枚のローターと反射板。円盤の外周に目盛りが見える。" decoding="async">
+  <figcaption>軸に並んだ三枚のローターと反射板。写真は <a href="https://commons.wikimedia.org/wiki/File:Enigma-rotor-stack.jpg">Bob Lord（Wikimedia Commons）</a>、<a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>。画像の付加情報を除去。</figcaption>
+</figure>
+<h2>電気が折り返してランプが光る</h2>
+<p class="prose">前面の差し込み盤はプラグボードという。ケーブルで二つの文字を結んでおくと、その二文字が入れ替わる。10本つなげば20文字が入れ替わり、残る6文字はそのまま通る。ここを抜けた電流は、右から順に三つのローターを通って、左端の反射板に入る。反射板は入ってきた電流を別の接点に送り返す固定盤だ。帰りは左から右へ同じ三枚を逆向きに通り、また差し込み盤を抜ける。そこで一つのランプが光る。<a class="ref" href="#source-1" aria-label="出典1">[1]</a><a class="ref" href="#source-3" aria-label="出典3">[3]</a><a class="ref" href="#source-4" aria-label="出典4">[4]</a></p>
+<figure class="diagram" aria-labelledby="route-title">
+  <p class="figure-title" id="route-title">一文字分の電気の通り道</p>
+  <ol class="route-steps">
+    <li><strong>往路</strong><span>キー → プラグボード → 右・中・左のローター</span></li>
+    <li><strong>折り返し</strong><span>反射板で別の接点へ</span></li>
+    <li><strong>復路</strong><span>左・中・右のローター → プラグボード → ランプ</span></li>
+  </ol>
+  <figcaption>打鍵でローターが進んでから電流が流れる。固定された入口の接点盤は図では省いた。<a class="ref" href="#source-3" aria-label="出典3">[3]</a><a class="ref" href="#source-4" aria-label="出典4">[4]</a></figcaption>
+</figure>
+<p class="prose">ローターが動いたあとの位置をいったん固定して考えてみる。あるキーから電気が入って別の文字のランプに出たなら、反対の文字から入った電気は、その経路を逆向きに通って最初の文字に戻る。だから送る側と受け取る側が打ち始めの位置を揃えると、一文字目から同じようにローターが進んで、同じ機械で元の文に戻せる。もう一つ、反射板は必ず別の接点へ電流を返す。どんな設定でも、Aを押してAのランプが光ることはなかった。<a class="ref" href="#source-1" aria-label="出典1">[1]</a><a class="ref" href="#source-3" aria-label="出典3">[3]</a><a class="ref" href="#source-4" aria-label="出典4">[4]</a></p>
+<p class="prose">5枚から3枚を選んで並べる順番と、打ち始めのローターの位置、10本のケーブルのつなぎ方を掛け合わせると、約1.59×10の20乗通りになる。これはリング設定を別に数えない場合の数字だ。リングの取り付け位置まで変えると、同じ小窓の表示でも中の配線や、隣の円盤が動くタイミングとの関係が変わる。この違いを入れて数えたクリプト・ミュージアムの試算は約1.1×10の23乗通りだ。現場で必要なのは、そのうち今日使う設定を、離れた相手と同じにすることだった。<a class="ref" href="#source-3" aria-label="出典3">[3]</a><a class="ref" href="#source-4" aria-label="出典4">[4]</a><a class="ref" href="#source-5" aria-label="出典5">[5]</a></p>
+<h2>鍵表を開く通信手</h2>
+<p class="prose">通信網ごとに、日付の入った紙の鍵表が月単位であらかじめ配られていた。鍵というのは、ここでは機械の設定一式のことだ。その日の欄を見て、ローターの順番、リングの位置、ケーブルのつなぎ方を揃える。初期の陸軍の手順では、電文ごとの開始位置を伝えるための基準位置も日ごとに決まっていた。一日じゅう同じ位置から本文を打つと、別の電文の同じ場所で同じ置き換えが起きてしまう。そこで通信手は電文ごとに三文字の開始位置を選んだ。これがメッセージキーだ。<a class="ref" href="#source-6" aria-label="出典6">[6]</a><a class="ref" href="#source-7" aria-label="出典7">[7]</a></p>
+<p class="prose">初期の手順では、その三文字を日替わりの基準位置から続けて二度打ち、光った六文字を電文の頭に添えた。二度打てば、途中に聞き違いがあっても受け取った側で気づける。次に小窓を自分で選んだ三文字に合わせ直して、そこでようやく本文を打つ。受け取り手は、その日の設定で最初の六文字を読んで本文の開始位置を知り、円盤を合わせ直す。陸軍・空軍の手順は途中で変わり、通信手が基準位置を選んで伝えるようになったあと、1940年には二度打つ手順もやめた。海軍の通信網にはさらに別の手順があって、どの鍵を使うかを示す符号の本や、二文字ずつ置き換える表も使った。<a class="ref" href="#source-6" aria-label="出典6">[6]</a><a class="ref" href="#source-7" aria-label="出典7">[7]</a><a class="ref" href="#source-8" aria-label="出典8">[8]</a><a class="ref" href="#source-24" aria-label="出典24">[24]</a></p>
+<p class="prose">本体には送信機も受信機も付いていない。一人がキーを押し、もう一人が光った文字を控える。無線係は、たとえば五文字ごとに区切ったその列を、長点と短点にして送った。受信側では、聞き取ったモールス符号をまず文字に戻し、その紙を暗号係に渡す。前に取り上げたモールス電信機が受け持つのは、文字を符号にして遠くへ伝える仕事だ。エニグマが受け持つのは、その前と後で、紙に並ぶ文字を置き換える仕事だった。<a class="ref" href="#source-6" aria-label="出典6">[6]</a><a class="ref" href="#source-8" aria-label="出典8">[8]</a><a class="ref" href="#source-9" aria-label="出典9">[9]</a></p>
+<h2>1932年、ワルシャワで読まれた電文</h2>
+<p class="prose">隣国ポーランドは戦争が始まる前から、ドイツ軍の無線を聞いていた。1929年、ポーランドの暗号局はポズナン大学の数学の学生たちに秘密の講座を開く。そこから採用されたのが、マリアン・レジェフスキ、イェジ・ルジツキ、ヘンリク・ジガルスキだ。暗号局には市販のエニグマがあった。でも軍用機の中で接点がどうつながっているかは、市販機を開けても分からなかった。<a class="ref" href="#source-10" aria-label="出典10">[10]</a><a class="ref" href="#source-11" aria-label="出典11">[11]</a></p>
+<p class="prose">そこにフランス情報部から、ドイツの暗号部門の職員だったハンス＝ティーロ・シュミットが渡した取扱資料と、1932年9月・10月の鍵表が届く。フランス側で資料を受け取り、ポーランドに回したのがギュスターヴ・ベルトランだ。鍵表に書いてあったのは、通信手がその日にどう機械を組むかで、ローターの中の配線は載っていない。レジェフスキは傍受した電文も使い、文字の入れ替わり方を数学で調べて、軍用機の配線を突き止めた。ポーランド側が最初の電文を読んだのは1932年末。鍵表を手にしたことと、そこから配線を割り出したことの両方が、その後の仕事に効いてくる。<a class="ref" href="#source-10" aria-label="出典10">[10]</a><a class="ref" href="#source-11" aria-label="出典11">[11]</a><a class="ref" href="#source-23" aria-label="出典23">[23]</a></p>
+<p class="prose">配線が分かると、ワルシャワで軍用機の複製を作れた。そこから先は、毎日変わる設定を調べる仕事になる。レジェフスキは円盤の設定ごとの特徴を記録するサイクロメーターという装置を作り、のちには調査の一部を機械に任せるボンバを作った。ジガルスキは穴を開けた紙を重ねて候補を探す方法を考えた。ドイツ軍が選べるローターを三枚から五枚に増やすと、用意していた装置や紙では追いつきにくくなる。1939年7月、ワルシャワ郊外のピリで、ポーランド側は英仏の担当者にそれまでの成果を明かし、複製機と解読の知識を引き継いだ。ドイツの侵攻後、ポーランドの担当者はフランスに移って、そこでまた解読を続けた。<a class="ref" href="#source-4" aria-label="出典4">[4]</a><a class="ref" href="#source-10" aria-label="出典10">[10]</a><a class="ref" href="#source-11" aria-label="出典11">[11]</a><a class="ref" href="#source-12" aria-label="出典12">[12]</a></p>
+<h2>読めたことを伏せて使う</h2>
+<p class="prose">英国ではブレッチリー・パークに各地の傍受局から電文が集められた。アラン・チューリングはポーランド側の知見を踏まえて英国のボンベを設計し、ゴードン・ウェルチマンが改良を加えた。1940年3月に最初の一台が動き始める。ドラムの付いた大型の電気機械で、ボンベが返すのは機械の設定の候補だ。その先には候補を確かめ、文を読み、翻訳して軍に届ける人がいた。ボンベの運転は主に英海軍婦人部隊の隊員が担った。英国がこの仕事に取りかかれたのは、ポーランドで何年も電文を読み、装置を作り、手順の変更に対応してきた人たちがいたからだ。<a class="ref" href="#source-11" aria-label="出典11">[11]</a><a class="ref" href="#source-12" aria-label="出典12">[12]</a><a class="ref" href="#source-13" aria-label="出典13">[13]</a><a class="ref" href="#source-14" aria-label="出典14">[14]</a></p>
+<p class="prose">同じ「エニグマ」の通信でも、いつも読めたわけじゃない。ドイツ海軍の三枚式のM3では八枚から三枚を選べたし、1942年2月にUボートの通信に入ったM4では、三枚の左にもう一枚、薄いローターが入った。これがベータまたはガンマと呼ばれる円盤で、打つ前に手で合わせ、打鍵では動かない。反射板も薄くして、既存の軸に収めた。この切り替えで、英国側は大西洋のUボートの主要な通信を何か月も読めなくなった。機械の設計だけでなく、海上で手に入れた海軍の暗号資料も、読み直すうえで役に立った。<a class="ref" href="#source-8" aria-label="出典8">[8]</a><a class="ref" href="#source-15" aria-label="出典15">[15]</a><a class="ref" href="#source-16" aria-label="出典16">[16]</a></p>
+<p class="prose">連合国側は、エニグマなどの解読で得た極秘情報をウルトラと呼び、見せる相手を絞った。読めていることが相手に伝わると、機械や手順をまた変えられる。大西洋ではUボートの位置を知って輸送船団の進路を変えた。地中海で敵の輸送船に向かうときは、偵察機で船を見つけてから行動することもあった。暗号文で知った行き先と、実際に海の上で見つけたことを、相手に区別させないためだ。そこで働いた歴史家ハリー・ヒンズリーは、ウルトラが戦争を少なくとも二年ほど短くしたと見積もった。情報機関の歴史を書いたジョン・フェリスは、この見積もりに異を唱え、兵力やほかの情報源とあわせて見るべきだと論じた。船団がどこを通ったかは記録で追えても、解読情報がなければ戦争がいつ終わったかは比較できない。ウルトラにはほかの暗号から得た情報も含まれていた。<a class="ref" href="#source-11" aria-label="出典11">[11]</a><a class="ref" href="#source-16" aria-label="出典16">[16]</a><a class="ref" href="#source-17" aria-label="出典17">[17]</a></p>
+<h2>木箱と、その外にあったもの</h2>
+<p class="prose">戦後も英国の関係者には秘密を守る義務が残り、公刊される戦史では解読の経緯を長くたどれなかった。フランスではベルトランが1973年に本を出し、翌年、英国でフレデリック・ウィンターボサムの『ウルトラ・シークレット』が出て広く知られるようになる。ただ、その本ではポーランド側が軍用機の仕組みを突き止めた経緯も誤って伝わった。いま英国の科学博物館の研究誌や情報機関GCHQの記録を読むと、複製機を手渡しただけでは伝わらない、開戦前の数年の仕事が見えてくる。<a class="ref" href="#source-11" aria-label="出典11">[11]</a><a class="ref" href="#source-12" aria-label="出典12">[12]</a><a class="ref" href="#source-18" aria-label="出典18">[18]</a><a class="ref" href="#source-19" aria-label="出典19">[19]</a></p>
+<p class="prose">機械が何台作られたかも、記録の残り方で答えが変わる。約10万台という数字はよく引用された。残る工場資料と製造番号を調べたフローデ・ヴァイエルードは、ドイツ軍に納入された差し込み盤付きの機種を約3万5600台と推定している。終戦間際の納入には不明なところがある。一方、英国の科学博物館グループは1945年までにドイツと同盟国で4万台以上が使われたとしている。納入と使用では数える範囲が違うし、商用機まで含めるかでも変わる。<a class="ref" href="#source-20" aria-label="出典20">[20]</a><a class="ref" href="#source-21" aria-label="出典21">[21]</a></p>
+<p class="prose">英国の科学博物館グループにはオークの運搬箱に入った三枚式と当時の電池が残り、ミュンヘンのドイツ博物館には1942年の四枚式M4がある。英国の国立コンピューティング博物館に行くと、戦時中の図面をもとに組み直したボンベも見られる。小窓を見れば、どこを手で合わせたかが分かる。その小窓に今日どの数字や文字を出すかは、離れた相手にも同じ鍵表が届いて初めて決まる。押したキーからランプが一つ光るまでのことは、この箱の中で起きる。その一文字を遠くで元に戻すには、箱の外で、同じ設定を配り、守り、間違いなく使う人がいたんだ。<a class="ref" href="#source-7" aria-label="出典7">[7]</a><a class="ref" href="#source-9" aria-label="出典9">[9]</a><a class="ref" href="#source-21" aria-label="出典21">[21]</a><a class="ref" href="#source-22" aria-label="出典22">[22]</a></p>
+<figure class="diagram" aria-labelledby="timeline-title">
+  <p class="figure-title" id="timeline-title">エニグマ暗号機の年表</p>
+  <dl class="timeline">
+    <dt>1918年2月</dt><dd>シェルビウスが最初の暗号装置を特許出願。<a class="ref" href="#source-1" aria-label="出典1">[1]</a></dd>
+    <dt>1923年</dt><dd>商用機がベルンの万国郵便連合の会議に出る。<a class="ref" href="#source-2" aria-label="出典2">[2]</a></dd>
+    <dt>1932年末</dt><dd>ポーランドの暗号局が軍用エニグマの電文を解読。<a class="ref" href="#source-10" aria-label="出典10">[10]</a></dd>
+    <dt>1939年7月</dt><dd>ピリでポーランド側が英国・フランス側と成果を共有。<a class="ref" href="#source-11" aria-label="出典11">[11]</a><a class="ref" href="#source-12" aria-label="出典12">[12]</a></dd>
+    <dt>1940年3月</dt><dd>英国のボンベの一号機が稼働。<a class="ref" href="#source-9" aria-label="出典9">[9]</a><a class="ref" href="#source-13" aria-label="出典13">[13]</a></dd>
+    <dt>1942年2月</dt><dd>ドイツ海軍がUボートの通信にM4を投入。<a class="ref" href="#source-8" aria-label="出典8">[8]</a></dd>
+    <dt>1973〜74年</dt><dd>フランスでベルトラン、英国でウィンターボサムが出版。<a class="ref" href="#source-18" aria-label="出典18">[18]</a><a class="ref" href="#source-19" aria-label="出典19">[19]</a></dd>
+  </dl>
+</figure>
+<footer>
+<h2>出典</h2>
+<ol>
+  <li id="source-1">ドイツ特許商標庁「Enigma（特許原本 DE416219 へのリンクを含む）」<br><a href="https://www.dpma.de/en/explore/milestones/computer-pioneers/enigma">https://www.dpma.de/en/explore/milestones/computer-pioneers/enigma</a></li>
+  <li id="source-2">Louis Kruh、Cipher A. Deavours「The Commercial Enigma: Beginnings of Machine Cryptography」<br><a href="https://www.cryptomuseum.com/crypto/enigma/files/KruhDeavours.pdf#page=1">https://www.cryptomuseum.com/crypto/enigma/files/KruhDeavours.pdf#page=1</a></li>
+  <li id="source-3">Crypto Museum「Enigma working principle」<br><a href="https://www.cryptomuseum.com/crypto/enigma/working.htm">https://www.cryptomuseum.com/crypto/enigma/working.htm</a></li>
+  <li id="source-4">Crypto Museum「Enigma I」<br><a href="https://www.cryptomuseum.com/crypto/enigma/i/">https://www.cryptomuseum.com/crypto/enigma/i/</a></li>
+  <li id="source-5">Swarthmore College「Symmetric Key Cryptography — Enigma Machine」<br><a href="https://www.cs.swarthmore.edu/~chaganti/cs88/s24/lecs/11-Symmetric-Key-Cryptography.pdf#page=22">https://www.cs.swarthmore.edu/~chaganti/cs88/s24/lecs/11-Symmetric-Key-Cryptography.pdf#page=22</a></li>
+  <li id="source-6">米空軍歴史局「ULTRA and the Army Air Forces in World War II」<br><a href="https://www.govinfo.gov/content/pkg/GOVPUB-D301-PURL-LPS33241/pdf/GOVPUB-D301-PURL-LPS33241.pdf#page=10">https://www.govinfo.gov/content/pkg/GOVPUB-D301-PURL-LPS33241/pdf/GOVPUB-D301-PURL-LPS33241.pdf#page=10</a></li>
+  <li id="source-7">Hal Evans（ケンブリッジ大学工学部）「Recreation of the Polish Cyclometer and its role in the breaking of Enigma」<br><a href="https://www.eng.cam.ac.uk/uploads/news/files/recreation-polish-cyclometer-and-its-role-breaking-enigma-hal.evans.pdf#page=9">https://www.eng.cam.ac.uk/uploads/news/files/recreation-polish-cyclometer-and-its-role-breaking-enigma-hal.evans.pdf#page=9</a></li>
+  <li id="source-8">Crypto Museum「Enigma M4」<br><a href="https://www.cryptomuseum.com/crypto/enigma/m4/">https://www.cryptomuseum.com/crypto/enigma/m4/</a></li>
+  <li id="source-9">The National Museum of Computing「The Turing-Welchman Bombe」<br><a href="https://www.tnmoc.org/bombe">https://www.tnmoc.org/bombe</a></li>
+  <li id="source-10">ポーランド対外情報庁「Enigma decryption」<br><a href="https://aw.gov.pl/en/history/enigma-decryption/183,Enigma-decryption.html">https://aw.gov.pl/en/history/enigma-decryption/183,Enigma-decryption.html</a></li>
+  <li id="source-11">Elizabeth Bruton、Jeremy McCarthy、Dermot Turing「Zygalski sheets: Polish codebreaking and the role of reconstruction in the Top Secret exhibition at the Science Museum」<br><a href="https://journal.sciencemuseum.ac.uk/article/zygalski-sheets-polish-codebreaking-and-the-role-of-reconstruction-in-the-top-secret-exhibition-at-the-science-museum/">https://journal.sciencemuseum.ac.uk/article/zygalski-sheets-polish-codebreaking-and-the-role-of-reconstruction-in-the-top-secret-exhibition-at-the-science-museum/</a></li>
+  <li id="source-12">GCHQ「The Pyry Forest Meeting」<br><a href="https://www.gchq.gov.uk/sites/default/files/pdfs/publication/the-pyry-forest-meeting.pdf#page=1">https://www.gchq.gov.uk/sites/default/files/pdfs/publication/the-pyry-forest-meeting.pdf#page=1</a></li>
+  <li id="source-13">The National Museum of Computing「Enter Turing and Welchman」<br><a href="https://www.tnmoc.org/bh-6-enter-turing-and-welchman">https://www.tnmoc.org/bh-6-enter-turing-and-welchman</a></li>
+  <li id="source-14">Bletchley Park Trust「Bletchley Park Activity Role Profiles」<br><a href="https://bletchleypark.org.uk/wp-content/uploads/2025/01/Bletchley-Park-Activity-Role-Profiles-V3-small.pdf#page=5">https://bletchleypark.org.uk/wp-content/uploads/2025/01/Bletchley-Park-Activity-Role-Profiles-V3-small.pdf#page=5</a></li>
+  <li id="source-15">Jennifer Wilcox（米国家安全保障局）「Solving the Enigma: History of the Cryptanalytic Bombe」<br><a href="https://www.nsa.gov/portals/75/documents/about/cryptologic-heritage/historical-figures-publications/publications/wwii/solving_enigma.pdf">https://www.nsa.gov/portals/75/documents/about/cryptologic-heritage/historical-figures-publications/publications/wwii/solving_enigma.pdf</a></li>
+  <li id="source-16">Harry Hinsley「The Influence of ULTRA in the Second World War（1993年の講演記録）」<br><a href="https://www.cix.co.uk/~klockstone/hinsley.htm">https://www.cix.co.uk/~klockstone/hinsley.htm</a></li>
+  <li id="source-17">米中央情報局（CIA）公開資料「Secret Intelligence in Recent Public Literature — The Ultra Secret」<br><a href="https://www.cia.gov/readingroom/docs/CIA-RDP78T03194A000400010014-6.pdf#page=49">https://www.cia.gov/readingroom/docs/CIA-RDP78T03194A000400010014-6.pdf#page=49</a></li>
+  <li id="source-18">米空軍歴史局「ULTRA and the Army Air Forces in World War II（戦後の公表）」<br><a href="https://www.govinfo.gov/content/pkg/GOVPUB-D301-PURL-LPS33241/pdf/GOVPUB-D301-PURL-LPS33241.pdf#page=77">https://www.govinfo.gov/content/pkg/GOVPUB-D301-PURL-LPS33241/pdf/GOVPUB-D301-PURL-LPS33241.pdf#page=77</a></li>
+  <li id="source-19">Cambridge University Press「The Rush to Transparency: Releasing Wartime Codebreaking Secrets」<br><a href="https://www.cambridge.org/core/books/abs/intelligence-power-in-practice/rush-to-transparency-releasing-wartime-codebreaking-secrets/0B97B2721C81451C6E3C8C37F7DCFA75">https://www.cambridge.org/core/books/abs/intelligence-power-in-practice/rush-to-transparency-releasing-wartime-codebreaking-secrets/0B97B2721C81451C6E3C8C37F7DCFA75</a></li>
+  <li id="source-20">Frode Weierud「Enigma Production History」<br><a href="https://cryptocellar.org/enigma/e-prod-history/index.html">https://cryptocellar.org/enigma/e-prod-history/index.html</a></li>
+  <li id="source-21">Science Museum Group「Three-ring Enigma cypher machine in oak wood transit case」<br><a href="https://collection.sciencemuseumgroup.org.uk/objects/co35752/">https://collection.sciencemuseumgroup.org.uk/objects/co35752/</a></li>
+  <li id="source-22">ドイツ博物館「Bild Schrift Codes」<br><a href="https://www.deutsches-museum.de/museum/pressemappe/museumsinsel/ausstellungen/bild-schrift-codes">https://www.deutsches-museum.de/museum/pressemappe/museumsinsel/ausstellungen/bild-schrift-codes</a></li>
+  <li id="source-23">米国立公文書館（NARA）「Alan Turing, Enigma, and the Breaking of German Machine Ciphers in World War II」<br><a href="https://www.archives.gov/files/publications/prologue/1997/fall/turing.pdf#page=6">https://www.archives.gov/files/publications/prologue/1997/fall/turing.pdf#page=6</a></li>
+  <li id="source-24">PBS NOVA「How the Enigma Works (2)」<br><a href="https://www.pbs.org/wgbh/nova/decoding/enigma2.html">https://www.pbs.org/wgbh/nova/decoding/enigma2.html</a></li>
+</ol>
+<nav aria-label="チャンネル目次"><a href="https://eisukekabe.github.io/quiet-archive/thing/">「物」チャンネルの目次に戻る</a></nav>
+</footer>
+</article>
+</main>
+</body>
+</html>
